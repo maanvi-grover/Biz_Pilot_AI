@@ -1,0 +1,23 @@
+# Core Data Processing
+pandas
+numpy
+openpyxl
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+httpx
+
+# LLM Providers (Primary: Google Gemini, Fallback: Local Ollama)
+google-genai
+
+# RAG & Local Vector Search
+chromadb
+sentence-transformers
+
+# Machine Learning & Forecasting
+scikit-learn
+joblib
+statsmodels

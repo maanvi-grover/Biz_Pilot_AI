@@ -1,0 +1,845 @@
+Source,State,Sector,Industry,Year,Value
+ASI,Assam,all,All Industries,2000,24761826086.11
+ASI,Assam,all,All Industries,2001,26893230789.45
+ASI,Assam,all,All Industries,2002,35961557635.97
+ASI,Assam,all,All Industries,2003,59609724545.39
+ASI,Assam,all,All Industries,2004,66282990778
+ASI,Assam,all,All Industries,2005,70218783409.27
+ASI,Assam,all,All Industries,2006,75195064910.26
+ASI,Assam,all,All Industries,2007,79830527367.81
+ASI,Assam,all,All Industries,2008,89045867288.42
+ASI,Assam,all,All Industries,2009,93717753122.68
+ASI,Assam,all,All Industries,2010,97930054041.87
+ASI,Assam,all,All Industries,2011,107471286615.42
+ASI,Assam,all,All Industries,2012,151574566012.44
+ASI,Assam,all,All Industries,2013,131095085594.37
+ASI,Assam,all,All Industries,2014,144463237180.01
+ASI,Assam,all,All Industries,2015,161694050065.19
+ASI,Assam,all,All Industries,2016,320485017212.29
+ASI,Assam,all,All Industries,2017,280225507252.13
+ASI,Assam,all,All Industries,2018,272290162111.39
+ASI,Assam,all,All Industries,2019,306375231637.45
+ASI,Assam,all,All Industries,2020,318520673298.58
+ASI,Assam,all,All Industries,2021,325512523625.37
+ASI,Assam,all,All Industries,2022,383708225643.28
+ASI,Assam,all,All Industries,2023,434579579237.29
+ASI,Assam,all,All Industries,2024,649022081075.06
+ASI,India,all,All Industries,2000,4009469958847.94
+ASI,India,all,All Industries,2001,2018329489265.2
+ASI,India,all,All Industries,2002,4286709643946.15
+ASI,India,all,All Industries,2003,4412245232482.86
+ASI,India,all,All Industries,2004,4538348952146
+ASI,India,all,All Industries,2005,5091742333789.39
+ASI,India,all,All Industries,2006,6052136643609.74
+ASI,India,all,All Industries,2007,7013119659616.55
+ASI,India,all,All Industries,2008,8449887875528.38
+ASI,India,all,All Industries,2009,10486879460136.31
+ASI,India,all,All Industries,2010,13229465041886.7
+ASI,India,all,All Industries,2011,16070065408351.29
+ASI,India,all,All Industries,2012,19495508533082.88
+ASI,India,all,All Industries,2013,21802602195576.66
+ASI,India,all,All Industries,2014,23737189091927.87
+ASI,India,all,All Industries,2015,24744546175332.29
+ASI,India,all,All Industries,2016,28096470303334.48
+ASI,India,all,All Industries,2017,31903864927359.66
+ASI,India,all,All Industries,2018,32753587141117.16
+ASI,India,all,All Industries,2019,34660780370726.29
+ASI,India,all,All Industries,2020,36413516611340.91
+ASI,India,all,All Industries,2021,36943856119391.65
+ASI,India,all,All Industries,2022,36638577504300.93
+ASI,India,all,All Industries,2023,41217945793554.01
+ASI,India,all,All Industries,2024,46240903525598.32
+ASI,Andhra Pradesh,all,All Industries,2000,271157441306.48
+ASI,Andhra Pradesh,all,All Industries,2001,130496958114.53
+ASI,Andhra Pradesh,all,All Industries,2002,300595597908.45
+ASI,Andhra Pradesh,all,All Industries,2003,319956209240.36
+ASI,Andhra Pradesh,all,All Industries,2004,322615615796
+ASI,Andhra Pradesh,all,All Industries,2005,351116505221.11
+ASI,Andhra Pradesh,all,All Industries,2006,392596330113.03
+ASI,Andhra Pradesh,all,All Industries,2007,506835526445.42
+ASI,Andhra Pradesh,all,All Industries,2008,642342948254.19
+ASI,Andhra Pradesh,all,All Industries,2009,735835433127.4
+ASI,Andhra Pradesh,all,All Industries,2010,1301435402529.18
+ASI,Andhra Pradesh,all,All Industries,2011,1601088274448.84
+ASI,Andhra Pradesh,all,All Industries,2012,2539389774886.75
+ASI,Andhra Pradesh,all,All Industries,2013,1308184933883.53
+ASI,Andhra Pradesh,all,All Industries,2014,1486264192710.48
+ASI,Andhra Pradesh,all,All Industries,2015,1482443881489.91
+ASI,Andhra Pradesh,all,All Industries,2016,1682047438403.34
+ASI,Andhra Pradesh,all,All Industries,2017,1863207907315.42
+ASI,Andhra Pradesh,all,All Industries,2018,1840816511711.41
+ASI,Andhra Pradesh,all,All Industries,2019,1887497843019.32
+ASI,Andhra Pradesh,all,All Industries,2020,2065465634335.67
+ASI,Andhra Pradesh,all,All Industries,2021,2124107879033.77
+ASI,Andhra Pradesh,all,All Industries,2022,1955990876913.22
+ASI,Andhra Pradesh,all,All Industries,2023,2252310799282.36
+ASI,Andhra Pradesh,all,All Industries,2024,2518952765260.16
+ASI,Bihar,all,All Industries,2000,151022760252.48
+ASI,Bihar,all,All Industries,2001,9093110136.87
+ASI,Bihar,all,All Industries,2002,18131501147.93
+ASI,Bihar,all,All Industries,2003,31704828853.59
+ASI,Bihar,all,All Industries,2004,30124370452
+ASI,Bihar,all,All Industries,2005,29581341756.22
+ASI,Bihar,all,All Industries,2006,28998159493.41
+ASI,Bihar,all,All Industries,2007,29337868382.33
+ASI,Bihar,all,All Industries,2008,30146978841.88
+ASI,Bihar,all,All Industries,2009,30149894051.16
+ASI,Bihar,all,All Industries,2010,44439363378.41
+ASI,Bihar,all,All Industries,2011,52621170498.31
+ASI,Bihar,all,All Industries,2012,75471491514.49
+ASI,Bihar,all,All Industries,2013,64673741556.71
+ASI,Bihar,all,All Industries,2014,80373840046.37
+ASI,Bihar,all,All Industries,2015,99445609093.41
+ASI,Bihar,all,All Industries,2016,99176576582.95
+ASI,Bihar,all,All Industries,2017,180425245590.5
+ASI,Bihar,all,All Industries,2018,199337073094.18
+ASI,Bihar,all,All Industries,2019,235358307343.37
+ASI,Bihar,all,All Industries,2020,150112860820.98
+ASI,Bihar,all,All Industries,2021,160061072996.47
+ASI,Bihar,all,All Industries,2022,194265825857.54
+ASI,Bihar,all,All Industries,2023,319502330146.56
+ASI,Bihar,all,All Industries,2024,360420070833.04
+ASI,Goa,all,All Industries,2000,25029634444.25
+ASI,Goa,all,All Industries,2001,12524704289.06
+ASI,Goa,all,All Industries,2002,30299998225.01
+ASI,Goa,all,All Industries,2003,34241968313.69
+ASI,Goa,all,All Industries,2004,37090189376
+ASI,Goa,all,All Industries,2005,41562575552.87
+ASI,Goa,all,All Industries,2006,39213691327.09
+ASI,Goa,all,All Industries,2007,39568595427.14
+ASI,Goa,all,All Industries,2008,45001925855.32
+ASI,Goa,all,All Industries,2009,52647169756.59
+ASI,Goa,all,All Industries,2010,63647024325.85
+ASI,Goa,all,All Industries,2011,62210938243.79
+ASI,Goa,all,All Industries,2012,86062672521.21
+ASI,Goa,all,All Industries,2013,82783635477
+ASI,Goa,all,All Industries,2014,79340886160.5
+ASI,Goa,all,All Industries,2015,88714300118.5
+ASI,Goa,all,All Industries,2016,93635260193.85
+ASI,Goa,all,All Industries,2017,99694647987.26
+ASI,Goa,all,All Industries,2018,105544500530.2
+ASI,Goa,all,All Industries,2019,113586002278.21
+ASI,Goa,all,All Industries,2020,133304850336.48
+ASI,Goa,all,All Industries,2021,133953671220.51
+ASI,Goa,all,All Industries,2022,130290869357
+ASI,Goa,all,All Industries,2023,149884485946.5
+ASI,Goa,all,All Industries,2024,178111473202.21
+ASI,Gujarat,all,All Industries,2000,663902528058.67
+ASI,Gujarat,all,All Industries,2001,323385900543.58
+ASI,Gujarat,all,All Industries,2002,858720761501.47
+ASI,Gujarat,all,All Industries,2003,820379215947.11
+ASI,Gujarat,all,All Industries,2004,823191752856
+ASI,Gujarat,all,All Industries,2005,866135551293.55
+ASI,Gujarat,all,All Industries,2006,1192696752109.98
+ASI,Gujarat,all,All Industries,2007,1312182474438.28
+ASI,Gujarat,all,All Industries,2008,1453983742709.26
+ASI,Gujarat,all,All Industries,2009,1718609578491.87
+ASI,Gujarat,all,All Industries,2010,2359901374387.05
+ASI,Gujarat,all,All Industries,2011,2719658435295.06
+ASI,Gujarat,all,All Industries,2012,3127464431540.14
+ASI,Gujarat,all,All Industries,2013,3261252465693.55
+ASI,Gujarat,all,All Industries,2014,3826538102158.6
+ASI,Gujarat,all,All Industries,2015,4377015876369.29
+ASI,Gujarat,all,All Industries,2016,5302967037339.52
+ASI,Gujarat,all,All Industries,2017,6330413763642.81
+ASI,Gujarat,all,All Industries,2018,6658947169265.4
+ASI,Gujarat,all,All Industries,2019,7094584747774.89
+ASI,Gujarat,all,All Industries,2020,7485603481521.8
+ASI,Gujarat,all,All Industries,2021,7654979666326.54
+ASI,Gujarat,all,All Industries,2022,6816565469783.99
+ASI,Gujarat,all,All Industries,2023,8096847408149.52
+ASI,Gujarat,all,All Industries,2024,9032790898462.91
+ASI,Haryana,all,All Industries,2000,128944398449.87
+ASI,Haryana,all,All Industries,2001,70255244449.07
+ASI,Haryana,all,All Industries,2002,143767127825.59
+ASI,Haryana,all,All Industries,2003,138539454778.78
+ASI,Haryana,all,All Industries,2004,138653024941
+ASI,Haryana,all,All Industries,2005,166070926086.83
+ASI,Haryana,all,All Industries,2006,184032349961.98
+ASI,Haryana,all,All Industries,2007,193958510156.9
+ASI,Haryana,all,All Industries,2008,288683768106.2
+ASI,Haryana,all,All Industries,2009,368871551162.02
+ASI,Haryana,all,All Industries,2010,401773975527.51
+ASI,Haryana,all,All Industries,2011,515144710390.03
+ASI,Haryana,all,All Industries,2012,538558816854.13
+ASI,Haryana,all,All Industries,2013,783962287535.19
+ASI,Haryana,all,All Industries,2014,706510797348.72
+ASI,Haryana,all,All Industries,2015,879481146784.88
+ASI,Haryana,all,All Industries,2016,1018961231869.24
+ASI,Haryana,all,All Industries,2017,1163248536986.91
+ASI,Haryana,all,All Industries,2018,1180005399024.88
+ASI,Haryana,all,All Industries,2019,1399705019915.42
+ASI,Haryana,all,All Industries,2020,1422798101907.36
+ASI,Haryana,all,All Industries,2021,1458573670956.48
+ASI,Haryana,all,All Industries,2022,1481480425356.49
+ASI,Haryana,all,All Industries,2023,1627371938143.86
+ASI,Haryana,all,All Industries,2024,1819436351172.44
+ASI,Himachal Pradesh,all,All Industries,2000,32100112400.1
+ASI,Himachal Pradesh,all,All Industries,2001,13121116575.28
+ASI,Himachal Pradesh,all,All Industries,2002,41135812343.5
+ASI,Himachal Pradesh,all,All Industries,2003,29079490584.5
+ASI,Himachal Pradesh,all,All Industries,2004,56851920897
+ASI,Himachal Pradesh,all,All Industries,2005,59478148201.91
+ASI,Himachal Pradesh,all,All Industries,2006,82982102012.04
+ASI,Himachal Pradesh,all,All Industries,2007,80776266109.62
+ASI,Himachal Pradesh,all,All Industries,2008,200025269013.32
+ASI,Himachal Pradesh,all,All Industries,2009,218614848688.99
+ASI,Himachal Pradesh,all,All Industries,2010,266746372690.13
+ASI,Himachal Pradesh,all,All Industries,2011,344408090991.01
+ASI,Himachal Pradesh,all,All Industries,2012,444903084383.63
+ASI,Himachal Pradesh,all,All Industries,2013,400916022611.95
+ASI,Himachal Pradesh,all,All Industries,2014,476913351970.15
+ASI,Himachal Pradesh,all,All Industries,2015,487548321527.16
+ASI,Himachal Pradesh,all,All Industries,2016,542585511388.4
+ASI,Himachal Pradesh,all,All Industries,2017,430442062795.55
+ASI,Himachal Pradesh,all,All Industries,2018,452190326647.42
+ASI,Himachal Pradesh,all,All Industries,2019,448163593759.95
+ASI,Himachal Pradesh,all,All Industries,2020,469915150624.98
+ASI,Himachal Pradesh,all,All Industries,2021,441904576481.5
+ASI,Himachal Pradesh,all,All Industries,2022,458330148047.49
+ASI,Himachal Pradesh,all,All Industries,2023,511654777295.67
+ASI,Himachal Pradesh,all,All Industries,2024,494541524774.64
+ASI,Jammu and Kashmir,all,All Industries,2000,2930737125.75
+ASI,Jammu and Kashmir,all,All Industries,2001,2155918225
+ASI,Jammu and Kashmir,all,All Industries,2002,3640077457.83
+ASI,Jammu and Kashmir,all,All Industries,2003,3786274085.67
+ASI,Jammu and Kashmir,all,All Industries,2004,3789453079
+ASI,Jammu and Kashmir,all,All Industries,2005,7803273636.4
+ASI,Jammu and Kashmir,all,All Industries,2006,11699606209.94
+ASI,Jammu and Kashmir,all,All Industries,2007,16330527159.58
+ASI,Jammu and Kashmir,all,All Industries,2008,24693377612.66
+ASI,Jammu and Kashmir,all,All Industries,2009,24132516587.42
+ASI,Jammu and Kashmir,all,All Industries,2010,28605711100.84
+ASI,Jammu and Kashmir,all,All Industries,2011,34580506478.05
+ASI,Jammu and Kashmir,all,All Industries,2012,44014206983.87
+ASI,Jammu and Kashmir,all,All Industries,2013,52482288833
+ASI,Jammu and Kashmir,all,All Industries,2014,51771249993.04
+ASI,Jammu and Kashmir,all,All Industries,2015,57791775689.57
+ASI,Jammu and Kashmir,all,All Industries,2016,68617408350.74
+ASI,Jammu and Kashmir,all,All Industries,2017,100391315064.45
+ASI,Jammu and Kashmir,all,All Industries,2018,89960719637.27
+ASI,Jammu and Kashmir,all,All Industries,2019,86761762550.68
+ASI,Jammu and Kashmir,all,All Industries,2020,83288814867.71
+ASI,Jammu and Kashmir,all,All Industries,2021,80758449043.39
+ASI,Jammu and Kashmir,all,All Industries,2022,52955161730.72
+ASI,Jammu and Kashmir,all,All Industries,2023,55534841549.28
+ASI,Jammu and Kashmir,all,All Industries,2024,69617719680.79
+ASI,Karnataka,all,All Industries,2000,270361808234.85
+ASI,Karnataka,all,All Industries,2001,93383489893.52
+ASI,Karnataka,all,All Industries,2002,314547944707.72
+ASI,Karnataka,all,All Industries,2003,325637733324.2
+ASI,Karnataka,all,All Industries,2004,342459173734
+ASI,Karnataka,all,All Industries,2005,383622592436.18
+ASI,Karnataka,all,All Industries,2006,434792799116
+ASI,Karnataka,all,All Industries,2007,492249144620.87
+ASI,Karnataka,all,All Industries,2008,599384994544.58
+ASI,Karnataka,all,All Industries,2009,863597428950.42
+ASI,Karnataka,all,All Industries,2010,959334668079.58
+ASI,Karnataka,all,All Industries,2011,1086861371861.57
+ASI,Karnataka,all,All Industries,2012,1319214217934.29
+ASI,Karnataka,all,All Industries,2013,1451510963609.19
+ASI,Karnataka,all,All Industries,2014,1673104786108.72
+ASI,Karnataka,all,All Industries,2015,1690232414865.42
+ASI,Karnataka,all,All Industries,2016,1737357879536.85
+ASI,Karnataka,all,All Industries,2017,1812211439593.67
+ASI,Karnataka,all,All Industries,2018,1898916022628.53
+ASI,Karnataka,all,All Industries,2019,2071219241438.4
+ASI,Karnataka,all,All Industries,2020,2249282245559.42
+ASI,Karnataka,all,All Industries,2021,2216987981363.2
+ASI,Karnataka,all,All Industries,2022,2479469869697.19
+ASI,Karnataka,all,All Industries,2023,2513754760282.38
+ASI,Karnataka,all,All Industries,2024,2823475114182.61
+ASI,Kerala,all,All Industries,2000,63125624997.31
+ASI,Kerala,all,All Industries,2001,41278835007.14
+ASI,Kerala,all,All Industries,2002,72886966123.4
+ASI,Kerala,all,All Industries,2003,67948256099.22
+ASI,Kerala,all,All Industries,2004,67327386664
+ASI,Kerala,all,All Industries,2005,73865774110.54
+ASI,Kerala,all,All Industries,2006,76893683022.52
+ASI,Kerala,all,All Industries,2007,79271430372.52
+ASI,Kerala,all,All Industries,2008,91433621400.17
+ASI,Kerala,all,All Industries,2009,115417890993.88
+ASI,Kerala,all,All Industries,2010,122763229922.72
+ASI,Kerala,all,All Industries,2011,152632867029.79
+ASI,Kerala,all,All Industries,2012,154608640443.87
+ASI,Kerala,all,All Industries,2013,187036863271.36
+ASI,Kerala,all,All Industries,2014,234296508714.21
+ASI,Kerala,all,All Industries,2015,293498331859.48
+ASI,Kerala,all,All Industries,2016,384429241649
+ASI,Kerala,all,All Industries,2017,454835361842.19
+ASI,Kerala,all,All Industries,2018,433231693079.18
+ASI,Kerala,all,All Industries,2019,479601180153.33
+ASI,Kerala,all,All Industries,2020,562118166679.25
+ASI,Kerala,all,All Industries,2021,586634516067
+ASI,Kerala,all,All Industries,2022,538365362559.78
+ASI,Kerala,all,All Industries,2023,551962533820.3
+ASI,Kerala,all,All Industries,2024,608890861331.55
+ASI,Maharashtra,all,All Industries,2000,702797918514.06
+ASI,Maharashtra,all,All Industries,2001,411898041992.89
+ASI,Maharashtra,all,All Industries,2002,676238388045.13
+ASI,Maharashtra,all,All Industries,2003,763817359876.58
+ASI,Maharashtra,all,All Industries,2004,804143795869
+ASI,Maharashtra,all,All Industries,2005,958315154710
+ASI,Maharashtra,all,All Industries,2006,1018359935447.88
+ASI,Maharashtra,all,All Industries,2007,1204684125213.87
+ASI,Maharashtra,all,All Industries,2008,1372920179466.07
+ASI,Maharashtra,all,All Industries,2009,1762142458964.68
+ASI,Maharashtra,all,All Industries,2010,1859992282036.02
+ASI,Maharashtra,all,All Industries,2011,2326116067723.14
+ASI,Maharashtra,all,All Industries,2012,2609656147757.25
+ASI,Maharashtra,all,All Industries,2013,3449296202721.1
+ASI,Maharashtra,all,All Industries,2014,3263616001106.56
+ASI,Maharashtra,all,All Industries,2015,3371436630237.89
+ASI,Maharashtra,all,All Industries,2016,3461748988858.96
+ASI,Maharashtra,all,All Industries,2017,3379821590670.51
+ASI,Maharashtra,all,All Industries,2018,3578682291956.03
+ASI,Maharashtra,all,All Industries,2019,4238331299490.25
+ASI,Maharashtra,all,All Industries,2020,4232037560242.85
+ASI,Maharashtra,all,All Industries,2021,4310869586995.39
+ASI,Maharashtra,all,All Industries,2022,4429085202152.1
+ASI,Maharashtra,all,All Industries,2023,4934438405031.75
+ASI,Maharashtra,all,All Industries,2024,5522913608683.47
+ASI,Manipur,all,All Industries,2000,37654821
+ASI,Manipur,all,All Industries,2001,26969120
+ASI,Manipur,all,All Industries,2002,60372339
+ASI,Manipur,all,All Industries,2003,52007451
+ASI,Manipur,all,All Industries,2004,57887270
+ASI,Manipur,all,All Industries,2005,87556980
+ASI,Manipur,all,All Industries,2006,84713382
+ASI,Manipur,all,All Industries,2007,97040543
+ASI,Manipur,all,All Industries,2008,114052081
+ASI,Manipur,all,All Industries,2009,135320986
+ASI,Manipur,all,All Industries,2010,341100734
+ASI,Manipur,all,All Industries,2011,510112184
+ASI,Manipur,all,All Industries,2012,582592824
+ASI,Manipur,all,All Industries,2013,756126899
+ASI,Manipur,all,All Industries,2014,979313810
+ASI,Manipur,all,All Industries,2015,1137448304
+ASI,Manipur,all,All Industries,2016,1275358088
+ASI,Manipur,all,All Industries,2017,1532717660
+ASI,Manipur,all,All Industries,2018,1574860736
+ASI,Manipur,all,All Industries,2019,1508244512
+ASI,Manipur,all,All Industries,2020,1455322260
+ASI,Manipur,all,All Industries,2021,1822159087
+ASI,Manipur,all,All Industries,2022,1702798563
+ASI,Manipur,all,All Industries,2023,2004144275
+ASI,Manipur,all,All Industries,2024,2145976561
+ASI,Meghalaya,all,All Industries,2000,227689691
+ASI,Meghalaya,all,All Industries,2001,160514142
+ASI,Meghalaya,all,All Industries,2002,613172443
+ASI,Meghalaya,all,All Industries,2003,957887365
+ASI,Meghalaya,all,All Industries,2004,979781319
+ASI,Meghalaya,all,All Industries,2005,1455222618
+ASI,Meghalaya,all,All Industries,2006,3213343660
+ASI,Meghalaya,all,All Industries,2007,4467085935
+ASI,Meghalaya,all,All Industries,2008,6103289239
+ASI,Meghalaya,all,All Industries,2009,6066448708
+ASI,Meghalaya,all,All Industries,2010,14951065547
+ASI,Meghalaya,all,All Industries,2011,26404554336
+ASI,Meghalaya,all,All Industries,2012,28106616214
+ASI,Meghalaya,all,All Industries,2013,34900606923
+ASI,Meghalaya,all,All Industries,2014,36275790240
+ASI,Meghalaya,all,All Industries,2015,35031238742
+ASI,Meghalaya,all,All Industries,2016,29734948901
+ASI,Meghalaya,all,All Industries,2017,37715876750
+ASI,Meghalaya,all,All Industries,2018,35770101112
+ASI,Meghalaya,all,All Industries,2019,36224683952
+ASI,Meghalaya,all,All Industries,2020,35822369439
+ASI,Meghalaya,all,All Industries,2021,34781692899
+ASI,Meghalaya,all,All Industries,2022,32489331888
+ASI,Meghalaya,all,All Industries,2023,37590972807
+ASI,Meghalaya,all,All Industries,2024,49730403901
+ASI,Nagaland,all,All Industries,2000,221375284
+ASI,Nagaland,all,All Industries,2001,91328332
+ASI,Nagaland,all,All Industries,2002,173163681
+ASI,Nagaland,all,All Industries,2003,212667599
+ASI,Nagaland,all,All Industries,2004,276757822
+ASI,Nagaland,all,All Industries,2005,273976362
+ASI,Nagaland,all,All Industries,2006,289758123
+ASI,Nagaland,all,All Industries,2007,186216687
+ASI,Nagaland,all,All Industries,2008,279190654
+ASI,Nagaland,all,All Industries,2009,203157540
+ASI,Nagaland,all,All Industries,2010,2401855860
+ASI,Nagaland,all,All Industries,2011,1306708714
+ASI,Nagaland,all,All Industries,2012,1273129815
+ASI,Nagaland,all,All Industries,2013,1741152700
+ASI,Nagaland,all,All Industries,2014,1787163254
+ASI,Nagaland,all,All Industries,2015,2002881991
+ASI,Nagaland,all,All Industries,2016,2156855607
+ASI,Nagaland,all,All Industries,2017,2142161364
+ASI,Nagaland,all,All Industries,2018,2075942481
+ASI,Nagaland,all,All Industries,2019,2022092625
+ASI,Nagaland,all,All Industries,2020,1798227482
+ASI,Nagaland,all,All Industries,2021,1781847930
+ASI,Nagaland,all,All Industries,2022,1645847138
+ASI,Nagaland,all,All Industries,2023,1714189850
+ASI,Nagaland,all,All Industries,2024,1654827804
+ASI,Odisha,all,All Industries,2000,95632305283.93
+ASI,Odisha,all,All Industries,2001,54386048522.92
+ASI,Odisha,all,All Industries,2002,117853543073.91
+ASI,Odisha,all,All Industries,2003,106126052261.47
+ASI,Odisha,all,All Industries,2004,160091356635
+ASI,Odisha,all,All Industries,2005,140959991760.63
+ASI,Odisha,all,All Industries,2006,234855923818.77
+ASI,Odisha,all,All Industries,2007,295538334822.43
+ASI,Odisha,all,All Industries,2008,433090079700.55
+ASI,Odisha,all,All Industries,2009,545183317251.19
+ASI,Odisha,all,All Industries,2010,924156407377.44
+ASI,Odisha,all,All Industries,2011,1216628063373.65
+ASI,Odisha,all,All Industries,2012,1608052992432.12
+ASI,Odisha,all,All Industries,2013,1637751596398.14
+ASI,Odisha,all,All Industries,2014,2108659468418.28
+ASI,Odisha,all,All Industries,2015,2294788565839.92
+ASI,Odisha,all,All Industries,2016,2695782052969.4
+ASI,Odisha,all,All Industries,2017,3380062586976.61
+ASI,Odisha,all,All Industries,2018,3388906521122.88
+ASI,Odisha,all,All Industries,2019,3092758228505.15
+ASI,Odisha,all,All Industries,2020,3186701450160.06
+ASI,Odisha,all,All Industries,2021,3045825091416.17
+ASI,Odisha,all,All Industries,2022,3073533656241.52
+ASI,Odisha,all,All Industries,2023,3320711543634.94
+ASI,Odisha,all,All Industries,2024,3680962098193.91
+ASI,Punjab,all,All Industries,2000,99545638944.07
+ASI,Punjab,all,All Industries,2001,49057606169.98
+ASI,Punjab,all,All Industries,2002,83953727742.93
+ASI,Punjab,all,All Industries,2003,111489060606.03
+ASI,Punjab,all,All Industries,2004,89589388480
+ASI,Punjab,all,All Industries,2005,107131380487.3
+ASI,Punjab,all,All Industries,2006,139257918602.12
+ASI,Punjab,all,All Industries,2007,177934884705.93
+ASI,Punjab,all,All Industries,2008,217828499194.1
+ASI,Punjab,all,All Industries,2009,263749163940.09
+ASI,Punjab,all,All Industries,2010,259412789362.52
+ASI,Punjab,all,All Industries,2011,339075693871.6
+ASI,Punjab,all,All Industries,2012,373455055382.67
+ASI,Punjab,all,All Industries,2013,390692871976.72
+ASI,Punjab,all,All Industries,2014,393556201344.65
+ASI,Punjab,all,All Industries,2015,411401700810.09
+ASI,Punjab,all,All Industries,2016,438785470063.23
+ASI,Punjab,all,All Industries,2017,412811217566.04
+ASI,Punjab,all,All Industries,2018,471853560658.83
+ASI,Punjab,all,All Industries,2019,499057035402.15
+ASI,Punjab,all,All Industries,2020,562488907646.37
+ASI,Punjab,all,All Industries,2021,954660403163.06
+ASI,Punjab,all,All Industries,2022,1034787682736.22
+ASI,Punjab,all,All Industries,2023,1167358834637.45
+ASI,Punjab,all,All Industries,2024,1194618050022.71
+ASI,Rajasthan,all,All Industries,2000,199446342864.31
+ASI,Rajasthan,all,All Industries,2001,65216278342.74
+ASI,Rajasthan,all,All Industries,2002,142071293624.9
+ASI,Rajasthan,all,All Industries,2003,135501348737.55
+ASI,Rajasthan,all,All Industries,2004,133857104409
+ASI,Rajasthan,all,All Industries,2005,147679613501.61
+ASI,Rajasthan,all,All Industries,2006,162446376682.42
+ASI,Rajasthan,all,All Industries,2007,190898279246.49
+ASI,Rajasthan,all,All Industries,2008,225873591926.99
+ASI,Rajasthan,all,All Industries,2009,343748094426.3
+ASI,Rajasthan,all,All Industries,2010,348346788269.45
+ASI,Rajasthan,all,All Industries,2011,505163400316.81
+ASI,Rajasthan,all,All Industries,2012,530162503181.17
+ASI,Rajasthan,all,All Industries,2013,614216197005.35
+ASI,Rajasthan,all,All Industries,2014,714950240807.06
+ASI,Rajasthan,all,All Industries,2015,765438190141.3
+ASI,Rajasthan,all,All Industries,2016,846500409275.6
+ASI,Rajasthan,all,All Industries,2017,1008080531003.84
+ASI,Rajasthan,all,All Industries,2018,1092605596961.37
+ASI,Rajasthan,all,All Industries,2019,1227104913261.97
+ASI,Rajasthan,all,All Industries,2020,1306772592192.01
+ASI,Rajasthan,all,All Industries,2021,1408139470988.81
+ASI,Rajasthan,all,All Industries,2022,1365970117850.64
+ASI,Rajasthan,all,All Industries,2023,1763047307149.45
+ASI,Rajasthan,all,All Industries,2024,2029719756349.5
+ASI,Tamil Nadu,all,All Industries,2000,375039319196.49
+ASI,Tamil Nadu,all,All Industries,2001,187633905656.45
+ASI,Tamil Nadu,all,All Industries,2002,358324473622.12
+ASI,Tamil Nadu,all,All Industries,2003,431423640454.6
+ASI,Tamil Nadu,all,All Industries,2004,438856460572
+ASI,Tamil Nadu,all,All Industries,2005,509469044897.14
+ASI,Tamil Nadu,all,All Industries,2006,602916718602.3
+ASI,Tamil Nadu,all,All Industries,2007,738757216445.52
+ASI,Tamil Nadu,all,All Industries,2008,793361896960.3
+ASI,Tamil Nadu,all,All Industries,2009,974596626751.22
+ASI,Tamil Nadu,all,All Industries,2010,1273368562745.65
+ASI,Tamil Nadu,all,All Industries,2011,1479654289783.41
+ASI,Tamil Nadu,all,All Industries,2012,1614517111158
+ASI,Tamil Nadu,all,All Industries,2013,1872423248346.05
+ASI,Tamil Nadu,all,All Industries,2014,2708164632332.87
+ASI,Tamil Nadu,all,All Industries,2015,2213163363729.33
+ASI,Tamil Nadu,all,All Industries,2016,2379626426447.52
+ASI,Tamil Nadu,all,All Industries,2017,2824412802143.65
+ASI,Tamil Nadu,all,All Industries,2018,2772625796016.24
+ASI,Tamil Nadu,all,All Industries,2019,2827661472017.71
+ASI,Tamil Nadu,all,All Industries,2020,3072521836905.25
+ASI,Tamil Nadu,all,All Industries,2021,3015029124500.23
+ASI,Tamil Nadu,all,All Industries,2022,3031311955665
+ASI,Tamil Nadu,all,All Industries,2023,3269484973340.17
+ASI,Tamil Nadu,all,All Industries,2024,3742722498357.7
+ASI,Tripura,all,All Industries,2000,258757003
+ASI,Tripura,all,All Industries,2001,46900610
+ASI,Tripura,all,All Industries,2002,334666558
+ASI,Tripura,all,All Industries,2003,472358122
+ASI,Tripura,all,All Industries,2004,496608344
+ASI,Tripura,all,All Industries,2005,606408605
+ASI,Tripura,all,All Industries,2006,1218612755
+ASI,Tripura,all,All Industries,2007,2144707688
+ASI,Tripura,all,All Industries,2008,2449400660
+ASI,Tripura,all,All Industries,2009,4133365624
+ASI,Tripura,all,All Industries,2010,6638426093
+ASI,Tripura,all,All Industries,2011,3903649482
+ASI,Tripura,all,All Industries,2012,3509493856
+ASI,Tripura,all,All Industries,2013,3392709385
+ASI,Tripura,all,All Industries,2014,2722120240
+ASI,Tripura,all,All Industries,2015,3242839941
+ASI,Tripura,all,All Industries,2016,4429390582
+ASI,Tripura,all,All Industries,2017,4635684298
+ASI,Tripura,all,All Industries,2018,4345904982
+ASI,Tripura,all,All Industries,2019,4578100567
+ASI,Tripura,all,All Industries,2020,4999109351
+ASI,Tripura,all,All Industries,2021,4538191953
+ASI,Tripura,all,All Industries,2022,3419998790
+ASI,Tripura,all,All Industries,2023,5077762490
+ASI,Tripura,all,All Industries,2024,6044171265
+ASI,Uttar Pradesh,all,All Industries,2000,390819626736.32
+ASI,Uttar Pradesh,all,All Industries,2001,156193845443.85
+ASI,Uttar Pradesh,all,All Industries,2002,300331486430.57
+ASI,Uttar Pradesh,all,All Industries,2003,278885951993.49
+ASI,Uttar Pradesh,all,All Industries,2004,283315423153
+ASI,Uttar Pradesh,all,All Industries,2005,311851601028.52
+ASI,Uttar Pradesh,all,All Industries,2006,376268344509.63
+ASI,Uttar Pradesh,all,All Industries,2007,448566846215.47
+ASI,Uttar Pradesh,all,All Industries,2008,584500156399.35
+ASI,Uttar Pradesh,all,All Industries,2009,623497334206.65
+ASI,Uttar Pradesh,all,All Industries,2010,685451051490.82
+ASI,Uttar Pradesh,all,All Industries,2011,748558184528.84
+ASI,Uttar Pradesh,all,All Industries,2012,906474171497.5
+ASI,Uttar Pradesh,all,All Industries,2013,1027114136639.66
+ASI,Uttar Pradesh,all,All Industries,2014,1024362718995.62
+ASI,Uttar Pradesh,all,All Industries,2015,1089683524466.93
+ASI,Uttar Pradesh,all,All Industries,2016,1269277357776.95
+ASI,Uttar Pradesh,all,All Industries,2017,1327069860854.77
+ASI,Uttar Pradesh,all,All Industries,2018,1380538667596.41
+ASI,Uttar Pradesh,all,All Industries,2019,1439204991942.27
+ASI,Uttar Pradesh,all,All Industries,2020,1529477154514.88
+ASI,Uttar Pradesh,all,All Industries,2021,1733487483427.56
+ASI,Uttar Pradesh,all,All Industries,2022,1803563779225.28
+ASI,Uttar Pradesh,all,All Industries,2023,2287128266836.69
+ASI,Uttar Pradesh,all,All Industries,2024,2582558667860.54
+ASI,West Bengal,all,All Industries,2000,173669590476.99
+ASI,West Bengal,all,All Industries,2001,91097881609.85
+ASI,West Bengal,all,All Industries,2002,249044990998.51
+ASI,West Bengal,all,All Industries,2003,245750499118.34
+ASI,West Bengal,all,All Industries,2004,233831225907
+ASI,West Bengal,all,All Industries,2005,243821937185.55
+ASI,West Bengal,all,All Industries,2006,263232341258.18
+ASI,West Bengal,all,All Industries,2007,229526962099.38
+ASI,West Bengal,all,All Industries,2008,323315108231.72
+ASI,West Bengal,all,All Industries,2009,410629595053.41
+ASI,West Bengal,all,All Industries,2010,592011033160.44
+ASI,West Bengal,all,All Industries,2011,593279555252.08
+ASI,West Bengal,all,All Industries,2012,716993444373.61
+ASI,West Bengal,all,All Industries,2013,820669467336.24
+ASI,West Bengal,all,All Industries,2014,809466055163.37
+ASI,West Bengal,all,All Industries,2015,862679908544.87
+ASI,West Bengal,all,All Industries,2016,916855165169.99
+ASI,West Bengal,all,All Industries,2017,1138372810962.95
+ASI,West Bengal,all,All Industries,2018,1172272727193.19
+ASI,West Bengal,all,All Industries,2019,1241840970833.37
+ASI,West Bengal,all,All Industries,2020,1330088862313.81
+ASI,West Bengal,all,All Industries,2021,1252754438054.39
+ASI,West Bengal,all,All Industries,2022,1298274439246.38
+ASI,West Bengal,all,All Industries,2023,1417642155771.03
+ASI,West Bengal,all,All Industries,2024,1540866965608.02
+ASI,Andaman and Nicobar Islands,all,All Industries,2000,216912789
+ASI,Andaman and Nicobar Islands,all,All Industries,2001,185448884
+ASI,Andaman and Nicobar Islands,all,All Industries,2002,202929685
+ASI,Andaman and Nicobar Islands,all,All Industries,2003,107769205
+ASI,Andaman and Nicobar Islands,all,All Industries,2004,864940067
+ASI,Andaman and Nicobar Islands,all,All Industries,2005,769605660
+ASI,Andaman and Nicobar Islands,all,All Industries,2006,730371587
+ASI,Andaman and Nicobar Islands,all,All Industries,2007,665545319
+ASI,Andaman and Nicobar Islands,all,All Industries,2008,586986586
+ASI,Andaman and Nicobar Islands,all,All Industries,2009,550008846
+ASI,Andaman and Nicobar Islands,all,All Industries,2010,778022418
+ASI,Andaman and Nicobar Islands,all,All Industries,2011,396045338
+ASI,Andaman and Nicobar Islands,all,All Industries,2012,390556754
+ASI,Andaman and Nicobar Islands,all,All Industries,2013,325574976
+ASI,Andaman and Nicobar Islands,all,All Industries,2014,318522092
+ASI,Andaman and Nicobar Islands,all,All Industries,2015,230911863
+ASI,Andaman and Nicobar Islands,all,All Industries,2016,190369639
+ASI,Andaman and Nicobar Islands,all,All Industries,2017,153584379
+ASI,Andaman and Nicobar Islands,all,All Industries,2018,214224008
+ASI,Andaman and Nicobar Islands,all,All Industries,2019,151097699
+ASI,Andaman and Nicobar Islands,all,All Industries,2020,137775591
+ASI,Andaman and Nicobar Islands,all,All Industries,2021,143213280
+ASI,Andaman and Nicobar Islands,all,All Industries,2022,161651113
+ASI,Andaman and Nicobar Islands,all,All Industries,2023,152872157
+ASI,Andaman and Nicobar Islands,all,All Industries,2024,171336229
+ASI,Chandigarh,all,All Industries,2000,2569301509.91
+ASI,Chandigarh,all,All Industries,2001,1102560574.12
+ASI,Chandigarh,all,All Industries,2002,2774229617.5
+ASI,Chandigarh,all,All Industries,2003,2800464149.25
+ASI,Chandigarh,all,All Industries,2004,3076562949
+ASI,Chandigarh,all,All Industries,2005,3853342721.43
+ASI,Chandigarh,all,All Industries,2006,3771647356.16
+ASI,Chandigarh,all,All Industries,2007,5581491627.3
+ASI,Chandigarh,all,All Industries,2008,5164274852.76
+ASI,Chandigarh,all,All Industries,2009,6894497021.07
+ASI,Chandigarh,all,All Industries,2010,5947558410.55
+ASI,Chandigarh,all,All Industries,2011,8657299636.66
+ASI,Chandigarh,all,All Industries,2012,11903225769.3
+ASI,Chandigarh,all,All Industries,2013,8534501175.36
+ASI,Chandigarh,all,All Industries,2014,17738061033.66
+ASI,Chandigarh,all,All Industries,2015,8262291265.32
+ASI,Chandigarh,all,All Industries,2016,10978651895.29
+ASI,Chandigarh,all,All Industries,2017,12944733888.64
+ASI,Chandigarh,all,All Industries,2018,10339448023.52
+ASI,Chandigarh,all,All Industries,2019,9855321640.55
+ASI,Chandigarh,all,All Industries,2020,9662628296
+ASI,Chandigarh,all,All Industries,2021,10199085244.5
+ASI,Chandigarh,all,All Industries,2022,9332255042.7
+ASI,Chandigarh,all,All Industries,2023,14313551370
+ASI,Chandigarh,all,All Industries,2024,14734129002
+ASI,Dadra and Nagar Haveli,all,All Industries,2000,29005082295.78
+ASI,Dadra and Nagar Haveli,all,All Industries,2001,12933503207.84
+ASI,Dadra and Nagar Haveli,all,All Industries,2002,44596026999.22
+ASI,Dadra and Nagar Haveli,all,All Industries,2003,40370212477.02
+ASI,Dadra and Nagar Haveli,all,All Industries,2004,44622180513
+ASI,Dadra and Nagar Haveli,all,All Industries,2005,63183270156.82
+ASI,Dadra and Nagar Haveli,all,All Industries,2006,64647195757.79
+ASI,Dadra and Nagar Haveli,all,All Industries,2007,79404026722.9
+ASI,Dadra and Nagar Haveli,all,All Industries,2008,89913721836.26
+ASI,Dadra and Nagar Haveli,all,All Industries,2009,130337999766.43
+ASI,Dadra and Nagar Haveli,all,All Industries,2010,171044098594.13
+ASI,Dadra and Nagar Haveli,all,All Industries,2011,187090561860.48
+ASI,Dadra and Nagar Haveli,all,All Industries,2012,210667549080.32
+ASI,Dadra and Nagar Haveli,all,All Industries,2013,196947557659.32
+ASI,Dadra and Nagar Haveli,all,All Industries,2014,341022106561.03
+ASI,Dadra and Nagar Haveli,all,All Industries,2015,238662915737.65
+ASI,Dadra and Nagar Haveli,all,All Industries,2016,223124430508.94
+ASI,Dadra and Nagar Haveli,all,All Industries,2017,300360195227.26
+ASI,Dadra and Nagar Haveli,all,All Industries,2018,301152956271.37
+ASI,Dadra and Nagar Haveli,all,All Industries,2019,310254129140.67
+ASI,Dadra and Nagar Haveli,all,All Industries,2020,295879314695.75
+ASI,Daman and Diu,all,All Industries,2000,15891892115.45
+ASI,Daman and Diu,all,All Industries,2001,3957986998.36
+ASI,Daman and Diu,all,All Industries,2002,20445413480.98
+ASI,Daman and Diu,all,All Industries,2003,29957353572.91
+ASI,Daman and Diu,all,All Industries,2004,21950882530
+ASI,Daman and Diu,all,All Industries,2005,24448525310.75
+ASI,Daman and Diu,all,All Industries,2006,39295999955.41
+ASI,Daman and Diu,all,All Industries,2007,37666296548.3
+ASI,Daman and Diu,all,All Industries,2008,43093805627.05
+ASI,Daman and Diu,all,All Industries,2009,47296868151.99
+ASI,Daman and Diu,all,All Industries,2010,62425293596.48
+ASI,Daman and Diu,all,All Industries,2011,64610926930.17
+ASI,Daman and Diu,all,All Industries,2012,72948837715.07
+ASI,Daman and Diu,all,All Industries,2013,92262451641.49
+ASI,Daman and Diu,all,All Industries,2014,102788780387.02
+ASI,Daman and Diu,all,All Industries,2015,94909898346.35
+ASI,Daman and Diu,all,All Industries,2016,117739074061.1
+ASI,Daman and Diu,all,All Industries,2017,119705714716.08
+ASI,Daman and Diu,all,All Industries,2018,114898160360.59
+ASI,Daman and Diu,all,All Industries,2019,113513854268.28
+ASI,Daman and Diu,all,All Industries,2020,123940763341.88
+ASI,Delhi,all,All Industries,2000,20294198598.23
+ASI,Delhi,all,All Industries,2001,8303618678.75
+ASI,Delhi,all,All Industries,2002,22459141931.61
+ASI,Delhi,all,All Industries,2003,24877477071.91
+ASI,Delhi,all,All Industries,2004,19267753210
+ASI,Delhi,all,All Industries,2005,23560243883.64
+ASI,Delhi,all,All Industries,2006,25874005622.44
+ASI,Delhi,all,All Industries,2007,29008454946.77
+ASI,Delhi,all,All Industries,2008,29234735163.56
+ASI,Delhi,all,All Industries,2009,29628014101.18
+ASI,Delhi,all,All Industries,2010,38651649922.1
+ASI,Delhi,all,All Industries,2011,44692069309.67
+ASI,Delhi,all,All Industries,2012,88734340909.34
+ASI,Delhi,all,All Industries,2013,106064993978.08
+ASI,Delhi,all,All Industries,2014,57257970567.02
+ASI,Delhi,all,All Industries,2015,71377449403.07
+ASI,Delhi,all,All Industries,2016,63422239545.37
+ASI,Delhi,all,All Industries,2017,60299420880.62
+ASI,Delhi,all,All Industries,2018,63445691857.2
+ASI,Delhi,all,All Industries,2019,73584771761.89
+ASI,Delhi,all,All Industries,2020,68888752754.38
+ASI,Delhi,all,All Industries,2021,77767815606.98
+ASI,Delhi,all,All Industries,2022,58650669890.16
+ASI,Delhi,all,All Industries,2023,80707810309.87
+ASI,Delhi,all,All Industries,2024,67915132911.44
+ASI,Puducherry,all,All Industries,2000,13660626095.74
+ASI,Puducherry,all,All Industries,2001,7269014337.13
+ASI,Puducherry,all,All Industries,2002,17876283630.67
+ASI,Puducherry,all,All Industries,2003,19744183302.5
+ASI,Puducherry,all,All Industries,2004,21953744913
+ASI,Puducherry,all,All Industries,2005,17534069334.59
+ASI,Puducherry,all,All Industries,2006,23518619554.04
+ASI,Puducherry,all,All Industries,2007,24487027098.02
+ASI,Puducherry,all,All Industries,2008,30098945426.09
+ASI,Puducherry,all,All Industries,2009,31639476418.48
+ASI,Puducherry,all,All Industries,2010,28490320904.39
+ASI,Puducherry,all,All Industries,2011,27431033000.05
+ASI,Puducherry,all,All Industries,2012,39096991987.29
+ASI,Puducherry,all,All Industries,2013,50774732687.66
+ASI,Puducherry,all,All Industries,2014,44012572185.99
+ASI,Puducherry,all,All Industries,2015,50369743094.23
+ASI,Puducherry,all,All Industries,2016,47145104307.5
+ASI,Puducherry,all,All Industries,2017,47911899581.52
+ASI,Puducherry,all,All Industries,2018,44763250570.17
+ASI,Puducherry,all,All Industries,2019,54146837784.51
+ASI,Puducherry,all,All Industries,2020,64217727158.35
+ASI,Puducherry,all,All Industries,2021,62853249396.42
+ASI,Puducherry,all,All Industries,2022,52730284294.18
+ASI,Puducherry,all,All Industries,2023,64621479983
+ASI,Puducherry,all,All Industries,2024,69898512408.8
+ASI,Madhya Pradesh,all,All Industries,2000,256798855272.79
+ASI,Madhya Pradesh,all,All Industries,2001,76312442193.32
+ASI,Madhya Pradesh,all,All Industries,2002,131748755990.58
+ASI,Madhya Pradesh,all,All Industries,2003,138248548525.22
+ASI,Madhya Pradesh,all,All Industries,2004,135355430010
+ASI,Madhya Pradesh,all,All Industries,2005,173887592284.53
+ASI,Madhya Pradesh,all,All Industries,2006,189902602682.84
+ASI,Madhya Pradesh,all,All Industries,2007,212624551770.08
+ASI,Madhya Pradesh,all,All Industries,2008,244178987404.81
+ASI,Madhya Pradesh,all,All Industries,2009,279837045993.61
+ASI,Madhya Pradesh,all,All Industries,2010,296241388088.42
+ASI,Madhya Pradesh,all,All Industries,2011,463539156464.57
+ASI,Madhya Pradesh,all,All Industries,2012,499061491173.12
+ASI,Madhya Pradesh,all,All Industries,2013,1365797710573.11
+ASI,Madhya Pradesh,all,All Industries,2014,860870735903.48
+ASI,Madhya Pradesh,all,All Industries,2015,972965845496.98
+ASI,Madhya Pradesh,all,All Industries,2016,1372853349685.26
+ASI,Madhya Pradesh,all,All Industries,2017,1493201158941.59
+ASI,Madhya Pradesh,all,All Industries,2018,1539361019566.57
+ASI,Madhya Pradesh,all,All Industries,2019,1560444275123.13
+ASI,Madhya Pradesh,all,All Industries,2020,1874164152313.28
+ASI,Madhya Pradesh,all,All Industries,2021,1848335271524.12
+ASI,Madhya Pradesh,all,All Industries,2022,1885485679884.54
+ASI,Madhya Pradesh,all,All Industries,2023,1913932699909.05
+ASI,Madhya Pradesh,all,All Industries,2024,2430808198189.86
+ASI,Uttarakhand,all,All Industries,2001,16921938645.95
+ASI,Uttarakhand,all,All Industries,2002,19658363222.12
+ASI,Uttarakhand,all,All Industries,2003,20443026909.47
+ASI,Uttarakhand,all,All Industries,2004,21556897611
+ASI,Uttarakhand,all,All Industries,2005,28753390954.11
+ASI,Uttarakhand,all,All Industries,2006,41998416848.66
+ASI,Uttarakhand,all,All Industries,2007,88275432933.76
+ASI,Uttarakhand,all,All Industries,2008,129705182701.98
+ASI,Uttarakhand,all,All Industries,2009,218548912996.51
+ASI,Uttarakhand,all,All Industries,2010,325404315785.64
+ASI,Uttarakhand,all,All Industries,2011,361410736671.52
+ASI,Uttarakhand,all,All Industries,2012,506686272760.79
+ASI,Uttarakhand,all,All Industries,2013,529980324913.86
+ASI,Uttarakhand,all,All Industries,2014,547932712122.01
+ASI,Uttarakhand,all,All Industries,2015,510422796146.9
+ASI,Uttarakhand,all,All Industries,2016,555320290389.92
+ASI,Uttarakhand,all,All Industries,2017,587061241630.05
+ASI,Uttarakhand,all,All Industries,2018,583686713123.08
+ASI,Uttarakhand,all,All Industries,2019,560527387964.15
+ASI,Uttarakhand,all,All Industries,2020,584157089262.47
+ASI,Uttarakhand,all,All Industries,2021,546323707772.4
+ASI,Uttarakhand,all,All Industries,2022,565047142622.96
+ASI,Uttarakhand,all,All Industries,2023,857591659323.9
+ASI,Uttarakhand,all,All Industries,2024,634075693273.86
+ASI,Jharkhand,all,All Industries,2001,96432640231.17
+ASI,Jharkhand,all,All Industries,2002,159630275763.43
+ASI,Jharkhand,all,All Industries,2003,157288199660.82
+ASI,Jharkhand,all,All Industries,2004,151642278051
+ASI,Jharkhand,all,All Industries,2005,162027313866.83
+ASI,Jharkhand,all,All Industries,2006,187795929320.79
+ASI,Jharkhand,all,All Industries,2007,206115158610.97
+ASI,Jharkhand,all,All Industries,2008,223850446373.82
+ASI,Jharkhand,all,All Industries,2009,304961952583.94
+ASI,Jharkhand,all,All Industries,2010,343747546346.84
+ASI,Jharkhand,all,All Industries,2011,636414055167.67
+ASI,Jharkhand,all,All Industries,2012,674257833632.34
+ASI,Jharkhand,all,All Industries,2013,672847201463.85
+ASI,Jharkhand,all,All Industries,2014,713488155435.39
+ASI,Jharkhand,all,All Industries,2015,756653265947.92
+ASI,Jharkhand,all,All Industries,2016,744310172054.59
+ASI,Jharkhand,all,All Industries,2017,1032896952700.85
+ASI,Jharkhand,all,All Industries,2018,1054357454509.15
+ASI,Jharkhand,all,All Industries,2019,1021205101979.46
+ASI,Jharkhand,all,All Industries,2020,989280347535.71
+ASI,Jharkhand,all,All Industries,2021,903831741417.98
+ASI,Jharkhand,all,All Industries,2022,919050297003.12
+ASI,Jharkhand,all,All Industries,2023,935929628770.2
+ASI,Jharkhand,all,All Industries,2024,1066108225135.17
+ASI,Chhattisgarh,all,All Industries,2001,56512507548.39
+ASI,Chhattisgarh,all,All Industries,2002,118631600189.1
+ASI,Chhattisgarh,all,All Industries,2003,72836008251.21
+ASI,Chhattisgarh,all,All Industries,2004,84176613939
+ASI,Chhattisgarh,all,All Industries,2005,122617619776.08
+ASI,Chhattisgarh,all,All Industries,2006,153357329807.01
+ASI,Chhattisgarh,all,All Industries,2007,206149103956.89
+ASI,Chhattisgarh,all,All Industries,2008,229482851417.02
+ASI,Chhattisgarh,all,All Industries,2009,281505735873.16
+ASI,Chhattisgarh,all,All Industries,2010,334003835219.66
+ASI,Chhattisgarh,all,All Industries,2011,347461497476.01
+ASI,Chhattisgarh,all,All Industries,2012,506323898209.36
+ASI,Chhattisgarh,all,All Industries,2013,603077291230.27
+ASI,Chhattisgarh,all,All Industries,2014,640805408217.1
+ASI,Chhattisgarh,all,All Industries,2015,779347097951.64
+ASI,Chhattisgarh,all,All Industries,2016,860119346953.21
+ASI,Chhattisgarh,all,All Industries,2017,1251374021882.94
+ASI,Chhattisgarh,all,All Industries,2018,1126522556537.11
+ASI,Chhattisgarh,all,All Industries,2019,1152369825044.23
+ASI,Chhattisgarh,all,All Industries,2020,1146636375623.13
+ASI,Chhattisgarh,all,All Industries,2021,1007329370705.85
+ASI,Chhattisgarh,all,All Industries,2022,1034105246783.39
+ASI,Chhattisgarh,all,All Industries,2023,1017915477755.71
+ASI,Chhattisgarh,all,All Industries,2024,1307560981648.28
+ASI,Sikkim,all,All Industries,2010,9082473941
+ASI,Sikkim,all,All Industries,2011,11084095079
+ASI,Sikkim,all,All Industries,2012,11392373526
+ASI,Sikkim,all,All Industries,2013,14407506558
+ASI,Sikkim,all,All Industries,2014,17393784212
+ASI,Sikkim,all,All Industries,2015,17624803631
+ASI,Sikkim,all,All Industries,2016,33307694452
+ASI,Sikkim,all,All Industries,2017,71006947270
+ASI,Sikkim,all,All Industries,2018,70520649735
+ASI,Sikkim,all,All Industries,2019,74355466038
+ASI,Sikkim,all,All Industries,2020,73410631243
+ASI,Sikkim,all,All Industries,2021,55688361687
+ASI,Sikkim,all,All Industries,2022,50214819285
+ASI,Sikkim,all,All Industries,2023,55227160720
+ASI,Sikkim,all,All Industries,2024,52529416653
+ASI,Telangana,all,All Industries,2013,584729744323.5
+ASI,Telangana,all,All Industries,2014,569443625107.85
+ASI,Telangana,all,All Industries,2015,573929609597.27
+ASI,Telangana,all,All Industries,2016,769431670212.67
+ASI,Telangana,all,All Industries,2017,693197231935.89
+ASI,Telangana,all,All Industries,2018,809909831344.58
+ASI,Telangana,all,All Industries,2019,995513409346.66
+ASI,Telangana,all,All Industries,2020,969000397181.44
+ASI,Telangana,all,All Industries,2021,1053933266041.59
+ASI,Telangana,all,All Industries,2022,1069349258266.01
+ASI,Telangana,all,All Industries,2023,1155565479519.92
+ASI,Telangana,all,All Industries,2024,1230557426425.89
+ASI,Arunachal Pradesh,all,All Industries,2015,1917546240
+ASI,Arunachal Pradesh,all,All Industries,2016,2092883364
+ASI,Arunachal Pradesh,all,All Industries,2017,1998196004
+ASI,Arunachal Pradesh,all,All Industries,2018,1923636665
+ASI,Arunachal Pradesh,all,All Industries,2019,1713929956
+ASI,Arunachal Pradesh,all,All Industries,2020,1609976279
+ASI,Arunachal Pradesh,all,All Industries,2021,1598538426
+ASI,Arunachal Pradesh,all,All Industries,2022,79844045374
+ASI,Arunachal Pradesh,all,All Industries,2023,5034005813
+ASI,Arunachal Pradesh,all,All Industries,2024,4765020597
+ASI,Mizoram,all,All Industries,2020,543641110
+ASI,Mizoram,all,All Industries,2021,585031137
+ASI,Mizoram,all,All Industries,2022,393016242
+ASI,Mizoram,all,All Industries,2023,530711890
+ASI,Mizoram,all,All Industries,2024,484220708
+ASI,Ladakh,all,All Industries,2020,7413666496
+ASI,Ladakh,all,All Industries,2021,7003430752
+ASI,Ladakh,all,All Industries,2022,547835456
+ASI,Ladakh,all,All Industries,2023,784374079
+ASI,Ladakh,all,All Industries,2024,1095834615
+ASI,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2021,421100538870.87
+ASI,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2022,346458258601.09
+ASI,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2023,396036872275.92
+ASI,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2024,450998085721.91
+ASI,Lakshadweep,all,All Industries,2024,5427497
+,,,,,
+,,,,,
+Units,INR

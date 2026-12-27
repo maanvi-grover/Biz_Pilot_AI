@@ -1,0 +1,624 @@
+{
+  "customer_segmentation": {
+    "model_name": "K-Means Customer Segmentation",
+    "artifact": "models/customer_kmeans.joblib",
+    "data_scope": "global_us_proxy",
+    "features_used": [
+      "age",
+      "purchase_amount_usd",
+      "previous_purchases",
+      "review_rating",
+      "freq_days"
+    ],
+    "excluded_features_note": "Excluded used_discount, used_promo, and is_subscribed due to confirmed synthetic 0% Female vs 63.2% Male dataset artifact.",
+    "hyperparameters_tuned": {
+      "n_clusters (k)": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "init": "k-means++",
+      "n_init": 20,
+      "max_iter": 300
+    },
+    "selection_rule": "Highest Silhouette score among actionable k in [3..6]",
+    "best_k": 3,
+    "best_silhouette": 0.1948,
+    "tuning_log": [
+      {
+        "k": 2,
+        "inertia": 16530.09,
+        "silhouette": 0.1557,
+        "calinski_harabasz": 700.35,
+        "davies_bouldin": 2.2663
+      },
+      {
+        "k": 3,
+        "inertia": 13357.74,
+        "silhouette": 0.1948,
+        "calinski_harabasz": 896.0,
+        "davies_bouldin": 1.7841
+      },
+      {
+        "k": 4,
+        "inertia": 11819.61,
+        "silhouette": 0.182,
+        "calinski_harabasz": 843.88,
+        "davies_bouldin": 1.6045
+      },
+      {
+        "k": 5,
+        "inertia": 10565.09,
+        "silhouette": 0.1926,
+        "calinski_harabasz": 823.5,
+        "davies_bouldin": 1.432
+      },
+      {
+        "k": 6,
+        "inertia": 9627.94,
+        "silhouette": 0.1916,
+        "calinski_harabasz": 798.55,
+        "davies_bouldin": 1.3664
+      },
+      {
+        "k": 7,
+        "inertia": 8964.05,
+        "silhouette": 0.1947,
+        "calinski_harabasz": 762.61,
+        "davies_bouldin": 1.3081
+      },
+      {
+        "k": 8,
+        "inertia": 8354.13,
+        "silhouette": 0.1977,
+        "calinski_harabasz": 741.82,
+        "davies_bouldin": 1.2507
+      }
+    ],
+    "personas": [
+      {
+        "cluster_id": 0,
+        "persona_name": "Mid-Age Frequent Shoppers",
+        "size": 1646,
+        "share_pct": 42.2,
+        "avg_age": 42.1,
+        "avg_spend_usd": 59.03,
+        "avg_previous_purchases": 12.9,
+        "avg_review_rating": 3.75,
+        "avg_purchase_gap_days": 41.6,
+        "top_category": "Clothing",
+        "top_season": "Spring"
+      },
+      {
+        "cluster_id": 1,
+        "persona_name": "Mid-Age Frequent Repeat Buyers",
+        "size": 1682,
+        "share_pct": 43.1,
+        "avg_age": 45.8,
+        "avg_spend_usd": 60.35,
+        "avg_previous_purchases": 37.8,
+        "avg_review_rating": 3.74,
+        "avg_purchase_gap_days": 41.9,
+        "top_category": "Clothing",
+        "top_season": "Spring"
+      },
+      {
+        "cluster_id": 2,
+        "persona_name": "Mid-Age Occasional Shoppers",
+        "size": 572,
+        "share_pct": 14.7,
+        "avg_age": 44.7,
+        "avg_spend_usd": 60.17,
+        "avg_previous_purchases": 24.6,
+        "avg_review_rating": 3.76,
+        "avg_purchase_gap_days": 365.0,
+        "top_category": "Clothing",
+        "top_season": "Fall"
+      }
+    ]
+  },
+  "pincode_clustering": {
+    "model_name": "K-Means Delhi Pincode Opportunity Clustering",
+    "artifact": "models/pincode_kmeans.joblib",
+    "cluster_lookup_csv": "data/processed/delhi_pincode_clusters.csv",
+    "data_scope": "central_delhi_only",
+    "pincodes_modeled": 86,
+    "min_business_filter": 10,
+    "features_used": [
+      "log_total_businesses",
+      "recent_share_pct",
+      "sector_diversity"
+    ],
+    "hyperparameters_tuned": {
+      "n_clusters (k)": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "init": "k-means++",
+      "n_init": 20,
+      "max_iter": 300
+    },
+    "selection_rule": "Highest Silhouette score among actionable k in [3..5]",
+    "best_k": 4,
+    "best_silhouette": 0.3824,
+    "tuning_log": [
+      {
+        "k": 2,
+        "inertia": 147.17,
+        "silhouette": 0.3595,
+        "calinski_harabasz": 63.26,
+        "davies_bouldin": 1.0492
+      },
+      {
+        "k": 3,
+        "inertia": 98.23,
+        "silhouette": 0.3816,
+        "calinski_harabasz": 67.5,
+        "davies_bouldin": 0.9402
+      },
+      {
+        "k": 4,
+        "inertia": 73.13,
+        "silhouette": 0.3824,
+        "calinski_harabasz": 69.09,
+        "davies_bouldin": 0.8168
+      },
+      {
+        "k": 5,
+        "inertia": 58.19,
+        "silhouette": 0.3422,
+        "calinski_harabasz": 69.53,
+        "davies_bouldin": 0.9011
+      },
+      {
+        "k": 6,
+        "inertia": 47.59,
+        "silhouette": 0.3666,
+        "calinski_harabasz": 70.74,
+        "davies_bouldin": 0.823
+      }
+    ],
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "label": "Emerging Fast-Growth Pocket",
+        "pincode_count": 10,
+        "avg_total_businesses": 18.9,
+        "avg_recent_share_pct": 54.5,
+        "avg_sector_diversity": 7.4,
+        "sample_pincodes": [
+          "110043",
+          "110004",
+          "110010",
+          "110081",
+          "110013"
+        ]
+      },
+      {
+        "cluster_id": 1,
+        "label": "Low-Density Developing Zone",
+        "pincode_count": 24,
+        "avg_total_businesses": 21.0,
+        "avg_recent_share_pct": 30.4,
+        "avg_sector_diversity": 7.2,
+        "sample_pincodes": [
+          "110039",
+          "110040",
+          "110095",
+          "110063",
+          "110037"
+        ]
+      },
+      {
+        "cluster_id": 2,
+        "label": "High-Density Growing Hub",
+        "pincode_count": 14,
+        "avg_total_businesses": 5035.4,
+        "avg_recent_share_pct": 52.7,
+        "avg_sector_diversity": 12.0,
+        "sample_pincodes": [
+          "110006",
+          "110005",
+          "110055",
+          "110008",
+          "110002"
+        ]
+      },
+      {
+        "cluster_id": 3,
+        "label": "Saturated Established Hub",
+        "pincode_count": 38,
+        "avg_total_businesses": 79.1,
+        "avg_recent_share_pct": 39.4,
+        "avg_sector_diversity": 10.8,
+        "sample_pincodes": [
+          "110015",
+          "110035",
+          "110092",
+          "110028",
+          "110009"
+        ]
+      }
+    ]
+  },
+  "cosmetics_price_model": {
+    "model_name": "India Cosmetics Price Positioning Regressor",
+    "artifact": "models/cosmetics_price_model.joblib",
+    "data_scope": "india_verified",
+    "rows_train": 6841,
+    "rows_test": 1711,
+    "target": "log1p(price_inr) -> inverted back to INR",
+    "features_categorical": [
+      "category",
+      "subcategory",
+      "website",
+      "form_clean",
+      "type_clean"
+    ],
+    "features_numerical": [
+      "rating",
+      "log_reviews",
+      "has_ingredients_num"
+    ],
+    "cv_strategy": "5-fold CV optimizing neg_mean_absolute_error on log-price",
+    "model_comparison": [
+      {
+        "model": "Ridge",
+        "best_params": {
+          "alpha": 0.1
+        },
+        "cv_mae_log": 0.565,
+        "test_mae_log": 0.5817,
+        "test_r2_log": 0.606,
+        "test_mae_inr": 1025.03,
+        "test_rmse_inr": 2201.63,
+        "test_r2_inr": 0.3733,
+        "test_median_ape_pct": 41.3
+      },
+      {
+        "model": "RandomForest",
+        "best_params": {
+          "n_estimators": 250,
+          "min_samples_split": 5,
+          "min_samples_leaf": 2,
+          "max_features": 0.7,
+          "max_depth": 20
+        },
+        "cv_mae_log": 0.4778,
+        "test_mae_log": 0.4928,
+        "test_r2_log": 0.6742,
+        "test_mae_inr": 871.5,
+        "test_rmse_inr": 2069.94,
+        "test_r2_inr": 0.446,
+        "test_median_ape_pct": 33.4
+      },
+      {
+        "model": "GradientBoosting",
+        "best_params": {
+          "subsample": 0.8,
+          "n_estimators": 300,
+          "min_samples_leaf": 3,
+          "max_depth": 6,
+          "learning_rate": 0.05
+        },
+        "cv_mae_log": 0.4882,
+        "test_mae_log": 0.4976,
+        "test_r2_log": 0.6796,
+        "test_mae_inr": 880.1,
+        "test_rmse_inr": 2050.41,
+        "test_r2_inr": 0.4564,
+        "test_median_ape_pct": 35.2
+      }
+    ],
+    "winner": "RandomForest",
+    "winner_metrics": {
+      "model": "RandomForest",
+      "best_params": {
+        "n_estimators": 250,
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "max_features": 0.7,
+        "max_depth": 20
+      },
+      "cv_mae_log": 0.4778,
+      "test_mae_log": 0.4928,
+      "test_r2_log": 0.6742,
+      "test_mae_inr": 871.5,
+      "test_rmse_inr": 2069.94,
+      "test_r2_inr": 0.446,
+      "test_median_ape_pct": 33.4
+    },
+    "value_gap_count": 249,
+    "top_value_gaps": [
+      {
+        "product_name": "Engage ON Floral Fresh Pocket Perfume for Women, 17",
+        "brand": "Engage",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 69.0,
+        "expected_price_inr": 540.79,
+        "discount_vs_expected_pct": 87.2,
+        "rating": 4.4,
+        "review_count": 778
+      },
+      {
+        "product_name": "Yardley London Gentleman Urbane Compact Perfume for Men, 18",
+        "brand": "Yardley",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 69.0,
+        "expected_price_inr": 530.8,
+        "discount_vs_expected_pct": 87.0,
+        "rating": 4.4,
+        "review_count": 912
+      },
+      {
+        "product_name": "Almond and Rose Soap",
+        "brand": "HIMALAYA",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 33.0,
+        "expected_price_inr": 233.36,
+        "discount_vs_expected_pct": 85.9,
+        "rating": 4.3,
+        "review_count": 2359
+      },
+      {
+        "product_name": "Ramsons Once More Perfume Body Spray, 40",
+        "brand": "RAMSONS",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 60.0,
+        "expected_price_inr": 423.1,
+        "discount_vs_expected_pct": 85.8,
+        "rating": 4.3,
+        "review_count": 1098
+      },
+      {
+        "product_name": "St Louis Bapple 10 Perfume Long Lasting Fragrance",
+        "brand": "St Louis",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 49.0,
+        "expected_price_inr": 322.21,
+        "discount_vs_expected_pct": 84.8,
+        "rating": 4.4,
+        "review_count": 17467
+      },
+      {
+        "product_name": "Yardley London Country Breeze Compact Perfume for Women, 18",
+        "brand": "Yardley",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 70.0,
+        "expected_price_inr": 359.89,
+        "discount_vs_expected_pct": 80.5,
+        "rating": 4.3,
+        "review_count": 82
+      },
+      {
+        "product_name": "Vaadi Herbals Lip Balm, Orange and Shea Butter, 10g",
+        "brand": "VAADI HERBALS",
+        "category": "lips",
+        "website": "Amazon",
+        "actual_price_inr": 69.0,
+        "expected_price_inr": 354.25,
+        "discount_vs_expected_pct": 80.5,
+        "rating": 4.4,
+        "review_count": 248
+      },
+      {
+        "product_name": "TATSAT - WELLNESS THROUGH AYURVEDA kajal with Pure Herbs, Medicated So",
+        "brand": "TATSAT - WELLNESS THROUGH AYURVEDA",
+        "category": "eyes",
+        "website": "Amazon",
+        "actual_price_inr": 360.0,
+        "expected_price_inr": 1797.89,
+        "discount_vs_expected_pct": 80.0,
+        "rating": 4.3,
+        "review_count": 244
+      },
+      {
+        "product_name": "Blue Heaven Flawless Finishing Powder, Blush, 20gm",
+        "brand": "Blue Heaven",
+        "category": "face",
+        "website": "Amazon",
+        "actual_price_inr": 97.0,
+        "expected_price_inr": 443.81,
+        "discount_vs_expected_pct": 78.1,
+        "rating": 4.5,
+        "review_count": 51
+      },
+      {
+        "product_name": "Aco Ideal Gold Premium Scent, Long Lasting, Fresh & Soothing Fragrance",
+        "brand": "ACO perfumes",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 50.0,
+        "expected_price_inr": 221.59,
+        "discount_vs_expected_pct": 77.4,
+        "rating": 4.3,
+        "review_count": 3457
+      },
+      {
+        "product_name": "St Louis Bapple 10 Perfume Long Lasting Fragrance",
+        "brand": "St Louis",
+        "category": "body",
+        "website": "Flipkart",
+        "actual_price_inr": 49.0,
+        "expected_price_inr": 206.85,
+        "discount_vs_expected_pct": 76.3,
+        "rating": 4.4,
+        "review_count": 30086
+      },
+      {
+        "product_name": "Vaseline Lip Tin Cocoa Butter Infused with Cocoa Butter Extract, for H",
+        "brand": "Vaseline",
+        "category": "lips",
+        "website": "Amazon",
+        "actual_price_inr": 249.0,
+        "expected_price_inr": 1047.22,
+        "discount_vs_expected_pct": 76.2,
+        "rating": 4.4,
+        "review_count": 483
+      }
+    ]
+  },
+  "fashion_forecast": {
+    "model_name": "Fashion Trend 12-Month Demand Forecast",
+    "artifact": "models/fashion_forecast.json",
+    "data_scope": "unlabeled_fashion_trend_series",
+    "holdout_months": 12,
+    "series_summary": {
+      "trend_series_1": {
+        "winner": "HW_Mul_Damped",
+        "winner_metrics": {
+          "model": "HW_Mul_Damped",
+          "params": {
+            "trend": "add",
+            "seasonal": "mul",
+            "damped_trend": true
+          },
+          "backtest_mae": 4.13,
+          "backtest_rmse": 5.27,
+          "backtest_mape_pct": 8.8
+        },
+        "model_comparison": [
+          {
+            "model": "SeasonalNaive",
+            "params": {},
+            "backtest_mae": 5.17,
+            "backtest_rmse": 6.04,
+            "backtest_mape_pct": 9.4
+          },
+          {
+            "model": "HW_Add_NoDamp",
+            "params": {
+              "trend": "add",
+              "seasonal": "add",
+              "damped_trend": false
+            },
+            "backtest_mae": 5.81,
+            "backtest_rmse": 8.29,
+            "backtest_mape_pct": 13.8
+          },
+          {
+            "model": "HW_Add_Damped",
+            "params": {
+              "trend": "add",
+              "seasonal": "add",
+              "damped_trend": true
+            },
+            "backtest_mae": 6.65,
+            "backtest_rmse": 8.98,
+            "backtest_mape_pct": 15.2
+          },
+          {
+            "model": "HW_Mul_NoDamp",
+            "params": {
+              "trend": "add",
+              "seasonal": "mul",
+              "damped_trend": false
+            },
+            "backtest_mae": 4.37,
+            "backtest_rmse": 5.58,
+            "backtest_mape_pct": 9.2
+          },
+          {
+            "model": "HW_Mul_Damped",
+            "params": {
+              "trend": "add",
+              "seasonal": "mul",
+              "damped_trend": true
+            },
+            "backtest_mae": 4.13,
+            "backtest_rmse": 5.27,
+            "backtest_mape_pct": 8.8
+          }
+        ],
+        "forecast_range": [
+          "2026-12",
+          "2027-11"
+        ]
+      },
+      "trend_series_2": {
+        "winner": "HW_Add_NoDamp",
+        "winner_metrics": {
+          "model": "HW_Add_NoDamp",
+          "params": {
+            "trend": "add",
+            "seasonal": "add",
+            "damped_trend": false
+          },
+          "backtest_mae": 11.4,
+          "backtest_rmse": 19.74,
+          "backtest_mape_pct": 15.6
+        },
+        "model_comparison": [
+          {
+            "model": "SeasonalNaive",
+            "params": {},
+            "backtest_mae": 12.08,
+            "backtest_rmse": 19.74,
+            "backtest_mape_pct": 17.5
+          },
+          {
+            "model": "HW_Add_NoDamp",
+            "params": {
+              "trend": "add",
+              "seasonal": "add",
+              "damped_trend": false
+            },
+            "backtest_mae": 11.4,
+            "backtest_rmse": 19.74,
+            "backtest_mape_pct": 15.6
+          },
+          {
+            "model": "HW_Add_Damped",
+            "params": {
+              "trend": "add",
+              "seasonal": "add",
+              "damped_trend": true
+            },
+            "backtest_mae": 13.18,
+            "backtest_rmse": 17.36,
+            "backtest_mape_pct": 21.2
+          },
+          {
+            "model": "HW_Mul_NoDamp",
+            "params": {
+              "trend": "add",
+              "seasonal": "mul",
+              "damped_trend": false
+            },
+            "backtest_mae": 11.67,
+            "backtest_rmse": 16.79,
+            "backtest_mape_pct": 18.1
+          },
+          {
+            "model": "HW_Mul_Damped",
+            "params": {
+              "trend": "add",
+              "seasonal": "mul",
+              "damped_trend": true
+            },
+            "backtest_mae": 11.6,
+            "backtest_rmse": 16.82,
+            "backtest_mape_pct": 17.9
+          }
+        ],
+        "forecast_range": [
+          "2026-12",
+          "2027-11"
+        ]
+      }
+    }
+  }
+}

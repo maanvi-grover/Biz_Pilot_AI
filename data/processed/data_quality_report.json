@@ -1,0 +1,122 @@
+{
+  "delhi_enterprises": {
+    "source_file": "delhi_enterprise.csv",
+    "output_file": "delhi_enterprises_clean.csv",
+    "raw_rows": 74503,
+    "clean_rows": 74501,
+    "duplicates_removed": 2,
+    "raw_nulls": {
+      "Pincode": 2,
+      "EnterpriseName": 5,
+      "Activities": 130
+    },
+    "clean_nulls": {},
+    "unique_pincodes": 272,
+    "date_range": "2020-07-03 to 2026-11-11",
+    "scope_warning": "Dataset covers ONLY CENTRAL district in Delhi (not all 11 Delhi districts).",
+    "top_sectors": {
+      "Apparel & Textiles": 12662,
+      "Manufacturing": 11250,
+      "Other Services": 11139,
+      "Wholesale Trade": 8695,
+      "Food & Hospitality": 7075,
+      "Retail Trade": 6830,
+      "Logistics & Travel": 5296,
+      "IT & Digital Services": 4394
+    }
+  },
+  "cosmetics": {
+    "source_file": "ecommerce_cosmetic_dataset.xlsx",
+    "output_file": "cosmetics_clean.csv",
+    "raw_rows": 12615,
+    "clean_rows": 12555,
+    "duplicates_removed": 60,
+    "rating_strings_recovered": 10,
+    "review_strings_parsed": 1101,
+    "raw_nulls": {
+      "price": 317,
+      "ingredients": 6015,
+      "type": 2681,
+      "color": 1989,
+      "size": 3166,
+      "rating": 2067,
+      "noofratings": 459
+    },
+    "clean_nulls": {
+      "price_inr": 317,
+      "rating": 2123,
+      "review_count": 453,
+      "ingredients": 6008
+    },
+    "country_counts": {
+      "India": 8868,
+      "USA": 3687
+    },
+    "category_counts": {
+      "body": 2553,
+      "lips": 2477,
+      "eyes": 2408,
+      "skincare": 2075,
+      "face": 1557,
+      "hair": 1485
+    },
+    "scope_warning": "Contains 8,868 India rows (Amazon/Flipkart/Sephora) and 3,687 USA rows (Ulta, prices appear pre-converted to INR). Filter country=='India' for India competitor pricing. Also nulled out-of-range corrupted ratings (> 5.0, e.g., 14338, 2272)."
+  },
+  "customer_behavior": {
+    "source_file": "Costumer Shopping Behavior Dataset.csv",
+    "output_file": "customer_behavior_clean.csv",
+    "raw_rows": 3900,
+    "clean_rows": 3900,
+    "duplicates_removed": 0,
+    "raw_nulls": {
+      "Review Rating": 37
+    },
+    "clean_nulls": {
+      "review_rating": 37
+    },
+    "age_groups": {
+      "18-25": 571,
+      "26-35": 742,
+      "36-45": 729,
+      "46-55": 753,
+      "56+": 1105
+    },
+    "categories": {
+      "Clothing": 1737,
+      "Accessories": 1240,
+      "Footwear": 599,
+      "Outerwear": 324
+    },
+    "scope_warning": "US-based fashion/apparel shopping dataset with USD prices. Use ONLY as a global behavioral proxy (discount sensitivity, age patterns, frequency), NOT for Indian pricing."
+  },
+  "macro_asi": {
+    "source_file": "ncf.csv + nfa.csv",
+    "output_file": "macro_asi_clean.csv",
+    "raw_rows": 1688,
+    "clean_rows": 1682,
+    "footer_and_blank_rows_removed": {
+      "ncf.csv": 3,
+      "nfa.csv": 3
+    },
+    "duplicates_removed": 0,
+    "states_count": 39,
+    "year_range": "2000 to 2024",
+    "scope_warning": "Footer confirmed unit is INR. Covers All Industries combined (macro industrial trend indicator)."
+  },
+  "fashion_trends": {
+    "source_file": "time-series-1.csv + time-series-2.csv",
+    "output_file": "fashion_trends_clean.csv",
+    "raw_rows": 122,
+    "clean_rows": 61,
+    "date_range": "2021-11-01 to 2026-11-01",
+    "series_1_range": [
+      21,
+      100
+    ],
+    "series_2_range": [
+      41,
+      100
+    ],
+    "scope_warning": "Raw files do not label which region/source series 1 vs series 2 came from. Kept neutrally labeled."
+  }
+}

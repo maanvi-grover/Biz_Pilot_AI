@@ -1,0 +1,1683 @@
+source,metric,state,sector,industry,year,value_inr,unit,yoy_growth_pct,data_scope
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2000,-8608812.0,INR,,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2001,27680012.0,INR,-421.5311473871191,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2002,-11576537.0,INR,-141.8227311462148,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2003,-11549385.0,INR,-0.234543369921425,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2004,-59094725.0,INR,411.6698854527752,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2005,-65067895.0,INR,10.10778880856118,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2006,-40272268.0,INR,-38.10731390649721,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2007,-75778060.0,INR,88.16437157202073,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2008,-78559169.0,INR,3.6700715220210123,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2009,-28294276.0,INR,-63.98348358292842,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2010,-98351802.0,INR,247.6031759922042,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2011,-68305146.0,INR,-30.550183513668618,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2012,-52463539.0,INR,-23.192406323236614,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2013,-84231201.0,INR,60.551885377004396,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2014,-37887568.0,INR,-55.01955623308754,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2015,-56142705.0,INR,48.18239323252418,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2016,-41789268.0,INR,-25.565987602485485,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2017,-23721964.0,INR,-43.23431556637939,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2018,53044776.0,INR,-323.61038908920017,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2019,-13760798.0,INR,-125.94185335046,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2020,-11783796.0,INR,-14.366913895545885,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2021,-13221884.0,INR,12.203945146368799,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2022,-11603825.0,INR,-12.237734047583537,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2023,-10608843.0,INR,-8.574603632853817,india_verified_macro
+ASI,NCF,Andaman and Nicobar Islands,all,All Industries,2024,-13051802.0,INR,23.027572375234516,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2000,18455222540.0,INR,,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2001,132818613383.55,INR,619.6803674172872,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2002,3015926377.59,INR,-97.7292893663325,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2003,2525550630.98,INR,-16.25953969744629,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2004,4526468564.0,INR,79.22699741099926,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2005,25523168879.04,INR,463.8649317490323,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2006,9705971764.19,INR,-61.97191731877507,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2007,75404362719.77,INR,676.8862773532165,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2008,101580517033.23,INR,34.71437642240951,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2009,124958490824.3,INR,23.01422996638458,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2010,163628161900.96,INR,30.946013209324153,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2011,131828565872.56,INR,-19.434060530269537,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2012,155073496694.4,INR,17.632696425076123,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2013,66835303414.17,INR,-56.90088581295043,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2014,54552158861.11,INR,-18.378228160262687,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2015,91470301012.23,INR,67.674942517149,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2016,156116211917.71,INR,70.674208120116,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2017,154088133157.06,INR,-1.299082738261037,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2018,45533762118.69,INR,-70.44953353268414,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2019,31003227197.86,INR,-31.911562420329265,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2020,134098980316.51,INR,332.5323278789706,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2021,76806287248.22,INR,-42.724182490473595,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2022,116810940197.08,INR,52.085127900498954,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2023,102261661550.9,INR,-12.45540753428822,india_verified_macro
+ASI,NCF,Andhra Pradesh,all,All Industries,2024,152025709728.04,INR,48.663445735594976,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2015,-117099463.0,INR,,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2016,-141529137.0,INR,20.862327951068394,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2017,34216432.0,INR,-124.17624577192186,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2018,-292436802.0,INR,-954.6677280670293,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2019,-105273520.0,INR,-64.00127505155797,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2020,-99078815.0,INR,-5.8843904906001,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2021,-34065057.0,INR,-65.61822322965813,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2022,-3048366018.0,INR,8848.659671991742,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2023,389537767.0,INR,-112.77857595511354,india_verified_macro
+ASI,NCF,Arunachal Pradesh,all,All Industries,2024,-283056319.0,INR,-172.66466642758158,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2000,1200996818.71,INR,,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2001,9614083470.62,INR,700.508654214968,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2002,3477243037.03,INR,-63.83177816526948,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2003,202797781.84,INR,-94.16785713048074,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2004,6223963233.0,INR,2969.0489691403423,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2005,1960240560.2,INR,-68.50494633697974,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2006,5151240994.76,INR,162.78616509365708,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2007,1378699530.38,INR,-73.23558474972428,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2008,2523762294.43,INR,83.05382999110729,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2009,2714647648.07,INR,7.563523476885625,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2010,6522250913.86,INR,140.26141729653366,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2011,8093333896.61,INR,24.08804879633497,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2012,26836069079.12,INR,231.58237905346576,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2013,5076666195.31,INR,-81.08267578108175,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2014,8583726505.29,INR,69.08195605257528,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2015,3197234245.46,INR,-62.752375166082,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2016,88378149038.3,INR,2664.2062561976795,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2017,3828720431.87,INR,-95.66779744367494,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2018,-1131430864.19,INR,-129.55114859711483,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2019,293569057.54,INR,-125.94670755691011,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2020,7334497725.72,INR,2398.3892332456203,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2021,2964626311.46,INR,-59.57969553847025,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2022,29208268551.49,INR,885.2259773376194,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2023,61190403178.34,INR,109.49685213442235,india_verified_macro
+ASI,NCF,Assam,all,All Industries,2024,74465601826.4,INR,21.694903054273574,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2000,-13431058246.92,INR,,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2001,3800517566.37,INR,-128.2964863713664,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2002,383773557.08,INR,-89.90207122114279,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2003,14375309899.67,INR,3645.7791540007997,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2004,-1878858142.0,INR,-113.07003574262515,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2005,-1304533598.32,INR,-30.567743824908746,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2006,-1207013372.82,INR,-7.4754859227534,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2007,-60446679.85,INR,-94.99204555548745,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2008,587744662.12,INR,-1072.3357239446461,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2009,-13004582024.64,INR,-2312.6244375801493,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2010,6011783682.97,INR,-146.22819612025495,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2011,7112925182.32,INR,18.316385908383225,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2012,11148279281.07,INR,56.73269428983085,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2013,-5696408827.39,INR,-151.09675389154106,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2014,3848531772.57,INR,-167.5606665389804,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2015,4041011713.1,INR,5.001386292348675,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2016,6397732776.46,INR,58.320075037646404,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2017,14630418968.5,INR,128.6813075771401,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2018,20862326792.2,INR,42.59555271190525,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2019,13671372438.38,INR,-34.46861141350999,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2020,4440170068.47,INR,-67.52213365203193,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2021,13308343086.52,INR,199.72597628689047,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2022,30625568124.53,INR,130.12307336403572,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2023,108530502375.53,INR,254.37873979748608,india_verified_macro
+ASI,NCF,Bihar,all,All Industries,2024,33356680009.62,INR,-69.26515654170527,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2000,291395640.85,INR,,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2001,1355085429.62,INR,365.0328418322322,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2002,67346431.0,INR,-95.0300970309388,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2003,-8837794.25,INR,-113.12288434408649,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2004,166119136.0,INR,-1979.644754119502,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2005,261338022.73,INR,57.31963759431062,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2006,537713752.11,INR,105.7541212307771,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2007,10817081.46,INR,-97.98831973005088,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2008,808138974.15,INR,7370.952096814476,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2009,991535201.34,INR,22.693649614275337,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2010,222798281.72,INR,-77.52996752723438,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2011,1464122501.8,INR,557.1516128836328,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2012,698196134.51,INR,-52.312997467654924,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2013,-133380849.17,INR,-119.10363615284231,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2014,4410159241.61,INR,-3406.4411188363706,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2015,842898604.51,INR,-80.88734310187206,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2016,51087569.79,INR,-93.93906105471623,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2017,941718271.84,INR,1743.3412975230897,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2018,-233777807.8,INR,-124.82460145359899,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2019,-1128924542.9,INR,382.90492306515677,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2020,451847562.8,INR,-140.02460267532908,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2021,1502597632.0,INR,232.5452554593263,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2022,-279556114.9,INR,-118.6048552817099,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2023,5190033755.75,INR,-1956.5266431773553,india_verified_macro
+ASI,NCF,Chandigarh,all,All Industries,2024,963732329.5,INR,-81.43109708232075,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2001,6964011401.72,INR,,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2002,45819051730.48,INR,557.9405042209355,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2003,-86417253.68,INR,-100.18860550451443,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2004,9224774791.0,INR,-10774.690988397999,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2005,32260734294.74,INR,249.7183944936483,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2006,29786773428.26,INR,-7.6686440050540705,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2007,29213276207.61,INR,-1.925341870381625,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2008,26358788673.17,INR,-9.77119962223345,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2009,51610197566.31,INR,95.79882143386516,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2010,52417582177.44,INR,1.5643896927397982,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2011,40047044676.19,INR,-23.599977311761922,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2012,79075803441.33,INR,97.45727576333385,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2013,92751799040.18,INR,17.294791837299318,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2014,91234218991.82,INR,-1.636173167598154,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2015,99809810950.52,INR,9.399534575364621,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2016,79501340323.14,INR,-20.34716871415354,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2017,83705495264.67,INR,5.288156054277637,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2018,36397039266.68,INR,-56.51774217260706,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2019,40312811405.34,INR,10.758490848580426,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2020,-2224164751.46,INR,-105.51726529091785,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2021,-43919560038.43,INR,1874.6540812500534,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2022,25262321929.68,INR,-157.51952411994847,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2023,34670870778.24,INR,37.24340492037732,india_verified_macro
+ASI,NCF,Chhattisgarh,all,All Industries,2024,65408931780.03,INR,88.65673203997434,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2000,1964460666.55,INR,,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2001,37118860165.05,INR,1789.519133525764,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2002,-374504500.76,INR,-101.00893319216904,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2003,2448839317.35,INR,-753.8878204081533,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2004,1563205920.0,INR,-36.16543523600332,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2005,3501125225.3,INR,123.97082690807619,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2006,7376959099.89,INR,110.70252062343448,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2007,12853075042.18,INR,74.23270033273812,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2008,13041573427.85,INR,1.4665625544969085,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2009,19663129796.76,INR,50.772680194935724,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2010,30649471752.81,INR,55.87280392087064,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2011,26513555407.45,INR,-13.494250010951047,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2012,21207218527.76,INR,-20.013675262122643,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2013,23607696281.46,INR,11.319154138756126,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2014,39070850469.11,INR,65.50047917972324,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2015,-16103600340.78,INR,-141.2164059584824,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2016,-3260506179.58,INR,-79.752936544735,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2017,-9990720402.86,INR,206.41623884751996,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2018,8057429212.82,INR,-180.64913127299042,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2019,19316964671.37,INR,139.74104098407963,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli,all,All Industries,2020,1033162184.61,INR,-94.6515293567769,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2021,-4518430013.14,INR,,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2022,8945870685.35,INR,-297.98626202762034,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2023,23285358662.6,INR,160.29169749494292,india_verified_macro
+ASI,NCF,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2024,27925597946.28,INR,19.92771230590047,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2000,2539551090.86,INR,,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2001,11867715841.68,INR,367.3154985695163,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2002,1064298557.67,INR,-91.0319848244754,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2003,1314443169.39,INR,23.50323693641243,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2004,1866035073.0,INR,41.96392179252448,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2005,1408912985.82,INR,-24.49697188408634,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2006,5807834384.8,INR,312.22094219110267,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2007,6767738430.16,INR,16.527744797134993,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2008,7633457994.51,INR,12.791859101586667,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2009,7384165930.96,INR,-3.2657815596717987,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2010,4808362535.62,INR,-34.88279406805157,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2011,6179770531.37,INR,28.52131022964075,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2012,7291038933.71,INR,17.98235705838809,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2013,4494490057.48,INR,-38.355972333383136,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2014,9702388779.2,INR,115.87296122844246,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2015,5479472554.9,INR,-43.52450020713555,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2016,12451668059.34,INR,127.24209190910427,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2017,14292374941.49,INR,14.782813622864644,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2018,8475638142.46,INR,-40.69818223243167,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2019,3457390333.11,INR,-59.20790535181444,india_verified_macro
+ASI,NCF,Daman and Diu,all,All Industries,2020,4096069949.9,INR,18.472881429488265,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2000,1543280292.09,INR,,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2001,12295006825.35,INR,696.6800903482923,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2002,817974602.17,INR,-93.34709924289355,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2003,1216181517.91,INR,48.682063560848874,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2004,711026473.0,INR,-41.53615537408476,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2005,1734707657.6,INR,143.97230250525425,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2006,3036030324.49,INR,75.016828408448,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2007,3183101404.57,INR,4.84419008906658,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2008,2856377695.28,INR,-10.264319849217507,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2009,2713183467.1,INR,-5.013140538683681,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2010,5056235273.92,INR,86.35803052877891,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2011,4573819830.58,INR,-9.541000709130232,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2012,13304369115.62,INR,190.88091810413292,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2013,7104545578.17,INR,-46.59990626816791,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2014,3544866115.85,INR,-50.104252596503265,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2015,1698139215.93,INR,-52.09581517515749,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2016,4478637905.49,INR,163.73797056663793,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2017,5945637447.6,INR,32.755484436724046,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2018,1649637464.3,INR,-72.25465765717202,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2019,2121454056.16,INR,28.60122918341994,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2020,1296105475.36,INR,-38.90485294288892,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2021,-3578127268.13,INR,-376.06759913857763,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2022,2334790218.35,INR,-165.2517376658379,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2023,9879705937.18,INR,323.15176153864496,india_verified_macro
+ASI,NCF,Delhi,all,All Industries,2024,3498090685.36,INR,-64.59317000321091,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2000,3572637174.5,INR,,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2001,13984236875.99,INR,291.426170443606,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2002,4083240181.55,INR,-70.80112259425002,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2003,360227542.99,INR,-91.17789973223526,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2004,1711250682.0,INR,375.04715152986086,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2005,1548462793.3,INR,-9.512801976490316,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2006,3132903666.92,INR,102.32347076569566,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2007,2056991908.41,INR,-34.34231859314536,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2008,4886027297.14,INR,137.5326454695084,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2009,5453504556.39,INR,11.61428753339484,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2010,3845173091.12,INR,-29.491704804490915,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2011,5767661111.28,INR,49.99743768621945,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2012,8637736183.7,INR,49.76150673635979,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2013,13933701596.5,INR,61.31196068240483,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2014,1712850223.5,INR,-87.70714148256017,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2015,3527536286.0,INR,105.94540244107921,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2016,8373488965.49,INR,137.37499168250937,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2017,2659828388.37,INR,-68.23512398079153,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2018,1687608888.51,INR,-36.55196343158804,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2019,3632219747.01,INR,115.22876371058395,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2020,2500301882.05,INR,-31.163253982410655,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2021,3163295483.63,INR,26.51654211596284,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2022,4584860274.0,INR,44.93936142629018,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2023,20613803641.5,INR,349.60592928856613,india_verified_macro
+ASI,NCF,Goa,all,All Industries,2024,19226816450.33,INR,-6.72843893970978,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2000,41008629329.18,INR,,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2001,396406067688.56,INR,866.6406172870895,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2002,210480390318.7,INR,-46.90283336327086,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2003,-17171674870.77,INR,-108.1583252695272,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2004,413493701.0,INR,-102.40799866123635,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2005,854369630.21,INR,106.62216332287007,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2006,300445520402.25,INR,35065.753764960245,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2007,79382746463.08,INR,-73.578322500266,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2008,106542873663.61,INR,34.21414401826204,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2009,174748939395.48,INR,64.01748271519165,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2010,188344934207.19,INR,7.780301762484787,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2011,256668176773.25,INR,36.27559342312896,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2012,312086173448.77,INR,21.591300243067636,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2013,276707010768.61,INR,-11.336344154307,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2014,483194668595.04,INR,74.62321148021098,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2015,732829581441.8,INR,51.66342451016908,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2016,542559642434.75,INR,-25.963736157143778,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2017,857156288306.78,INR,57.983790401414616,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2018,247545776107.05,INR,-71.12011199310571,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2019,256283014922.04,INR,3.5295446977094302,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2020,275682205046.46,INR,7.5694404212940825,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2021,49436213374.84,INR,-82.0676806591457,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2022,-576967619129.16,INR,-1267.0950903023677,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2023,557052718518.24,INR,-196.54835038386062,india_verified_macro
+ASI,NCF,Gujarat,all,All Industries,2024,724814798253.33,INR,30.11601490453848,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2000,18243090510.29,INR,,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2001,60595438036.51,INR,232.1555522751542,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2002,5756464913.86,INR,-90.50016783377058,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2003,13297353770.74,INR,130.99860712646043,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2004,931906521.0,INR,-92.99178966682376,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2005,14942901035.38,INR,1503.476389385626,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2006,21746801317.52,INR,45.532659729396244,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2007,30438169565.35,INR,39.96619144548823,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2008,44471923539.91,INR,46.10577500210675,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2009,50238193669.56,INR,12.966091121458302,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2010,40699063787.29,INR,-18.987804269025467,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2011,53524688502.93,INR,31.513316332463994,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2012,77548407129.49,INR,44.88343472609826,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2013,189899431028.25,INR,144.87857076310635,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2014,37621422593.03,INR,-80.18876497453364,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2015,45873041517.26,INR,21.933298518484932,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2016,7375215949.65,INR,-83.92254861305626,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2017,41127945228.05,INR,457.65072519675556,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2018,50627566249.49,INR,23.097728244787398,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2019,71512488488.13,INR,41.252076261616445,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2020,40820703411.37,INR,-42.91807728359834,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2021,5020313563.46,INR,-87.7015505762655,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2022,52557707236.45,INR,946.9008872072768,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2023,147367960000.67,INR,180.3926726439598,india_verified_macro
+ASI,NCF,Haryana,all,All Industries,2024,195640670843.28,INR,32.75658483865185,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2000,3994394505.2,INR,,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2001,18935486520.11,INR,374.05148628808007,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2002,1187678411.5,INR,-93.72776395135845,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2003,-958879282.75,INR,-180.7355992552703,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2004,7250415228.0,INR,-856.1343078772445,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2005,1608522523.35,INR,-77.81475304837534,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2006,13608676948.36,INR,746.0358341776775,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2007,4657927627.63,INR,-65.77236975126128,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2008,22689118637.79,INR,387.1075819899428,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2009,6462569510.37,INR,-71.51687725936509,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2010,7768677372.35,INR,20.21034914803139,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2011,29702170249.88,INR,282.3323949015428,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2012,34606558270.07,INR,16.511884414270405,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2013,14693351059.4,INR,-57.54171523000666,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2014,-6793601044.45,INR,-146.23588599350742,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2015,-22066287144.74,INR,224.8098762403328,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2016,-24063466579.1,INR,9.050817753162743,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2017,-9359487821.58,INR,-61.104989628929616,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2018,-9061590605.82,INR,-3.182836726098881,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2019,10206230449.19,INR,-212.6317761766332,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2020,-2925593923.57,INR,-128.66478410549885,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2021,-2981124359.61,INR,1.8980910369214232,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2022,7220915245.35,INR,-342.2212016104777,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2023,947698438.52,INR,-86.87564655837386,india_verified_macro
+ASI,NCF,Himachal Pradesh,all,All Industries,2024,5682260599.39,INR,499.5853077761596,india_verified_macro
+ASI,NCF,India,all,All Industries,2000,178794628410.82,INR,,india_verified_macro
+ASI,NCF,India,all,All Industries,2001,1830629716707.74,INR,923.8728830831905,india_verified_macro
+ASI,NCF,India,all,All Industries,2002,330980886772.85,INR,-81.9198342651131,india_verified_macro
+ASI,NCF,India,all,All Industries,2003,76697066656.22,INR,-76.82734268916963,india_verified_macro
+ASI,NCF,India,all,All Industries,2004,134726132104.0,INR,75.66008450868694,india_verified_macro
+ASI,NCF,India,all,All Industries,2005,293871066830.37,INR,118.12477077833736,india_verified_macro
+ASI,NCF,India,all,All Industries,2006,894764022505.39,INR,204.47503122921287,india_verified_macro
+ASI,NCF,India,all,All Industries,2007,832416100855.43,INR,-6.968085448427197,india_verified_macro
+ASI,NCF,India,all,All Industries,2008,1103439412740.83,INR,32.55863403013033,india_verified_macro
+ASI,NCF,India,all,All Industries,2009,1533619645115.94,INR,38.98539669763892,india_verified_macro
+ASI,NCF,India,all,All Industries,2010,1648210883598.42,INR,7.471946440397681,india_verified_macro
+ASI,NCF,India,all,All Industries,2011,1704504422411.22,INR,3.415433023345793,india_verified_macro
+ASI,NCF,India,all,All Industries,2012,2196387524771.37,INR,28.857836676324023,india_verified_macro
+ASI,NCF,India,all,All Industries,2013,2253044924917.42,INR,2.5795721158973217,india_verified_macro
+ASI,NCF,India,all,All Industries,2014,1912366607169.89,INR,-15.120795594433911,india_verified_macro
+ASI,NCF,India,all,All Industries,2015,1407441355601.66,INR,-26.40316190813793,india_verified_macro
+ASI,NCF,India,all,All Industries,2016,1926333806091.73,INR,36.867784822782276,india_verified_macro
+ASI,NCF,India,all,All Industries,2017,1916416436086.3,INR,-0.5148313326624798,india_verified_macro
+ASI,NCF,India,all,All Industries,2018,990296115215.26,INR,-48.325630245707984,india_verified_macro
+ASI,NCF,India,all,All Industries,2019,896287113917.75,INR,-9.493019295251436,india_verified_macro
+ASI,NCF,India,all,All Industries,2020,1467727751314.36,INR,63.75642676583764,india_verified_macro
+ASI,NCF,India,all,All Industries,2021,507846535652.35,INR,-65.39913242101132,india_verified_macro
+ASI,NCF,India,all,All Industries,2022,387369947659.41,INR,-23.723030391096955,india_verified_macro
+ASI,NCF,India,all,All Industries,2023,2732806782789.19,INR,605.4772315977323,india_verified_macro
+ASI,NCF,India,all,All Industries,2024,3421585131783.34,INR,25.204063211931892,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2000,270125191.1,INR,,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2001,725862031.47,INR,168.7131949871668,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2002,-25492317.83,INR,-103.51200596322327,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2003,29512359.92,INR,-215.7696217221532,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2004,101956793.0,INR,245.47150169073976,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2005,1916099882.7,INR,1779.325375308735,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2006,2425476728.48,INR,26.584044515582917,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2007,4251736321.32,INR,75.29487178318475,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2008,6396592917.84,INR,50.44660426764436,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2009,3438455155.82,INR,-46.245521639649745,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2010,5690414783.37,INR,65.49335458798369,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2011,4629275929.47,INR,-18.647829627483993,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2012,3331690048.84,INR,-28.029996491882457,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2013,587549748.0,INR,-82.36481367153081,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2014,-1552170825.64,INR,-364.17691964357715,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2015,-662689029.67,INR,-57.30566386616911,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2016,-1216315372.92,INR,83.54240352004771,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2017,-2193892534.32,INR,80.3720139665042,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2018,-2097202728.57,INR,-4.407226162514355,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2019,-317033976.76,INR,-84.88300761576002,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2020,-2153013012.2,INR,579.1111268903102,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2021,-3009577638.28,INR,39.78446118190164,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2022,3070415966.06,INR,-202.0214905575511,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2023,3236482802.6,INR,5.4086103764337645,india_verified_macro
+ASI,NCF,Jammu and Kashmir,all,All Industries,2024,3968552046.9,INR,22.61928423385715,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2001,41849945985.3,INR,,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2002,-107620959.41,INR,-100.25715913575564,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2003,-4101192293.44,INR,3710.7747003219174,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2004,1159565097.0,INR,-128.27385340733144,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2005,11579305120.11,INR,898.5903465072992,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2006,24777360303.4,INR,113.97968225544628,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2007,19501259230.62,INR,-21.294040237434032,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2008,24711285425.65,INR,26.71635781780417,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2009,69124571601.25,INR,179.72875716736115,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2010,59949864737.57,INR,-13.272714247843654,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2011,124136523992.94,INR,107.0672294864159,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2012,149664778011.45,INR,20.564659938409324,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2013,58855394355.53,INR,-60.67518681581361,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2014,41152775585.47,INR,-30.078158449033776,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2015,-3296226521.47,INR,-108.00973075224071,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2016,81315713910.46,INR,-2566.933427687976,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2017,2346142912.92,INR,-97.11477302467831,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2018,-51304753786.58,INR,-2286.7701879561255,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2019,-60857305404.74,INR,18.61923294261807,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2020,21744450201.72,INR,-135.7302217985261,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2021,-11023334743.66,INR,-150.6949343000084,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2022,-12088076909.11,INR,9.658984238525292,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2023,24546853765.86,INR,-303.0666577523231,india_verified_macro
+ASI,NCF,Jharkhand,all,All Industries,2024,114151199540.42,INR,365.0339331844743,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2000,43375095912.23,INR,,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2001,153793808193.49,INR,254.5670734762028,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2002,13826816346.5,INR,-91.00951038997337,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2003,7520530671.91,INR,-45.60909407165388,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2004,-2096039499.0,INR,-127.87089888256071,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2005,26820077765.5,INR,-1379.5597496275998,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2006,84887507672.43,INR,216.50731371713255,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2007,59113118906.6,INR,-30.362993887498803,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2008,94708446458.54,INR,60.2156140808293,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2009,173842321903.18,INR,83.55524602473763,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2010,203308106413.2,INR,16.94971868037447,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2011,181750813661.39,INR,-10.603262768085264,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2012,236933179527.16,INR,30.3615509356548,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2013,176290364508.93,INR,-25.594901963183435,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2014,99763874068.85,INR,-43.409343813685034,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2015,55415441239.93,INR,-44.453398830837145,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2016,102180443774.95,INR,84.38984060876362,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2017,78377920532.94,INR,-23.29459763791444,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2018,67297813906.75,INR,-14.136770344057991,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2019,101247486936.62,INR,50.44691804835109,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2020,93182394302.5,INR,-7.965721301476513,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2021,16369085905.81,INR,-82.43328471184086,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2022,64969060541.51,INR,296.9009687856184,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2023,137676491514.93,INR,111.91085474749292,india_verified_macro
+ASI,NCF,Karnataka,all,All Industries,2024,150016695833.73,INR,8.963189127652793,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2000,4959036372.88,INR,,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2001,26203762452.0,INR,428.4043205511307,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2002,3564598552.44,INR,-86.39661552813408,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2003,127297062.72,INR,-96.42885276287664,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2004,-1087288838.0,INR,-954.1350560394139,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2005,2355227554.77,INR,-316.61470921584134,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2006,2881403258.36,INR,22.340758646626146,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2007,8144667133.24,INR,182.6632165980015,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2008,5562582536.97,INR,-31.702763956208855,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2009,13367415513.31,INR,140.30952214133578,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2010,18128187029.02,INR,35.614749245803566,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2011,9057374885.35,INR,-50.03706178201518,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2012,7592157266.56,INR,-16.17706716722016,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2013,10369589848.57,INR,36.582916877174384,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2014,64114490917.96,INR,518.2934123166077,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2015,40730608540.53,INR,-36.47207057660597,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2016,82624221681.28,INR,102.8553577810229,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2017,87137165788.75,INR,5.462011037003811,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2018,20070182402.38,INR,-76.96713885434727,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2019,31870776209.66,INR,58.79664454808662,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2020,74742312503.55,INR,134.5167623526398,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2021,22009463377.95,INR,-70.55287341169083,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2022,-5916772615.64,INR,-126.88285722389611,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2023,13726961793.87,INR,-332.00083365693433,india_verified_macro
+ASI,NCF,Kerala,all,All Industries,2024,-1343435315.05,INR,-109.78683655730674,india_verified_macro
+ASI,NCF,Ladakh,all,All Industries,2020,-510575296.0,INR,,india_verified_macro
+ASI,NCF,Ladakh,all,All Industries,2021,-504801760.0,INR,-1.1307903154013976,india_verified_macro
+ASI,NCF,Ladakh,all,All Industries,2022,28771968.0,INR,-105.69965683162437,india_verified_macro
+ASI,NCF,Ladakh,all,All Industries,2023,14698705.0,INR,-48.913105283587136,india_verified_macro
+ASI,NCF,Ladakh,all,All Industries,2024,31590330.0,INR,114.91913743421614,india_verified_macro
+ASI,NCF,Lakshadweep,all,All Industries,2024,-749635.0,INR,,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2000,-76273076.22,INR,,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2001,58206068927.95,INR,-76412.73289681143,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2002,-4798909386.44,INR,-108.24468904158482,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2003,-1785597473.41,INR,-62.79159847328104,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2004,906274629.0,INR,-150.75469933709442,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2005,12651455254.97,INR,1295.9847103884886,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2006,14148123692.19,INR,11.830010121816215,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2007,21791137462.05,INR,54.02139489407398,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2008,31097272275.65,INR,42.706053457773606,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2009,36301568570.45,INR,16.73553953114755,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2010,23719238467.63,INR,-34.660568670473914,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2011,39720365920.66,INR,67.46054463285986,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2012,44716484518.45,INR,12.578229031851219,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2013,184450576066.42,INR,312.48899159395194,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2014,116206115654.21,INR,-36.99877867968024,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2015,83362649306.85,INR,-28.263113488012127,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2016,52474188354.53,INR,-37.05311816401433,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2017,29445026697.15,INR,-43.88664671054781,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2018,46640355580.66,INR,58.398075370651114,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2019,52169631326.98,INR,11.855132057811279,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2020,54039553279.14,INR,3.584311225893111,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2021,-35287319954.4,INR,-165.2990593244252,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2022,-4056658202.24,INR,-88.50392093397228,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2023,47882841046.96,INR,-1280.3518723988163,india_verified_macro
+ASI,NCF,Madhya Pradesh,all,All Industries,2024,72264079978.24,INR,50.91853030894442,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2000,35370916939.95,INR,,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2001,239194099020.75,INR,576.2451180636206,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2002,10029902901.89,INR,-95.80679333522359,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2003,10090825504.02,INR,0.607409690063121,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2004,59140787681.0,INR,486.0847326855408,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2005,51537624664.29,INR,-12.856039486184667,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2006,124429972585.64,INR,141.4352104819773,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2007,150311880362.89,INR,20.80038051879869,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2008,163029091969.35,INR,8.460549875204482,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2009,284970369429.74,INR,74.79724997997003,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2010,147445270066.28,INR,-48.25943821410775,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2011,185113758825.97,INR,25.547437868137223,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2012,257453614760.19,INR,39.078594909970185,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2013,359326043263.57,INR,39.56923603433224,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2014,293686630457.6,INR,-18.267368602008826,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2015,265054392077.78,INR,-9.749248147662504,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2016,151279066189.03,INR,-42.925274694321125,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2017,111939920282.09,INR,-26.004355326852668,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2018,172702049635.57,INR,54.28101896120587,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2019,226419323301.99,INR,31.10401629845874,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2020,337041605303.97,INR,48.857261998984036,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2021,76450016194.4,INR,-77.31733560743888,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2022,178597484427.79,INR,133.61340300261753,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2023,310864611583.99,INR,74.05878508309999,india_verified_macro
+ASI,NCF,Maharashtra,all,All Industries,2024,499722322471.16,INR,60.752399549391626,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2000,-3369131.0,INR,,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2001,10566168.0,INR,-413.61701281428356,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2002,2313461.0,INR,-78.10501404104117,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2003,-1897722.0,INR,-182.02956522716397,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2004,3908282.0,INR,-305.9459710115602,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2005,-11588448.0,INR,-396.51002665621365,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2006,-6592183.0,INR,-43.11418578225488,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2007,-2878074.0,INR,-56.34110885574627,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2008,1139969.0,INR,-139.60874529285906,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2009,-7460694.0,INR,-754.4646389507083,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2010,-3675134.0,INR,-50.740051796789956,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2011,15557630.0,INR,-523.321435354466,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2012,-20230516.0,INR,-230.0359759166403,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2013,4832822.0,INR,-123.88877278266159,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2014,-29107735.0,INR,-702.2927184158655,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2015,12809021.0,INR,-144.00555728571806,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2016,-60910283.0,INR,-575.5264512408872,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2017,119046089.0,INR,-295.4449776567284,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2018,-17063542.0,INR,-114.33355950064012,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2019,-59460671.0,INR,248.46616839575276,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2020,-94121487.0,INR,58.29200279290492,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2021,166211691.0,INR,-276.5927168150244,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2022,-43501649.0,INR,-126.17243633000521,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2023,-74899018.0,INR,72.17512375220534,india_verified_macro
+ASI,NCF,Manipur,all,All Industries,2024,-53149800.0,INR,-29.038054944859226,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2000,-4398108.0,INR,,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2001,140643899.0,INR,-3297.8273157457706,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2002,210463538.0,INR,49.642849420720346,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2003,-5575893.0,INR,-102.6493391933761,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2004,11984953.0,INR,-314.9423061023588,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2005,-41070676.0,INR,-442.6853321827796,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2006,463126842.0,INR,-1227.633842695942,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2007,933940230.0,INR,101.65970643524047,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2008,751690376.0,INR,-19.51408110988002,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2009,338885346.0,INR,-54.91689706028643,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2010,3053113845.0,INR,800.9282581962101,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2011,8900733896.0,INR,191.52970861458328,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2012,4671176600.0,INR,-47.51919724171023,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2013,3286701536.0,INR,-29.638679556666723,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2014,-789718675.0,INR,-124.02769665423006,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2015,-667722708.0,INR,-15.448028628675903,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2016,-1882936229.0,INR,181.9937387841541,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2017,1157199476.0,INR,-161.45717832486403,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2018,-3016220334.0,INR,-360.64826303118724,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2019,-2379682909.0,INR,-21.10381054807915,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2020,-2367802124.0,INR,-0.4992591641124422,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2021,462364689.0,INR,-119.52716759198245,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2022,232424596.0,INR,-49.7313264767933,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2023,4341121655.0,INR,1767.7548459630323,india_verified_macro
+ASI,NCF,Meghalaya,all,All Industries,2024,10569528427.0,INR,143.47459635982028,india_verified_macro
+ASI,NCF,Mizoram,all,All Industries,2020,-48728848.0,INR,,india_verified_macro
+ASI,NCF,Mizoram,all,All Industries,2021,-70271340.0,INR,44.208908858259896,india_verified_macro
+ASI,NCF,Mizoram,all,All Industries,2022,-47022338.0,INR,-33.08461458113649,india_verified_macro
+ASI,NCF,Mizoram,all,All Industries,2023,-41340536.0,INR,-12.083197564527737,india_verified_macro
+ASI,NCF,Mizoram,all,All Industries,2024,-51131312.0,INR,23.68323429575272,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2000,-3465181.0,INR,,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2001,97591157.0,INR,-2916.336491513719,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2002,-16420677.0,INR,-116.8259886497708,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2003,-21092086.0,INR,28.44833376845546,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2004,102385902.0,INR,-585.4233099561608,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2005,13413783.0,INR,-86.89879882095485,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2006,20139283.0,INR,50.138726711174606,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2007,-3409743.0,INR,-116.93080632513085,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2008,8316637.0,INR,-343.90803060523916,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2009,8662059.0,INR,4.153385557166911,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2010,807783062.0,INR,9225.531747128483,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2011,-13457512.0,INR,-101.66598095863515,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2012,-65184593.0,INR,384.3732853442746,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2013,7317447.0,INR,-111.22573090239285,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2014,2949621.0,INR,-59.69057240865564,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2015,-31379401.0,INR,-1163.8451855340059,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2016,-34400099.0,INR,9.62637240908455,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2017,-87850638.0,INR,155.37902667082443,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2018,-91086704.0,INR,3.6835998846132423,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2019,-70270579.0,INR,-22.853088415626498,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2020,-242793847.0,INR,245.51280273355934,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2021,-41253127.0,INR,-83.00898992716238,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2022,-56245043.0,INR,36.34128389830909,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2023,-40432696.0,INR,-28.113316581516344,india_verified_macro
+ASI,NCF,Nagaland,all,All Industries,2024,-36325960.0,INR,-10.15696801420316,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2000,-9068713780.25,INR,,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2001,60180497366.55,INR,-763.6056537324192,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2002,7372372364.67,INR,-87.74956557808747,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2003,6924045138.58,INR,-6.0811798958837375,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2004,-4097134678.0,INR,-159.1725587571812,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2005,7415544735.65,INR,-280.9934336664244,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2006,53872878997.8,INR,626.4857932662427,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2007,51723932129.42,INR,-3.9889215285260016,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2008,100362531766.35,INR,94.03500011412495,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2009,120428864556.36,INR,19.993848737022326,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2010,220140991174.93,INR,82.79753112834946,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2011,213491953573.51,INR,-3.020354167541872,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2012,244781094046.02,INR,14.655887469658868,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2013,220010683948.51,INR,-10.119413100119989,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2014,196320491688.9,INR,-10.767746290518476,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2015,-2313376573.91,INR,-101.17836734923011,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2016,115472376299.41,INR,-5091.5079802265855,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2017,95059817145.82,INR,-17.67743923504438,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2018,-5338858174.08,INR,-105.61631437381189,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2019,-193140677891.27,INR,3517.64016937109,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2020,68346123404.73,INR,-135.38670576853104,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2021,155950744643.31,INR,128.17789345535456,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2022,63777016665.53,INR,-59.10438464952472,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2023,202801227722.09,INR,217.98481384862168,india_verified_macro
+ASI,NCF,Odisha,all,All Industries,2024,269213751210.84,INR,32.74759439807675,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2000,527929006.03,INR,,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2001,8703377784.05,INR,1548.588670946302,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2002,575758994.8,INR,-93.38464893647213,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2003,618029149.5,INR,7.341640353301537,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2004,2203523280.0,INR,256.54034794033606,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2005,468558601.49,INR,-78.7359359557118,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2006,2957852756.65,INR,531.2663447526375,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2007,813149132.23,INR,-72.50880286715302,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2008,1922978073.8,INR,136.48528880875492,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2009,4683344222.53,INR,143.5464182529776,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2010,770816705.12,INR,-83.54131858572643,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2011,2427592197.85,INR,214.9376734734978,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2012,-924120589.06,INR,-138.06737350196002,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2013,756428832.35,INR,-181.85390968503654,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2014,1362585092.01,INR,80.13394436286256,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2015,1447987199.01,INR,6.267653117650074,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2016,1262718634.9,INR,-12.794903451955197,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2017,1424892448.59,INR,12.84322644868887,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2018,2352980578.44,INR,65.13390752883758,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2019,3662197812.19,INR,55.64080068259622,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2020,4412384937.32,INR,20.484615075486225,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2021,524399699.65,INR,-88.11527763104661,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2022,2177401495.25,INR,315.2179142557219,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2023,6605044722.2,INR,203.34528274224576,india_verified_macro
+ASI,NCF,Puducherry,all,All Industries,2024,5995052247.24,INR,-9.235251245306097,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2000,1742442234.78,INR,,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2001,35146304058.97,INR,1917.0714045741413,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2002,-63128890.66,INR,-100.17961743731027,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2003,11743475095.79,INR,-18702.37836118187,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2004,2058696571.0,INR,-82.469443208186,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2005,10248039090.71,INR,397.79259532802706,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2006,17281266745.37,INR,68.62998464785059,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2007,28920663482.7,INR,67.35268258299661,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2008,28116881224.85,INR,-2.7792663136197215,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2009,35199399159.43,INR,25.18955739771165,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2010,18163199344.99,INR,-48.399121068167325,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2011,52975338197.71,INR,191.66303354107222,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2012,46360278642.41,INR,-12.48705488318327,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2013,30624543992.6,INR,-33.94227798151127,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2014,25183588989.9,INR,-17.766648228344984,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2015,-1492497945.37,INR,-105.9264703929554,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2016,5804173832.64,INR,-488.88990438114865,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2017,3257526490.39,INR,-43.87613837354127,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2018,28379441689.71,INR,771.1960370370567,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2019,25541763195.75,INR,-9.999063846942779,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2020,30597527910.24,INR,19.79411004535212,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2021,61902962252.74,INR,102.31360662317783,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2022,69648545364.87,INR,12.512459550006682,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2023,118963647812.8,INR,70.80564596084736,india_verified_macro
+ASI,NCF,Punjab,all,All Industries,2024,44864065442.26,INR,-62.28758426031317,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2000,2096552297.34,INR,,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2001,69110508200.22,INR,3196.3884701518746,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2002,338538205.97,INR,-99.51014944791142,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2003,-1576824205.24,INR,-565.7743727098655,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2004,3343512400.0,INR,-312.04091038741393,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2005,12276437475.29,INR,267.17188413268633,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2006,9636055244.06,INR,-21.50772352764847,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2007,28678551133.32,INR,197.61713073405693,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2008,21138846677.75,INR,-26.290395287124667,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2009,83158380139.37,INR,293.391282916582,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2010,26533518962.0,INR,-68.0927900260552,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2011,49738460458.17,INR,87.45519781753401,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2012,76395903247.38,INR,53.59523102173396,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2013,73684205167.86,INR,-3.5495333705776955,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2014,59701709858.9,INR,-18.976245013577163,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2015,36696035704.61,INR,-38.53436393808819,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2016,41890615166.68,INR,14.15569655502984,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2017,57081735731.86,INR,36.26378009665299,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2018,58552379247.58,INR,2.576381914222625,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2019,41403094395.94,INR,-29.288792482926794,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2020,47870620456.39,INR,15.620876059650769,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2021,17652994711.61,INR,-63.12353058450155,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2022,87818823900.66,INR,397.4726687189422,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2023,138818093066.28,INR,58.07327734576586,india_verified_macro
+ASI,NCF,Rajasthan,all,All Industries,2024,217965530427.86,INR,57.015217262630394,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2010,1568354864.0,INR,,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2011,1005567868.0,INR,-35.883906692178314,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2012,-16188536.0,INR,-101.60988994529009,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2013,172052355.0,INR,-1162.8036716847032,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2014,-126127767.0,INR,-173.30778297106133,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2015,-610478216.0,INR,384.01571717352294,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2016,709426062.0,INR,-216.20825172900192,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2017,7173318055.0,INR,911.1438582869542,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2018,-1060634832.0,INR,-114.78583305337631,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2019,-4771156480.0,INR,349.83969374296396,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2020,-5072003365.0,INR,6.305533810536423,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2021,-6539017202.0,INR,28.92375519944079,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2022,-5037860731.0,INR,-22.95691270762924,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2023,-1260560618.0,INR,-74.97825594416973,india_verified_macro
+ASI,NCF,Sikkim,all,All Industries,2024,-908271609.0,INR,-27.94701055780564,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2000,17805233309.61,INR,,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2001,164627990672.38,INR,824.6045126717071,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2002,8056467697.91,INR,-95.10625886581894,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2003,30363158222.51,INR,276.87928954753676,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2004,29941969114.0,INR,-1.3871716025829817,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2005,47800209343.53,INR,59.64283832348221,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2006,77413155508.78,INR,61.95149889915339,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2007,91854508662.16,INR,18.6549082755606,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2008,134264855947.66,INR,46.171220012166025,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2009,137870740507.08,INR,2.685650339375223,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2010,145039280491.21,INR,5.199464337222359,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2011,109493154469.48,INR,-24.507930473279092,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2012,164327475046.88,INR,50.080135916336644,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2013,158679576862.76,INR,-3.4369774029015754,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2014,151281427489.55,INR,-4.662319826834793,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2015,-84474855320.23,INR,-155.839541391203,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2016,161612263080.58,INR,-291.31404542562996,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2017,125178290116.26,INR,-22.544064583857715,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2018,63026888923.97,INR,-49.65030368649912,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2019,71718061443.8,INR,13.789626408998634,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2020,133776679935.08,INR,86.53136635589436,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2021,42250877979.26,INR,-68.41685860363422,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2022,70630287605.4,INR,67.16880449223044,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2023,265817634310.6,INR,276.350774324579,india_verified_macro
+ASI,NCF,Tamil Nadu,all,All Industries,2024,311297093545.81,INR,17.109270930486353,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2013,30045147459.2,INR,,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2014,26381742682.01,INR,-12.192999825228835,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2015,17340154015.76,INR,-34.272143335002504,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2016,154046907991.1,INR,788.3825821333012,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2017,34048133792.19,INR,-77.89755455905865,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2018,55311944361.78,INR,62.45220574899033,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2019,40889574885.65,INR,-26.074602226595577,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2020,29136835666.58,INR,-28.74263000272611,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2021,25844157902.0,INR,-11.30073904475738,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2022,72399539197.42,INR,180.1388982065352,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2023,92097242433.24,INR,27.206945588573504,india_verified_macro
+ASI,NCF,Telangana,all,All Industries,2024,84929118918.9,INR,-7.783211880134289,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2000,21185439.0,INR,,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2001,309019016.0,INR,1358.6387187917135,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2002,5804514.0,INR,-98.12163210046594,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2003,67633598.0,INR,1065.1896782400731,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2004,-3146066.0,INR,-104.65163187089352,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2005,54591181.0,INR,-1835.2204626349223,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2006,524639113.0,INR,861.0327224831425,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2007,1019393996.0,INR,94.30385015918552,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2008,209319492.0,INR,-79.46628165151563,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2009,1580551240.0,INR,655.0903286159323,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2010,1831736908.0,INR,15.892282492530896,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2011,-35028811.0,INR,-101.91232762996769,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2012,-324453531.0,INR,826.2476279882865,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2013,-285007902.0,INR,-12.157558858559625,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2014,88038423.0,INR,-130.8898182759859,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2015,115961518.0,INR,31.716941363204555,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2016,-229585934.0,INR,-297.98458830109485,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2017,-221927179.0,INR,-3.3358990538157274,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2018,-103726609.0,INR,-53.26097079799316,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2019,-91356753.0,INR,-11.925441426509952,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2020,33939394.0,INR,-137.15039434468517,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2021,-410047129.0,INR,-1308.1745743604026,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2022,115685074.0,INR,-128.21262870005364,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2023,145834468.0,INR,26.061611025118083,india_verified_macro
+ASI,NCF,Tripura,all,All Industries,2024,324296842.0,INR,122.37324718049507,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2000,8736166820.26,INR,,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2001,187283632535.08,INR,2043.773538077953,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2002,9899223630.31,INR,-94.71431459529397,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2003,2189713092.86,INR,-77.87995125036458,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2004,18639260151.0,INR,751.2192858405539,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2005,17630868460.87,INR,-5.4100413962831055,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2006,59051827898.94,INR,234.93431154568367,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2007,62195848027.95,INR,5.324170717273313,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2008,83660242501.16,INR,34.51097646190817,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2009,61727241739.63,INR,-26.216754943336305,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2010,24445358183.06,INR,-60.39777982276885,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2011,59828596652.37,INR,144.74420135038017,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2012,108969402795.75,INR,82.13598328055281,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2013,162778008307.92,INR,49.379554380992396,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2014,52496736788.09,INR,-67.74949065061404,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2015,57838503212.36,INR,10.175425657089399,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2016,69909525561.03,INR,20.870219107071296,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2017,64016142872.57,INR,-8.430013851710616,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2018,70398742080.27,INR,9.970296430394377,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2019,58471006293.47,INR,-16.94310925783271,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2020,85989314476.94,INR,47.06316844514993,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2021,62357195176.72,INR,-27.482623211931166,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2022,97393745410.24,INR,56.18686044846402,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2023,200104986014.7,INR,105.45979125437856,india_verified_macro
+ASI,NCF,Uttar Pradesh,all,All Industries,2024,232899724522.14,INR,16.38876629742292,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2001,1913235270.34,INR,,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2002,287061672.14,INR,-84.99600772627474,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2003,115246153.26,INR,-59.8531728736693,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2004,961417512.0,INR,734.2295901460616,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2005,5180427467.86,INR,438.83223502798023,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2006,12218057387.84,INR,135.85037072022166,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2007,38043552258.06,INR,211.37153027225733,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2008,35882716221.63,INR,-5.679900819388395,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2009,52885808228.28,INR,47.385186510492176,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2010,84009464630.14,INR,58.8506774208984,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2011,39242280290.1,INR,-53.28826286077643,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2012,64969594605.35,INR,65.5601920302793,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2013,22819415403.58,INR,-64.87677729529666,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2014,10884736382.46,INR,-52.300546749535236,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2015,-19045520045.69,INR,-274.9745641647375,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2016,22941172936.76,INR,-220.45443170742712,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2017,11403593074.2,INR,-50.29202253243403,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2018,-2131803078.79,INR,-118.69413495307096,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2019,-3011015665.82,INR,41.24267366801237,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2020,1531294303.03,INR,-150.8564043825052,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2021,-4941203087.14,INR,-422.68147784281257,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2022,-2969117566.76,INR,-39.911039590996765,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2023,27390298220.34,INR,-1022.5063543115002,india_verified_macro
+ASI,NCF,Uttarakhand,all,All Industries,2024,13841125808.51,INR,-49.46704962039588,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2000,-6327827345.19,INR,,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2001,77350000752.08,INR,-1322.378496323488,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2002,6055830043.7,INR,-92.17087267638178,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2003,-3103564764.16,INR,-151.24920517524595,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2004,-9216207635.0,INR,196.95554419965285,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2005,1740963458.27,INR,-118.89023693062661,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2006,8692630227.71,INR,399.2999816519922,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2007,19914368963.09,INR,129.0948589945517,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2008,37712877545.44,INR,89.37520749634795,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2009,20794845172.51,INR,-44.86009414833322,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2010,153733715889.64,INR,639.2876196686966,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2011,51618030895.01,INR,-66.42374081944084,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2012,40109990719.45,INR,-22.29461290177287,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2013,71391526751.65,INR,77.98938735987058,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2014,45591484936.96,INR,-36.138801043491775,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2015,11595661638.99,INR,-74.5661681012946,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2016,8059256757.88,INR,-30.49765499554561,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2017,50717388282.11,INR,529.306024187909,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2018,60554093658.78,INR,19.39513391729555,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2019,57029374541.07,INR,-5.820777596922932,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2020,29278330881.15,INR,-48.66096442971673,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2021,-9424260669.42,INR,-132.1885175342681,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2022,9481903126.2,INR,-200.6116390325136,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2023,67820298257.28,INR,615.2604003080538,india_verified_macro
+ASI,NCF,West Bengal,all,All Industries,2024,89211685490.82,INR,31.541275669992807,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2000,216912789.0,INR,,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2001,185448884.0,INR,-14.505324994922264,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2002,202929685.0,INR,9.426209866002754,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2003,107769205.0,INR,-46.89332662197746,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2004,864940067.0,INR,702.5855502970446,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2005,769605660.0,INR,-11.022082412098499,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2006,730371587.0,INR,-5.097944965737389,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2007,665545319.0,INR,-8.875792699750795,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2008,586986586.0,INR,-11.803663966570543,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2009,550008846.0,INR,-6.299588590598559,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2010,778022418.0,INR,41.45634632210988,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2011,396045338.0,INR,-49.09589636014833,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2012,390556754.0,INR,-1.3858473950777772,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2013,325574976.0,INR,-16.63824203127211,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2014,318522092.0,INR,-2.166285654582989,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2015,230911863.0,INR,-27.5052284285512,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2016,190369639.0,INR,-17.557445283787775,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2017,153584379.0,INR,-19.323070733984004,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2018,214224008.0,INR,39.48294051441261,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2019,151097699.0,INR,-29.46742971964188,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2020,137775591.0,INR,-8.816883439105183,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2021,143213280.0,INR,3.9467724003448446,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2022,161651113.0,INR,12.874387766274186,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2023,152872157.0,INR,-5.430804550043522,india_verified_macro
+ASI,NFA,Andaman and Nicobar Islands,all,All Industries,2024,171336229.0,INR,12.078113086348363,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2000,271157441306.48,INR,,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2001,130496958114.53,INR,-51.874100343411286,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2002,300595597908.45,INR,130.346823597707,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2003,319956209240.36,INR,6.440750119636318,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2004,322615615796.0,INR,0.8311782921650357,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2005,351116505221.11,INR,8.834318002489994,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2006,392596330113.03,INR,11.813692684654287,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2007,506835526445.42,INR,29.098386197216875,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2008,642342948254.19,INR,26.735975427595136,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2009,735835433127.4,INR,14.554917295708037,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2010,1301435402529.18,INR,76.86500866068701,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2011,1601088274448.84,INR,23.024797952885056,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2012,2539389774886.75,INR,58.603983016546145,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2013,1308184933883.53,INR,-48.48427969503534,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2014,1486264192710.48,INR,13.612697579255606,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2015,1482443881489.91,INR,-0.2570411935715833,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2016,1682047438403.34,INR,13.46449328745054,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2017,1863207907315.42,INR,10.770235415241558,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2018,1840816511711.41,INR,-1.2017658102510098,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2019,1887497843019.32,INR,2.5359035520879036,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2020,2065465634335.67,INR,9.428767930757754,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2021,2124107879033.77,INR,2.8391779424091768,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2022,1955990876913.22,INR,-7.914711102009775,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2023,2252310799282.36,INR,15.149350943638694,india_verified_macro
+ASI,NFA,Andhra Pradesh,all,All Industries,2024,2518952765260.16,INR,11.83859554652753,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2015,1917546240.0,INR,,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2016,2092883364.0,INR,9.143827686783702,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2017,1998196004.0,INR,-4.524254032916097,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2018,1923636665.0,INR,-3.7313326045466333,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2019,1713929956.0,INR,-10.90157579212081,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2020,1609976279.0,INR,-6.065223181150814,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2021,1598538426.0,INR,-0.7104361194131603,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2022,79844045374.0,INR,4894.815518685567,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2023,5034005813.0,INR,-93.69520195348312,india_verified_macro
+ASI,NFA,Arunachal Pradesh,all,All Industries,2024,4765020597.0,INR,-5.3433632377889335,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2000,24761826086.11,INR,,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2001,26893230789.45,INR,8.607623266264675,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2002,35961557635.97,INR,33.71973757082929,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2003,59609724545.39,INR,65.75957345564554,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2004,66282990778.0,INR,11.194928819925387,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2005,70218783409.27,INR,5.937862165049346,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2006,75195064910.26,INR,7.08682386589603,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2007,79830527367.81,INR,6.164583358072906,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2008,89045867288.42,INR,11.543629015691437,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2009,93717753122.68,INR,5.246606020611533,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2010,97930054041.87,INR,4.494666996205021,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2011,107471286615.42,INR,9.742905451140317,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2012,151574566012.44,INR,41.03726752136237,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2013,131095085594.37,INR,-13.51115886842732,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2014,144463237180.01,INR,10.197294219711095,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2015,161694050065.19,INR,11.927472498563318,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2016,320485017212.29,INR,98.20458271846144,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2017,280225507252.13,INR,-12.562056819489943,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2018,272290162111.39,INR,-2.83177117549126,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2019,306375231637.45,INR,12.51792178672848,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2020,318520673298.58,INR,3.9642374470735042,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2021,325512523625.37,INR,2.1951009503976104,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2022,383708225643.28,INR,17.878176043661863,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2023,434579579237.29,INR,13.257822010128928,india_verified_macro
+ASI,NFA,Assam,all,All Industries,2024,649022081075.06,INR,49.344817861466915,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2000,151022760252.48,INR,,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2001,9093110136.87,INR,-93.97898030623455,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2002,18131501147.93,INR,99.39823531238086,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2003,31704828853.59,INR,74.86047401656874,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2004,30124370452.0,INR,-4.984913840375582,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2005,29581341756.22,INR,-1.8026225532090656,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2006,28998159493.41,INR,-1.9714530450173906,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2007,29337868382.33,INR,1.171484310917048,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2008,30146978841.88,INR,2.757904729156535,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2009,30149894051.16,INR,0.009669988144711539,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2010,44439363378.41,INR,47.394758014747396,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2011,52621170498.31,INR,18.41117085821029,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2012,75471491514.49,INR,43.42419752315065,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2013,64673741556.71,INR,-14.307057858670936,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2014,80373840046.37,INR,24.275846907501354,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2015,99445609093.41,INR,23.728826488863742,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2016,99176576582.95,INR,-0.27053231702498515,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2017,180425245590.5,INR,81.92324418416952,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2018,199337073094.18,INR,10.481807821175426,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2019,235358307343.37,INR,18.07051427517008,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2020,150112860820.98,INR,-36.21943388555362,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2021,160061072996.47,INR,6.627155142525676,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2022,194265825857.54,INR,21.36981354724792,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2023,319502330146.56,INR,64.46656468588512,india_verified_macro
+ASI,NFA,Bihar,all,All Industries,2024,360420070833.04,INR,12.806711196037423,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2000,2569301509.91,INR,,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2001,1102560574.12,INR,-57.08714723175399,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2002,2774229617.5,INR,151.61697983933715,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2003,2800464149.25,INR,0.9456510587483757,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2004,3076562949.0,INR,9.859037110828318,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2005,3853342721.43,INR,25.24829770450441,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2006,3771647356.16,INR,-2.120116770710767,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2007,5581491627.3,INR,47.985511375661694,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2008,5164274852.76,INR,-7.475004934152796,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2009,6894497021.07,INR,33.503680916311,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2010,5947558410.55,INR,-13.734701858976772,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2011,8657299636.66,INR,45.56056517752496,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2012,11903225769.3,INR,37.49351724982321,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2013,8534501175.36,INR,-28.30093841140431,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2014,17738061033.66,INR,107.83945855994071,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2015,8262291265.32,INR,-53.42055002719093,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2016,10978651895.29,INR,32.876602176585166,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2017,12944733888.64,INR,17.908227823431353,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2018,10339448023.52,INR,-20.126221887082107,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2019,9855321640.55,INR,-4.682323291037571,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2020,9662628296.0,INR,-1.955221266012841,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2021,10199085244.5,INR,5.551874004323176,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2022,9332255042.7,INR,-8.499097527079202,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2023,14313551370.0,INR,53.377198806804294,india_verified_macro
+ASI,NFA,Chandigarh,all,All Industries,2024,14734129002.0,INR,2.938317829923709,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2001,56512507548.39,INR,,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2002,118631600189.1,INR,109.92096322662599,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2003,72836008251.21,INR,-38.60319835936744,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2004,84176613939.0,INR,15.57005382375769,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2005,122617619776.08,INR,45.66708499932881,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2006,153357329807.01,INR,25.069570007202714,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2007,206149103956.89,INR,34.42403060637203,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2008,229482851417.02,INR,11.318869212746874,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2009,281505735873.16,INR,22.669617417993095,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2010,334003835219.66,INR,18.649033627561472,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2011,347461497476.01,INR,4.0291939305126645,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2012,506323898209.36,INR,45.720864581353624,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2013,603077291230.27,INR,19.10899196405369,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2014,640805408217.1,INR,6.255933946686176,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2015,779347097951.64,INR,21.619931411003822,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2016,860119346953.21,INR,10.364091842243827,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2017,1251374021882.94,INR,45.48841696395583,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2018,1126522556537.11,INR,-9.97715016953653,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2019,1152369825044.23,INR,2.2944297348624243,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2020,1146636375623.13,INR,-0.4975355390688052,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2021,1007329370705.85,INR,-12.149187648226722,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2022,1034105246783.39,INR,2.6581053681357325,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2023,1017915477755.71,INR,-1.5655823310092187,india_verified_macro
+ASI,NFA,Chhattisgarh,all,All Industries,2024,1307560981648.28,INR,28.45476959748934,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2000,29005082295.78,INR,,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2001,12933503207.84,INR,-55.409527627088586,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2002,44596026999.22,INR,244.81011279439656,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2003,40370212477.02,INR,-9.47576456143484,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2004,44622180513.0,INR,10.532439080919765,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2005,63183270156.82,INR,41.59610630953479,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2006,64647195757.79,INR,2.3169513026732425,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2007,79404026722.9,INR,22.826714743201816,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2008,89913721836.26,INR,13.235720588876653,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2009,130337999766.43,INR,44.958964109822766,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2010,171044098594.13,INR,31.231182694721937,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2011,187090561860.48,INR,9.38147729050074,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2012,210667549080.32,INR,12.601911601196747,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2013,196947557659.32,INR,-6.512626876277494,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2014,341022106561.03,INR,73.15376266352602,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2015,238662915737.65,INR,-30.01541215483097,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2016,223124430508.94,INR,-6.510640826072311,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2017,300360195227.26,INR,34.61555713202162,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2018,301152956271.37,INR,0.2639367854685881,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2019,310254129140.67,INR,3.0221097551168974,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli,all,All Industries,2020,295879314695.75,INR,-4.633238721023569,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2021,421100538870.87,INR,,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2022,346458258601.09,INR,-17.72552475708632,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2023,396036872275.92,INR,14.310126095713738,india_verified_macro
+ASI,NFA,Dadra and Nagar Haveli and Daman and Diu,all,All Industries,2024,450998085721.91,INR,13.87780211729841,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2000,15891892115.45,INR,,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2001,3957986998.36,INR,-75.09429985047488,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2002,20445413480.98,INR,416.56090556769385,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2003,29957353572.91,INR,46.523588778377054,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2004,21950882530.0,INR,-26.72622941617291,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2005,24448525310.75,INR,11.378325118985554,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2006,39295999955.41,INR,60.729530537907664,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2007,37666296548.3,INR,-4.1472501245909505,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2008,43093805627.05,INR,14.409457727786524,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2009,47296868151.99,INR,9.753286960346186,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2010,62425293596.48,INR,31.98610401829214,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2011,64610926930.17,INR,3.501198324861754,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2012,72948837715.07,INR,12.904799824202229,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2013,92262451641.49,INR,26.475560860690894,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2014,102788780387.02,INR,11.40911449701425,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2015,94909898346.35,INR,-7.665118713350283,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2016,117739074061.1,INR,24.053524566468944,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2017,119705714716.08,INR,1.6703381359695513,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2018,114898160360.59,INR,-4.016144397861576,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2019,113513854268.28,INR,-1.2048113633547852,india_verified_macro
+ASI,NFA,Daman and Diu,all,All Industries,2020,123940763341.88,INR,9.185582800278214,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2000,20294198598.23,INR,,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2001,8303618678.75,INR,-59.083781315344886,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2002,22459141931.61,INR,170.47414868755664,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2003,24877477071.91,INR,10.767709415008087,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2004,19267753210.0,INR,-22.54940822855437,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2005,23560243883.64,INR,22.278106984535118,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2006,25874005622.44,INR,9.820618794216518,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2007,29008454946.77,INR,12.114279366205128,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2008,29234735163.56,INR,0.7800491863672931,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2009,29628014101.18,INR,1.345245426099173,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2010,38651649922.1,INR,30.456431504670476,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2011,44692069309.67,INR,15.627843571345835,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2012,88734340909.34,INR,98.54605588857932,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2013,106064993978.08,INR,19.530942463917956,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2014,57257970567.02,INR,-46.0161468741956,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2015,71377449403.07,INR,24.659411949508893,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2016,63422239545.37,INR,-11.145270564063958,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2017,60299420880.62,INR,-4.923854293281538,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2018,63445691857.2,INR,5.217746589654548,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2019,73584771761.89,INR,15.980722422430937,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2020,68888752754.38,INR,-6.38178103304533,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2021,77767815606.98,INR,12.88898767590978,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2022,58650669890.16,INR,-24.58233598000681,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2023,80707810309.87,INR,37.6076530089396,india_verified_macro
+ASI,NFA,Delhi,all,All Industries,2024,67915132911.44,INR,-15.85060646462061,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2000,25029634444.25,INR,,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2001,12524704289.06,INR,-49.96049855639314,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2002,30299998225.01,INR,141.92186518508265,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2003,34241968313.69,INR,13.009803034992418,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2004,37090189376.0,INR,8.317924472733296,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2005,41562575552.87,INR,12.058137885281205,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2006,39213691327.09,INR,-5.651440495529658,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2007,39568595427.14,INR,0.9050514961462586,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2008,45001925855.32,INR,13.731421015903166,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2009,52647169756.59,INR,16.98870382980775,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2010,63647024325.85,INR,20.893534486501288,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2011,62210938243.79,INR,-2.2563287086411976,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2012,86062672521.21,INR,38.34009733778758,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2013,82783635477.0,INR,-3.8100571922187187,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2014,79340886160.5,INR,-4.158731730809895,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2015,88714300118.5,INR,11.8141029317953,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2016,93635260193.85,INR,5.54697502970416,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2017,99694647987.26,INR,6.471267106926848,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2018,105544500530.2,INR,5.867769896421682,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2019,113586002278.21,INR,7.619062772208629,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2020,133304850336.48,INR,17.36028001933896,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2021,133953671220.51,INR,0.4867196372767335,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2022,130290869357.0,INR,-2.7343796031393697,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2023,149884485946.5,INR,15.03836507208578,india_verified_macro
+ASI,NFA,Goa,all,All Industries,2024,178111473202.21,INR,18.83249428882545,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2000,663902528058.67,INR,,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2001,323385900543.58,INR,-51.290153768626425,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2002,858720761501.47,INR,165.54056935013074,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2003,820379215947.11,INR,-4.464960820013242,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2004,823191752856.0,INR,0.34283375958557016,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2005,866135551293.55,INR,5.216743035697324,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2006,1192696752109.98,INR,37.703244062516504,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2007,1312182474438.28,INR,10.01811417000338,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2008,1453983742709.26,INR,10.806520513214624,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2009,1718609578491.87,INR,18.2000546505096,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2010,2359901374387.05,INR,37.31457126277231,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2011,2719658435295.06,INR,15.244580337661429,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2012,3127464431540.14,INR,14.994750478687834,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2013,3261252465693.55,INR,4.277843508120238,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2014,3826538102158.6,INR,17.33339084942125,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2015,4377015876369.29,INR,14.385791007808301,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2016,5302967037339.52,INR,21.154850407769167,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2017,6330413763642.81,INR,19.374940841019384,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2018,6658947169265.4,INR,5.1897619632612635,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2019,7094584747774.89,INR,6.5421389813721476,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2020,7485603481521.8,INR,5.511509801465797,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2021,7654979666326.54,INR,2.2626924498852397,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2022,6816565469783.99,INR,-10.952533293205812,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2023,8096847408149.52,INR,18.78192095477813,india_verified_macro
+ASI,NFA,Gujarat,all,All Industries,2024,9032790898462.91,INR,11.559356909349173,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2000,128944398449.87,INR,,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2001,70255244449.07,INR,-45.515086119554624,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2002,143767127825.59,INR,104.63543889568388,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2003,138539454778.78,INR,-3.6362088649026236,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2004,138653024941.0,INR,0.08197676423755684,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2005,166070926086.83,INR,19.774470234238972,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2006,184032349961.98,INR,10.815513767749408,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2007,193958510156.9,INR,5.393703985723519,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2008,288683768106.2,INR,48.83789727641925,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2009,368871551162.02,INR,27.77703214207763,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2010,401773975527.51,INR,8.919751133379815,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2011,515144710390.03,INR,28.217540649234362,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2012,538558816854.13,INR,4.54515129280324,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2013,783962287535.19,INR,45.566698195478274,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2014,706510797348.72,INR,-9.879491834993836,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2015,879481146784.88,INR,24.4823363047324,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2016,1018961231869.24,INR,15.859360441580517,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2017,1163248536986.91,INR,14.160235012374422,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2018,1180005399024.88,INR,1.4405229411570408,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2019,1399705019915.42,INR,18.61852675183462,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2020,1422798101907.36,INR,1.649853480795227,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2021,1458573670956.48,INR,2.5144515585985294,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2022,1481480425356.49,INR,1.5704900517632847,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2023,1627371938143.86,INR,9.847684133407576,india_verified_macro
+ASI,NFA,Haryana,all,All Industries,2024,1819436351172.44,INR,11.802121477382954,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2000,32100112400.1,INR,,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2001,13121116575.28,INR,-59.124390557463826,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2002,41135812343.5,INR,213.50847397392454,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2003,29079490584.5,INR,-29.30857827317237,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2004,56851920897.0,INR,95.50521606215243,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2005,59478148201.91,INR,4.619417010848248,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2006,82982102012.04,INR,39.516956261552224,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2007,80776266109.62,INR,-2.6582068288652727,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2008,200025269013.32,INR,147.62876355521234,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2009,218614848688.99,INR,9.293615635348583,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2010,266746372690.13,INR,22.01658500773376,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2011,344408090991.01,INR,29.114442126302855,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2012,444903084383.63,INR,29.179045446770058,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2013,400916022611.95,INR,-9.88688622660816,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2014,476913351970.15,INR,18.95592220612208,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2015,487548321527.16,INR,2.2299584427813546,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2016,542585511388.4,INR,11.288561037159495,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2017,430442062795.55,INR,-20.668345585913407,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2018,452190326647.42,INR,5.052541498993768,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2019,448163593759.95,INR,-0.890495141133274,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2020,469915150624.98,INR,4.853485907353905,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2021,441904576481.5,INR,-5.960772728060871,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2022,458330148047.49,INR,3.716995125230982,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2023,511654777295.67,INR,11.634545420009058,india_verified_macro
+ASI,NFA,Himachal Pradesh,all,All Industries,2024,494541524774.64,INR,-3.3446873322440895,india_verified_macro
+ASI,NFA,India,all,All Industries,2000,4009469958847.94,INR,,india_verified_macro
+ASI,NFA,India,all,All Industries,2001,2018329489265.2,INR,-49.66093997508997,india_verified_macro
+ASI,NFA,India,all,All Industries,2002,4286709643946.15,INR,112.38899132900171,india_verified_macro
+ASI,NFA,India,all,All Industries,2003,4412245232482.86,INR,2.928483591465003,india_verified_macro
+ASI,NFA,India,all,All Industries,2004,4538348952146.0,INR,2.858039683170066,india_verified_macro
+ASI,NFA,India,all,All Industries,2005,5091742333789.39,INR,12.19371598523098,india_verified_macro
+ASI,NFA,India,all,All Industries,2006,6052136643609.74,INR,18.861801066543826,india_verified_macro
+ASI,NFA,India,all,All Industries,2007,7013119659616.55,INR,15.878409107327096,india_verified_macro
+ASI,NFA,India,all,All Industries,2008,8449887875528.38,INR,20.486862988879718,india_verified_macro
+ASI,NFA,India,all,All Industries,2009,10486879460136.31,INR,24.106729161545903,india_verified_macro
+ASI,NFA,India,all,All Industries,2010,13229465041886.7,INR,26.15254225220913,india_verified_macro
+ASI,NFA,India,all,All Industries,2011,16070065408351.29,INR,21.471770456861062,india_verified_macro
+ASI,NFA,India,all,All Industries,2012,19495508533082.88,INR,21.315676306777554,india_verified_macro
+ASI,NFA,India,all,All Industries,2013,21802602195576.66,INR,11.833975290148292,india_verified_macro
+ASI,NFA,India,all,All Industries,2014,23737189091927.87,INR,8.873192653781947,india_verified_macro
+ASI,NFA,India,all,All Industries,2015,24744546175332.29,INR,4.243792639066024,india_verified_macro
+ASI,NFA,India,all,All Industries,2016,28096470303334.48,INR,13.546112764612772,india_verified_macro
+ASI,NFA,India,all,All Industries,2017,31903864927359.66,INR,13.55114924728933,india_verified_macro
+ASI,NFA,India,all,All Industries,2018,32753587141117.16,INR,2.663383310116796,india_verified_macro
+ASI,NFA,India,all,All Industries,2019,34660780370726.29,INR,5.822852994366956,india_verified_macro
+ASI,NFA,India,all,All Industries,2020,36413516611340.91,INR,5.056828559160009,india_verified_macro
+ASI,NFA,India,all,All Industries,2021,36943856119391.65,INR,1.4564358441710334,india_verified_macro
+ASI,NFA,India,all,All Industries,2022,36638577504300.93,INR,-0.8263312148687141,india_verified_macro
+ASI,NFA,India,all,All Industries,2023,41217945793554.01,INR,12.498761145176873,india_verified_macro
+ASI,NFA,India,all,All Industries,2024,46240903525598.32,INR,12.186336886371096,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2000,2930737125.75,INR,,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2001,2155918225.0,INR,-26.437679925036516,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2002,3640077457.83,INR,68.84116547741507,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2003,3786274085.67,INR,4.016305409257792,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2004,3789453079.0,INR,0.08396099326331008,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2005,7803273636.4,INR,105.92084065226656,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2006,11699606209.94,INR,49.93202539207062,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2007,16330527159.58,INR,39.5818531542161,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2008,24693377612.66,INR,51.20992342353192,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2009,24132516587.42,INR,-2.2713013749583455,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2010,28605711100.84,INR,18.535963695356283,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2011,34580506478.05,INR,20.88672208199207,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2012,44014206983.87,INR,27.280400047952003,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2013,52482288833.0,INR,19.23942842417521,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2014,51771249993.04,INR,-1.3548167501279185,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2015,57791775689.57,INR,11.629090851272439,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2016,68617408350.74,INR,18.73213365050446,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2017,100391315064.45,INR,46.30589740623356,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2018,89960719637.27,INR,-10.38993803446412,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2019,86761762550.68,INR,-3.555948751286675,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2020,83288814867.71,INR,-4.00285515285762,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2021,80758449043.39,INR,-3.0380619874818215,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2022,52955161730.72,INR,-34.42771331298328,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2023,55534841549.28,INR,4.871441676786525,india_verified_macro
+ASI,NFA,Jammu and Kashmir,all,All Industries,2024,69617719680.79,INR,25.358635657604722,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2001,96432640231.17,INR,,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2002,159630275763.43,INR,65.53552342937155,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2003,157288199660.82,INR,-1.467187907437384,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2004,151642278051.0,INR,-3.5895392165432694,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2005,162027313866.83,INR,6.848377609005141,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2006,187795929320.79,INR,15.903871291194282,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2007,206115158610.97,INR,9.75485962684919,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2008,223850446373.82,INR,8.604552854030633,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2009,304961952583.94,INR,36.23468593610373,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2010,343747546346.84,INR,12.71817465564804,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2011,636414055167.67,INR,85.13995574110385,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2012,674257833632.34,INR,5.9464083417673175,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2013,672847201463.85,INR,-0.2092125739037609,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2014,713488155435.39,INR,6.040146096041021,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2015,756653265947.92,INR,6.049870650787392,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2016,744310172054.59,INR,-1.6312747791905613,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2017,1032896952700.85,INR,38.77238166041002,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2018,1054357454509.15,INR,2.07770017640041,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2019,1021205101979.46,INR,-3.1443181236029627,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2020,989280347535.71,INR,-3.126184385670272,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2021,903831741417.98,INR,-8.637451085587799,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2022,919050297003.12,INR,1.6837819350385308,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2023,935929628770.2,INR,1.8366058769711424,india_verified_macro
+ASI,NFA,Jharkhand,all,All Industries,2024,1066108225135.17,INR,13.90901541775349,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2000,270361808234.85,INR,,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2001,93383489893.52,INR,-65.45980717350346,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2002,314547944707.72,INR,236.83464289713467,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2003,325637733324.2,INR,3.5256274291617817,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2004,342459173734.0,INR,5.165691407467454,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2005,383622592436.18,INR,12.01994919667506,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2006,434792799116.0,INR,13.338684344648644,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2007,492249144620.87,INR,13.214649741598183,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2008,599384994544.58,INR,21.764557865555247,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2009,863597428950.42,INR,44.08058873856058,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2010,959334668079.58,INR,11.085864306649796,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2011,1086861371861.57,INR,13.293244581400998,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2012,1319214217934.29,INR,21.378333252818393,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2013,1451510963609.19,INR,10.028450563704405,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2014,1673104786108.72,INR,15.266424302337732,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2015,1690232414865.42,INR,1.0237032909657273,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2016,1737357879536.85,INR,2.7881056035233165,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2017,1812211439593.67,INR,4.3084709798981935,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2018,1898916022628.53,INR,4.784462846912652,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2019,2071219241438.4,INR,9.073767178569758,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2020,2249282245559.42,INR,8.597013805132514,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2021,2216987981363.2,INR,-1.4357586407831135,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2022,2479469869697.19,INR,11.839572002216837,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2023,2513754760282.38,INR,1.3827508454207216,india_verified_macro
+ASI,NFA,Karnataka,all,All Industries,2024,2823475114182.61,INR,12.32102505756918,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2000,63125624997.31,INR,,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2001,41278835007.14,INR,-34.6084335657682,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2002,72886966123.4,INR,76.57224606942694,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2003,67948256099.22,INR,-6.775847983326122,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2004,67327386664.0,INR,-0.9137385870704118,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2005,73865774110.54,INR,9.711334080394462,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2006,76893683022.52,INR,4.099204196315265,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2007,79271430372.52,INR,3.0922531689678845,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2008,91433621400.17,INR,15.342464454717476,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2009,115417890993.88,INR,26.231346004266886,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2010,122763229922.72,INR,6.36412506379056,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2011,152632867029.79,INR,24.331094193166038,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2012,154608640443.87,INR,1.2944613126439908,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2013,187036863271.36,INR,20.974392333048762,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2014,234296508714.21,INR,25.267556681745653,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2015,293498331859.48,INR,25.267906666711436,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2016,384429241649.0,INR,30.981746715022407,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2017,454835361842.19,INR,18.3144549283464,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2018,433231693079.18,INR,-4.74977773836891,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2019,479601180153.33,INR,10.703161337200529,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2020,562118166679.25,INR,17.205334336237254,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2021,586634516067.0,INR,4.361422711630536,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2022,538365362559.78,INR,-8.228147540794739,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2023,551962533820.3,INR,2.525640058986922,india_verified_macro
+ASI,NFA,Kerala,all,All Industries,2024,608890861331.55,INR,10.313802844050258,india_verified_macro
+ASI,NFA,Ladakh,all,All Industries,2020,7413666496.0,INR,,india_verified_macro
+ASI,NFA,Ladakh,all,All Industries,2021,7003430752.0,INR,-5.533506858196824,india_verified_macro
+ASI,NFA,Ladakh,all,All Industries,2022,547835456.0,INR,-92.17761300997297,india_verified_macro
+ASI,NFA,Ladakh,all,All Industries,2023,784374079.0,INR,43.17694672905581,india_verified_macro
+ASI,NFA,Ladakh,all,All Industries,2024,1095834615.0,INR,39.708162768086574,india_verified_macro
+ASI,NFA,Lakshadweep,all,All Industries,2024,5427497.0,INR,,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2000,256798855272.79,INR,,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2001,76312442193.32,INR,-70.28318443543859,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2002,131748755990.58,INR,72.64387327144486,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2003,138248548525.22,INR,4.933475451642777,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2004,135355430010.0,INR,-2.092693591421124,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2005,173887592284.53,INR,28.4673930493097,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2006,189902602682.84,INR,9.209978807518858,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2007,212624551770.08,INR,11.965054067841475,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2008,244178987404.81,INR,14.84044780908047,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2009,279837045993.61,INR,14.60324615470887,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2010,296241388088.42,INR,5.862105225047509,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2011,463539156464.57,INR,56.47346221798561,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2012,499061491173.12,INR,7.663286739243369,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2013,1365797710573.11,INR,173.67323160169997,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2014,860870735903.48,INR,-36.96938212451351,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2015,972965845496.98,INR,13.021131386915673,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2016,1372853349685.26,INR,41.09985011694033,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2017,1493201158941.59,INR,8.766253823390603,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2018,1539361019566.57,INR,3.091335708425169,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2019,1560444275123.13,INR,1.3696108507734062,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2020,1874164152313.28,INR,20.104522935648927,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2021,1848335271524.12,INR,-1.3781546700314062,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2022,1885485679884.54,INR,2.0099388315944378,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2023,1913932699909.05,INR,1.5087369969445819,india_verified_macro
+ASI,NFA,Madhya Pradesh,all,All Industries,2024,2430808198189.86,INR,27.00593904400983,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2000,702797918514.06,INR,,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2001,411898041992.89,INR,-41.39168157131506,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2002,676238388045.13,INR,64.1761598994935,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2003,763817359876.58,INR,12.950902134471143,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2004,804143795869.0,INR,5.279591445648224,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2005,958315154710.0,INR,19.1721132007733,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2006,1018359935447.88,INR,6.26566119118197,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2007,1204684125213.87,INR,18.296496482262302,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2008,1372920179466.07,INR,13.965159059627563,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2009,1762142458964.68,INR,28.34995692538942,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2010,1859992282036.02,INR,5.55288947119692,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2011,2326116067723.14,INR,25.060522572539014,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2012,2609656147757.25,INR,12.189420982403764,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2013,3449296202721.1,INR,32.1743558317229,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2014,3263616001106.56,INR,-5.38313298428994,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2015,3371436630237.89,INR,3.3037167698274805,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2016,3461748988858.96,INR,2.6787499966949513,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2017,3379821590670.51,INR,-2.36664756607482,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2018,3578682291956.03,INR,5.883763268287456,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2019,4238331299490.25,INR,18.432734557547725,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2020,4232037560242.85,INR,-0.1484956885781208,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2021,4310869586995.39,INR,1.8627440241342441,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2022,4429085202152.1,INR,2.7422684164079225,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2023,4934438405031.75,INR,11.409877656769819,india_verified_macro
+ASI,NFA,Maharashtra,all,All Industries,2024,5522913608683.47,INR,11.9258800160853,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2000,37654821.0,INR,,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2001,26969120.0,INR,-28.378042216692524,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2002,60372339.0,INR,123.857281958032,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2003,52007451.0,INR,-13.855497631125402,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2004,57887270.0,INR,11.305724250934745,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2005,87556980.0,INR,51.25429131482622,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2006,84713382.0,INR,-3.247711376066187,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2007,97040543.0,INR,14.5516100396039,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2008,114052081.0,INR,17.53034090091603,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2009,135320986.0,INR,18.648414665927927,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2010,341100734.0,INR,152.06787511879347,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2011,510112184.0,INR,49.54883796878609,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2012,582592824.0,INR,14.208764713606614,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2013,756126899.0,INR,29.786510895987274,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2014,979313810.0,INR,29.51712355362193,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2015,1137448304.0,INR,16.147479223232853,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2016,1275358088.0,INR,12.124488076954387,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2017,1532717660.0,INR,20.179397019670596,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2018,1574860736.0,INR,2.7495655005371322,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2019,1508244512.0,INR,-4.229975544961451,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2020,1455322260.0,INR,-3.5088642178994434,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2021,1822159087.0,INR,25.206570192913837,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2022,1702798563.0,INR,-6.5504996161732,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2023,2004144275.0,INR,17.69708517190005,india_verified_macro
+ASI,NFA,Manipur,all,All Industries,2024,2145976561.0,INR,7.076949886754047,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2000,227689691.0,INR,,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2001,160514142.0,INR,-29.50311395521197,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2002,613172443.0,INR,282.00524599259296,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2003,957887365.0,INR,56.21826713435654,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2004,979781319.0,INR,2.285650150526841,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2005,1455222618.0,INR,48.5252463769418,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2006,3213343660.0,INR,120.81457642654642,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2007,4467085935.0,INR,39.0167503901528,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2008,6103289239.0,INR,36.62797913020226,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2009,6066448708.0,INR,-0.6036176487358547,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2010,14951065547.0,INR,146.45498984082073,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2011,26404554336.0,INR,76.60650508818212,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2012,28106616214.0,INR,6.446092050413466,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2013,34900606923.0,INR,24.172211472457118,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2014,36275790240.0,INR,3.940284820931672,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2015,35031238742.0,INR,-3.4308046489575195,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2016,29734948901.0,INR,-15.118762656400497,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2017,37715876750.0,INR,26.840227220742243,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2018,35770101112.0,INR,-5.159035943662637,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2019,36224683952.0,INR,1.2708458345606966,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2020,35822369439.0,INR,-1.1106087593009573,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2021,34781692899.0,INR,-2.905102471717047,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2022,32489331888.0,INR,-6.5907114344796796,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2023,37590972807.0,INR,15.702511016806419,india_verified_macro
+ASI,NFA,Meghalaya,all,All Industries,2024,49730403901.0,INR,32.29347417085056,india_verified_macro
+ASI,NFA,Mizoram,all,All Industries,2020,543641110.0,INR,,india_verified_macro
+ASI,NFA,Mizoram,all,All Industries,2021,585031137.0,INR,7.613483645488106,india_verified_macro
+ASI,NFA,Mizoram,all,All Industries,2022,393016242.0,INR,-32.82131203898639,india_verified_macro
+ASI,NFA,Mizoram,all,All Industries,2023,530711890.0,INR,35.03561259944061,india_verified_macro
+ASI,NFA,Mizoram,all,All Industries,2024,484220708.0,INR,-8.760154591599601,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2000,221375284.0,INR,,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2001,91328332.0,INR,-58.745018707689155,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2002,173163681.0,INR,89.60565380740778,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2003,212667599.0,INR,22.813050503355846,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2004,276757822.0,INR,30.13633637722124,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2005,273976362.0,INR,-1.005015858232905,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2006,289758123.0,INR,5.760263726693338,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2007,186216687.0,INR,-35.733747488418125,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2008,279190654.0,INR,49.927838636716814,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2009,203157540.0,INR,-27.233402304362244,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2010,2401855860.0,INR,1082.2627208421602,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2011,1306708714.0,INR,-45.595872934689766,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2012,1273129815.0,INR,-2.569731007395726,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2013,1741152700.0,INR,36.761599601687124,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2014,1787163254.0,INR,2.6425341097308763,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2015,2002881991.0,INR,12.070455036336591,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2016,2156855607.0,INR,7.6876029986731265,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2017,2142161364.0,INR,-0.6812807937773058,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2018,2075942481.0,INR,-3.091218248673444,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2019,2022092625.0,INR,-2.5939955703425888,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2020,1798227482.0,INR,-11.070963823924728,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2021,1781847930.0,INR,-0.9108720761948574,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2022,1645847138.0,INR,-7.632570081331236,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2023,1714189850.0,INR,4.152433748072659,india_verified_macro
+ASI,NFA,Nagaland,all,All Industries,2024,1654827804.0,INR,-3.4629796693755988,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2000,95632305283.93,INR,,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2001,54386048522.92,INR,-43.13004547840906,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2002,117853543073.91,INR,116.69811702580817,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2003,106126052261.47,INR,-9.95090220162943,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2004,160091356635.0,INR,50.850194861269316,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2005,140959991760.63,INR,-11.950279688108656,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2006,234855923818.77,INR,66.61176046149929,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2007,295538334822.43,INR,25.838143665682665,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2008,433090079700.55,INR,46.54277590105731,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2009,545183317251.19,INR,25.882199294000063,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2010,924156407377.44,INR,69.51296529707278,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2011,1216628063373.65,INR,31.647419599262694,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2012,1608052992432.12,INR,32.172932783834376,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2013,1637751596398.14,INR,1.8468672429197586,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2014,2108659468418.28,INR,28.753314791803252,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2015,2294788565839.92,INR,8.826892165820244,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2016,2695782052969.4,INR,17.47409295560576,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2017,3380062586976.61,INR,25.383377460113145,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2018,3388906521122.88,INR,0.2616500114626774,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2019,3092758228505.15,INR,-8.738756609893272,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2020,3186701450160.06,INR,3.0375223251872585,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2021,3045825091416.17,INR,-4.420757982735224,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2022,3073533656241.52,INR,0.9097227842609579,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2023,3320711543634.94,INR,8.04214025414911,india_verified_macro
+ASI,NFA,Odisha,all,All Industries,2024,3680962098193.91,INR,10.848595243073422,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2000,13660626095.74,INR,,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2001,7269014337.13,INR,-46.78857113733018,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2002,17876283630.67,INR,145.92445139856514,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2003,19744183302.5,INR,10.449038012718038,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2004,21953744913.0,INR,11.190949641458324,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2005,17534069334.59,INR,-20.131761555600804,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2006,23518619554.04,INR,34.13098297520756,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2007,24487027098.02,INR,4.1176206866854415,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2008,30098945426.09,INR,22.917924277234025,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2009,31639476418.48,INR,5.11822248448166,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2010,28490320904.39,INR,-9.95324787438846,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2011,27431033000.05,INR,-3.718062382992593,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2012,39096991987.29,INR,42.528325445194646,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2013,50774732687.66,INR,29.868642334853558,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2014,44012572185.99,INR,-13.317963766086827,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2015,50369743094.23,INR,14.443988598020653,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2016,47145104307.5,INR,-6.401936139911335,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2017,47911899581.52,INR,1.626457901161138,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2018,44763250570.17,INR,-6.571747392300131,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2019,54146837784.51,INR,20.96270287527595,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2020,64217727158.35,INR,18.599219799168054,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2021,62853249396.42,INR,-2.1247680699838956,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2022,52730284294.18,INR,-16.10571481896461,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2023,64621479983.0,INR,22.55097966565005,india_verified_macro
+ASI,NFA,Puducherry,all,All Industries,2024,69898512408.8,INR,8.16606556703472,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2000,99545638944.07,INR,,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2001,49057606169.98,INR,-50.71847778530694,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2002,83953727742.93,INR,71.13294817533126,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2003,111489060606.03,INR,32.79822540747017,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2004,89589388480.0,INR,-19.642888734543284,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2005,107131380487.3,INR,19.580435032454858,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2006,139257918602.12,INR,29.987981083309624,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2007,177934884705.93,INR,27.773620697517167,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2008,217828499194.1,INR,22.420344697500738,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2009,263749163940.09,INR,21.081109641705574,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2010,259412789362.52,INR,-1.644128274300427,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2011,339075693871.6,INR,30.708934862017912,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2012,373455055382.67,INR,10.139140649842226,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2013,390692871976.72,INR,4.615767371628388,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2014,393556201344.65,INR,0.7328849777685997,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2015,411401700810.09,INR,4.534422124328841,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2016,438785470063.23,INR,6.656211969765469,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2017,412811217566.04,INR,-5.919578990035168,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2018,471853560658.83,INR,14.302504530014293,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2019,499057035402.15,INR,5.765236719913047,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2020,562488907646.37,INR,12.710345260057366,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2021,954660403163.06,INR,69.72075185582922,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2022,1034787682736.22,INR,8.393275693395852,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2023,1167358834637.45,INR,12.81143505213369,india_verified_macro
+ASI,NFA,Punjab,all,All Industries,2024,1194618050022.71,INR,2.3351187806554874,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2000,199446342864.31,INR,,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2001,65216278342.74,INR,-67.30134160087918,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2002,142071293624.9,INR,117.84636786271881,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2003,135501348737.55,INR,-4.6243999894138526,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2004,133857104409.0,INR,-1.2134523706732292,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2005,147679613501.61,INR,10.326317122754535,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2006,162446376682.42,INR,9.999188669767921,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2007,190898279246.49,INR,17.51464276712862,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2008,225873591926.99,INR,18.321439469519518,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2009,343748094426.3,INR,52.18604861847287,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2010,348346788269.45,INR,1.3378092614084292,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2011,505163400316.81,INR,45.01738420681538,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2012,530162503181.17,INR,4.948716167616651,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2013,614216197005.35,INR,15.854326422526466,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2014,714950240807.06,INR,16.400421267437302,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2015,765438190141.3,INR,7.061743104981333,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2016,846500409275.6,INR,10.59030241479535,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2017,1008080531003.84,INR,19.088014601967362,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2018,1092605596961.37,INR,8.384753336458207,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2019,1227104913261.97,INR,12.309960398761843,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2020,1306772592192.01,INR,6.4923282491194945,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2021,1408139470988.81,INR,7.757040467673493,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2022,1365970117850.64,INR,-2.99468582530098,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2023,1763047307149.45,INR,29.06924420305861,india_verified_macro
+ASI,NFA,Rajasthan,all,All Industries,2024,2029719756349.5,INR,15.125654775039155,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2010,9082473941.0,INR,,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2011,11084095079.0,INR,22.038281100530387,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2012,11392373526.0,INR,2.781268518564639,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2013,14407506558.0,INR,26.46624099112249,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2014,17393784212.0,INR,20.72723438978288,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2015,17624803631.0,INR,1.328172272257011,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2016,33307694452.0,INR,88.98193222088217,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2017,71006947270.0,INR,113.184816416305,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2018,70520649735.0,INR,-0.6848590929432352,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2019,74355466038.0,INR,5.437862976887398,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2020,73410631243.0,INR,-1.270699849446355,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2021,55688361687.0,INR,-24.14128479203057,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2022,50214819285.0,INR,-9.82888028339637,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2023,55227160720.0,INR,9.981797219167277,india_verified_macro
+ASI,NFA,Sikkim,all,All Industries,2024,52529416653.0,INR,-4.884813978899761,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2000,375039319196.49,INR,,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2001,187633905656.45,INR,-49.969537578499825,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2002,358324473622.12,INR,90.97000212647997,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2003,431423640454.6,INR,20.40027188027591,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2004,438856460572.0,INR,1.722858791318882,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2005,509469044897.14,INR,16.090132120444235,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2006,602916718602.3,INR,18.34216909567623,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2007,738757216445.52,INR,22.53055748033155,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2008,793361896960.3,INR,7.391424313593409,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2009,974596626751.22,INR,22.843891354664958,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2010,1273368562745.65,INR,30.65595835175159,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2011,1479654289783.41,INR,16.20000156066086,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2012,1614517111158.0,INR,9.114481829017729,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2013,1872423248346.05,INR,15.974196582101797,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2014,2708164632332.87,INR,44.63421316334581,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2015,2213163363729.33,INR,-18.278108453736643,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2016,2379626426447.52,INR,7.521499110562191,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2017,2824412802143.65,INR,18.691437057208148,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2018,2772625796016.24,INR,-1.8335494757743875,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2019,2827661472017.71,INR,1.9849658789349078,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2020,3072521836905.25,INR,8.659465332418925,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2021,3015029124500.23,INR,-1.8711897085466611,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2022,3031311955665.0,INR,0.5400555182852207,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2023,3269484973340.17,INR,7.85709360034903,india_verified_macro
+ASI,NFA,Tamil Nadu,all,All Industries,2024,3742722498357.7,INR,14.474375287740248,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2013,584729744323.5,INR,,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2014,569443625107.85,INR,-2.6142195371530508,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2015,573929609597.27,INR,0.7877837755353667,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2016,769431670212.67,INR,34.063769728239855,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2017,693197231935.89,INR,-9.907889319880592,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2018,809909831344.58,INR,16.83685306745195,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2019,995513409346.66,INR,22.9165730330682,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2020,969000397181.44,INR,-2.6632501296612543,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2021,1053933266041.59,INR,8.764998353684561,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2022,1069349258266.01,INR,1.462710469546158,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2023,1155565479519.92,INR,8.06249413720197,india_verified_macro
+ASI,NFA,Telangana,all,All Industries,2024,1230557426425.89,INR,6.489631979758115,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2000,258757003.0,INR,,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2001,46900610.0,INR,-81.87465094422971,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2002,334666558.0,INR,613.5654696175593,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2003,472358122.0,INR,41.14291096871412,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2004,496608344.0,INR,5.133863666262939,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2005,606408605.0,INR,22.110031441598178,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2006,1218612755.0,INR,100.95571615445662,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2007,2144707688.0,INR,75.9958345422045,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2008,2449400660.0,INR,14.206736596544523,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2009,4133365624.0,INR,68.75008207109734,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2010,6638426093.0,INR,60.605828200984725,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2011,3903649482.0,INR,-41.19615964217379,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2012,3509493856.0,INR,-10.097105998309509,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2013,3392709385.0,INR,-3.327672758290756,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2014,2722120240.0,INR,-19.765593480091137,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2015,3242839941.0,INR,19.129195446561177,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2016,4429390582.0,INR,36.589861435902414,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2017,4635684298.0,INR,4.6573837231317805,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2018,4345904982.0,INR,-6.251058039586976,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2019,4578100567.0,INR,5.342859219465557,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2020,4999109351.0,INR,9.196145384719777,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2021,4538191953.0,INR,-9.219990315030824,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2022,3419998790.0,INR,-24.639618036888265,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2023,5077762490.0,INR,48.472639956694266,india_verified_macro
+ASI,NFA,Tripura,all,All Industries,2024,6044171265.0,INR,19.03217759600253,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2000,390819626736.32,INR,,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2001,156193845443.85,INR,-60.03428826023838,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2002,300331486430.57,INR,92.28125511420097,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2003,278885951993.49,INR,-7.140621415343262,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2004,283315423153.0,INR,1.5882733166901808,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2005,311851601028.52,INR,10.072228881132773,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2006,376268344509.63,INR,20.656217017535482,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2007,448566846215.47,INR,19.21461179522361,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2008,584500156399.35,INR,30.303913749029988,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2009,623497334206.65,INR,6.6718849225860355,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2010,685451051490.82,INR,9.936484710556304,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2011,748558184528.84,INR,9.206657849713018,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2012,906474171497.5,INR,21.096020353856137,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2013,1027114136639.66,INR,13.308704090582335,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2014,1024362718995.62,INR,-0.2678784709401083,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2015,1089683524466.93,INR,6.376726159592816,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2016,1269277357776.95,INR,16.481283719314433,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2017,1327069860854.77,INR,4.553181597680078,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2018,1380538667596.41,INR,4.0290875649305,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2019,1439204991942.27,INR,4.249524169286856,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2020,1529477154514.88,INR,6.272363080868959,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2021,1733487483427.56,INR,13.338566601695213,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2022,1803563779225.28,INR,4.042503708141054,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2023,2287128266836.69,INR,26.811610056791267,india_verified_macro
+ASI,NFA,Uttar Pradesh,all,All Industries,2024,2582558667860.54,INR,12.91708931709623,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2001,16921938645.95,INR,,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2002,19658363222.12,INR,16.170869268722466,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2003,20443026909.47,INR,3.9915006070652126,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2004,21556897611.0,INR,5.4486583932148,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2005,28753390954.11,INR,33.38371537951637,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2006,41998416848.66,INR,46.06422218405082,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2007,88275432933.76,INR,110.18752504852216,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2008,129705182701.98,INR,46.93236656149622,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2009,218548912996.51,INR,68.49666948055868,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2010,325404315785.64,INR,48.893129379616894,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2011,361410736671.52,INR,11.065133171005392,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2012,506686272760.79,INR,40.19679587474692,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2013,529980324913.86,INR,4.597332393898745,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2014,547932712122.01,INR,3.387368618083686,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2015,510422796146.9,INR,-6.845715750359782,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2016,555320290389.92,INR,8.79613813919442,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2017,587061241630.05,INR,5.7157917312625095,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2018,583686713123.08,INR,-0.5748171174782879,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2019,560527387964.15,INR,-3.967766378476123,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2020,584157089262.47,INR,4.215619398035764,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2021,546323707772.4,INR,-6.476576623907215,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2022,565047142622.96,INR,3.42716865187922,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2023,857591659323.9,INR,51.77347067767526,india_verified_macro
+ASI,NFA,Uttarakhand,all,All Industries,2024,634075693273.86,INR,-26.06321593965285,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2000,173669590476.99,INR,,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2001,91097881609.85,INR,-47.54528909773652,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2002,249044990998.51,INR,173.3817588263017,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2003,245750499118.34,INR,-1.3228500870309468,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2004,233831225907.0,INR,-4.850152188541568,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2005,243821937185.55,INR,4.272616388079631,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2006,263232341258.18,INR,7.960893222605558,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2007,229526962099.38,INR,-12.8044217506471,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2008,323315108231.72,INR,40.8614941244819,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2009,410629595053.41,INR,27.006002688594343,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2010,592011033160.44,INR,44.17154542488297,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2011,593279555252.08,INR,0.2142733869110458,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2012,716993444373.61,INR,20.852545486581775,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2013,820669467336.24,INR,14.45982857670407,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2014,809466055163.37,INR,-1.3651552322562321,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2015,862679908544.87,INR,6.573945014996352,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2016,916855165169.99,INR,6.279879256316567,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2017,1138372810962.95,INR,24.16059310217109,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2018,1172272727193.19,INR,2.9779274332425443,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2019,1241840970833.37,INR,5.9344759991772245,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2020,1330088862313.81,INR,7.106215171916808,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2021,1252754438054.39,INR,-5.8142298947522875,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2022,1298274439246.38,INR,3.6335932892551215,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2023,1417642155771.03,INR,9.194336183183305,india_verified_macro
+ASI,NFA,West Bengal,all,All Industries,2024,1540866965608.02,INR,8.692236565861023,india_verified_macro

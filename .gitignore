@@ -1,0 +1,24 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local databases & vector stores
+models/chroma_db/
+data/*.db
+data/*.sqlite3
+
+# Frontend (later stage)
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
