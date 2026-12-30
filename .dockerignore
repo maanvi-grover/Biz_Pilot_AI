@@ -15,4 +15,3 @@ data/*.sqlite3
 docs/
 notebooks/
 tests/
-models/chroma_db/
