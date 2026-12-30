@@ -2,6 +2,8 @@
 
 **BizPilot AI** turns a raw Indian startup idea into a **data-backed, actionable 90-day launch strategy** — combining real Indian datasets, tuned classical ML models, deterministic `Decimal` financial math, local ChromaDB RAG citations, What-If scenario re-simulation, and a minimalist Claude-inspired React dashboard.
 
+> **Live Demo:** `https://biz-pilot-ai-beta.vercel.app/` · **Backend API:** Hosted on Render (Docker)
+
 ---
 
 ## System Architecture
@@ -31,7 +33,7 @@ flowchart LR
 | **Delhi Pincode Opportunity Hubs** | `K-Means` (`k=4`, `k-means++`) | `86` active Central Delhi pincodes (`74,501` rows) | **Silhouette `0.3824`**, Davies-Bouldin `0.8168` |
 | **Demand Seasonality Forecast** | `Holt-Winters` (12-mo backtest) | `61` monthly rows (`49` train / `12` test) | **MAE `4.13`, MAPE `8.8%`** (`trend_series_1`) |
 | **Customer Behavior Personas** | `K-Means` (`k=3`, `k-means++`) | `3,900` shopper rows (Global/US proxy) | Silhouette `0.1948` *(modest spread noted honestly)* |
-| **RAG Retrieval Quality** | `ChromaDB` + `all-MiniLM-L6-v2` | `144` chunks across 6 domains, `12`-query eval | **`Hit@5 = 100.0%`**, **`MRR@5 = 1.0`**, **`Leakage = 0.0%`** |
+| **RAG Retrieval Quality** | `ChromaDB` + `ONNXMiniLM_L6_V2` | `144` chunks across 6 domains, `12`-query eval | **`Hit@5 = 100.0%`**, **`MRR@5 = 1.0`**, **`Leakage = 0.0%`** |
 | **Automated Test Suite** | `unittest` (Finance, DB, Agent, API, What-If, RAG) | `tests/` | **`24 / 24` tests passing** |
 
 ---
@@ -66,6 +68,12 @@ EMBEDDING_MODEL=all-MiniLM-L6-v2
 ```powershell
 .\venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
+
+---
+
+## Cloud Deployment (Render + Vercel)
+- **Backend (Render · Docker):** Uses [Dockerfile](Dockerfile) + [requirements.deploy.txt](requirements.deploy.txt) (lightweight ONNX MiniLM, zero PyTorch, fits inside Render's 512 MiB free tier). Set `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-2.5-flash`, and `ALLOWED_ORIGINS`.
+- **Frontend (Vercel · Vite):** Root Directory `frontend` with `VITE_API_URL` pointing to the Render service URL.
 
 ---
 
