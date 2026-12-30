@@ -15,8 +15,8 @@ from pathlib import Path
 from typing import Any
 
 import chromadb
+from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
 import pandas as pd
-from sentence_transformers import SentenceTransformer
 
 from src.config import BASE_DIR, CHROMA_DIR, EMBEDDING_MODEL, MODELS_DIR, PROCESSED_DATA_DIR
 
@@ -332,10 +332,10 @@ def build_rag_index() -> dict[str, Any]:
         for d in docs:
             f.write(json.dumps(d, ensure_ascii=False) + "\n")
 
-    # Embed locally with all-MiniLM-L6-v2 and rebuild clean ChromaDB collection
-    embedder = SentenceTransformer(EMBEDDING_MODEL)
+    # Embed locally with lightweight ONNX MiniLM-L6-v2 (no PyTorch!) and rebuild ChromaDB collection
+    ef = ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
     texts = [d["text"] for d in docs]
-    embeddings = embedder.encode(texts, show_progress_bar=False, normalize_embeddings=True).tolist()
+    embeddings = [list(map(float, vec)) for vec in ef(texts)]
 
     if CHROMA_DIR.exists():
         shutil.rmtree(CHROMA_DIR)
@@ -344,7 +344,7 @@ def build_rag_index() -> dict[str, Any]:
     client = chromadb.PersistentClient(path=str(CHROMA_DIR))
     collection = client.get_or_create_collection(
         name=COLLECTION_NAME,
-        metadata={"hnsw:space": "cosine", "embedding_model": EMBEDDING_MODEL},
+        metadata={"hnsw:space": "cosine", "embedding_model": f"onnx:{EMBEDDING_MODEL}"},
     )
 
     collection.add(

@@ -12,9 +12,9 @@ from functools import lru_cache
 from typing import Any
 
 import chromadb
-from sentence_transformers import SentenceTransformer
+from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
 
-from src.config import CHROMA_DIR, EMBEDDING_MODEL
+from src.config import CHROMA_DIR
 
 COLLECTION_NAME = "bizpilot_knowledge"
 
@@ -46,8 +46,8 @@ def _is_fashion_category(category: str, idea: str = "") -> bool:
 
 
 @lru_cache(maxsize=1)
-def _get_embedder() -> SentenceTransformer:
-    return SentenceTransformer(EMBEDDING_MODEL, local_files_only=True)
+def _get_embedder() -> ONNXMiniLM_L6_V2:
+    return ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
 
 
 @lru_cache(maxsize=1)
@@ -64,7 +64,7 @@ def _query_domain(
 ) -> list[dict[str, Any]]:
     embedder = _get_embedder()
     col = _get_collection()
-    vec = embedder.encode([query_text], show_progress_bar=False, normalize_embeddings=True).tolist()
+    vec = [list(map(float, v)) for v in embedder([query_text])]
 
     kwargs: dict[str, Any] = {
         "query_embeddings": vec,

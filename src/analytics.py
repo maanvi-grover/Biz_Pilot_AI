@@ -151,10 +151,22 @@ def _normalize_age_group(age_group: str) -> str | None:
 
 @lru_cache(maxsize=1)
 def _load_data() -> dict[str, pd.DataFrame]:
-    """Load all 5 cleaned CSV datasets once into memory."""
+    """Load only needed columns from cleaned CSV datasets to keep RAM low."""
     return {
-        "delhi": pd.read_csv(PROCESSED_DATA_DIR / "delhi_enterprises_clean.csv", dtype={"pincode": str, "nic_code": str}, low_memory=False),
-        "cosmetics": pd.read_csv(PROCESSED_DATA_DIR / "cosmetics_clean.csv", low_memory=False),
+        "delhi": pd.read_csv(
+            PROCESSED_DATA_DIR / "delhi_enterprises_clean.csv",
+            usecols=["pincode", "reg_year", "nic_code", "activity_description", "sector_group"],
+            dtype={"pincode": str, "nic_code": str},
+            low_memory=False,
+        ),
+        "cosmetics": pd.read_csv(
+            PROCESSED_DATA_DIR / "cosmetics_clean.csv",
+            usecols=[
+                "product_name", "brand", "website", "country", "category",
+                "subcategory", "price_inr", "price_tier", "rating", "review_count", "form",
+            ],
+            low_memory=False,
+        ),
         "customers": pd.read_csv(PROCESSED_DATA_DIR / "customer_behavior_clean.csv", low_memory=False),
         "macro": pd.read_csv(PROCESSED_DATA_DIR / "macro_asi_clean.csv", low_memory=False),
         "trends": pd.read_csv(PROCESSED_DATA_DIR / "fashion_trends_clean.csv", low_memory=False),
