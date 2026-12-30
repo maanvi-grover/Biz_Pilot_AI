@@ -315,22 +315,29 @@ def _build_playbook_chunks(docs: list[dict[str, Any]]) -> None:
             )
 
 
-def build_rag_index() -> dict[str, Any]:
-    metrics = json.loads((MODELS_DIR / "model_metrics.json").read_text(encoding="utf-8"))
-    forecasts = json.loads((MODELS_DIR / "fashion_forecast.json").read_text(encoding="utf-8"))
+def build_rag_index(from_jsonl: bool = False) -> dict[str, Any]:
+    if from_jsonl and RAG_JSONL_PATH.exists():
+        docs = [
+            json.loads(line)
+            for line in RAG_JSONL_PATH.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+    else:
+        metrics = json.loads((MODELS_DIR / "model_metrics.json").read_text(encoding="utf-8"))
+        forecasts = json.loads((MODELS_DIR / "fashion_forecast.json").read_text(encoding="utf-8"))
 
-    docs: list[dict[str, Any]] = []
-    _build_delhi_chunks(docs)
-    _build_cosmetics_chunks(docs, metrics)
-    _build_customer_chunks(docs, metrics)
-    _build_macro_and_trend_chunks(docs, forecasts)
-    _build_playbook_chunks(docs)
+        docs = []
+        _build_delhi_chunks(docs)
+        _build_cosmetics_chunks(docs, metrics)
+        _build_customer_chunks(docs, metrics)
+        _build_macro_and_trend_chunks(docs, forecasts)
+        _build_playbook_chunks(docs)
 
-    # Save inspectable JSONL
-    RAG_JSONL_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with RAG_JSONL_PATH.open("w", encoding="utf-8") as f:
-        for d in docs:
-            f.write(json.dumps(d, ensure_ascii=False) + "\n")
+        # Save inspectable JSONL
+        RAG_JSONL_PATH.parent.mkdir(parents=True, exist_ok=True)
+        with RAG_JSONL_PATH.open("w", encoding="utf-8") as f:
+            for d in docs:
+                f.write(json.dumps(d, ensure_ascii=False) + "\n")
 
     # Embed locally with lightweight ONNX MiniLM-L6-v2 (no PyTorch!) and rebuild ChromaDB collection
     ef = ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
@@ -369,6 +376,9 @@ def build_rag_index() -> dict[str, Any]:
 
 
 if __name__ == "__main__":
-    summary = build_rag_index()
+    import sys
+
+    use_jsonl = "--from-jsonl" in sys.argv
+    summary = build_rag_index(from_jsonl=use_jsonl)
     print("=== STAGE 5: CHROMADB RAG INDEX BUILT ===")
     print(json.dumps(summary, indent=2))
