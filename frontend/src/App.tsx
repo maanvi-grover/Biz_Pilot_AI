@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Download, Menu, Plus, Sparkles } from "lucide-react";
+import { Menu, Printer, Sparkles } from "lucide-react";
 import {
   chatStream,
   deleteProject,
@@ -15,6 +15,7 @@ import { ChatPane } from "./components/ChatPane";
 import { FinancialSimulator } from "./components/FinancialSimulator";
 import { KpiRow, type KpiCardItem } from "./components/KpiRow";
 import { MarketAndMLView } from "./components/MarketAndMLView";
+import { PrintableReport } from "./components/PrintableReport";
 import { RoadmapPanel } from "./components/RoadmapPanel";
 import { Sidebar } from "./components/Sidebar";
 import { SourcesPanel } from "./components/SourcesPanel";
@@ -249,53 +250,18 @@ export function App() {
     await toggleRoadmapTask(taskId, completed);
   };
 
-  const handleExportMarkdown = () => {
-    if (!detail?.report) return;
-    const { project, report } = detail;
-    const s = report.strategy;
-    const f = report.finance;
-    const md = [
-      `# ${project.title} — BizPilot AI Launch Report`,
-      `**Idea:** ${project.business_idea}`,
-      `**Category:** ${project.category} | **Location:** ${project.location} | **Budget:** ₹${project.budget_inr.toLocaleString("en-IN")} | **Platform:** ${project.platform}`,
-      `**Data Coverage Score:** ${report.analytics.data_coverage_score}/100 | **Provider:** ${report.provider_used}`,
-      ``,
-      `## Executive Summary`,
-      s.executive_summary,
-      ``,
-      `## Financial Snapshot (Deterministic Python, Ex-GST)`,
-      `- Customer Price: ₹${f.customer_price_inr} | Net Price (ex-GST): ₹${f.net_selling_price_inr} | Output GST: ₹${f.output_gst_per_unit_inr}`,
-      `- Gross Margin: ${f.gross_margin_pct}% | Contribution After Acquisition: ₹${f.contribution_after_acquisition_inr}`,
-      `- Break-Even Units: ${f.break_even_units_incl_acquisition ?? "N/A"}/mo | Base Year-1 Revenue (ex-GST): ₹${f.scenarios?.base?.year1_revenue_ex_gst_inr?.toLocaleString("en-IN")}`,
-      ``,
-      `## Market Research`,
-      s.market_research,
-      `## Competitor Analysis`,
-      s.competitor_analysis,
-      `## Target Customer Analysis`,
-      s.target_customer_analysis,
-      `## Financial Narrative`,
-      s.financial_narrative,
-      `## Marketing Strategy`,
-      s.marketing_strategy,
-      ``,
-      `## Next Actions & Risks`,
-      ...s.risks_and_next_actions.map((x) => `- ${x}`),
-    ].join("\n");
-
-    const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `${project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-bizpilot.md`;
-    a.click();
-    URL.revokeObjectURL(url);
+  const handlePrintPdf = () => {
+    window.print();
   };
 
   const report = detail?.report || null;
   const fin = report?.finance;
   const ana = report?.analytics;
   const strat = report?.strategy;
+
+  const baseMonths: any[] = fin?.scenarios?.base?.months || [];
+  const baseLabels: string[] = baseMonths.map((m: any) => m.label);
+  const unitLbl: string = fin?.inputs_resolved?.unit_label || "orders";
 
   const overviewKpis: KpiCardItem[] =
     fin && ana
@@ -306,6 +272,16 @@ export function App() {
             delta: ana.modules?.competitors?.matched ? "Catalog Matched" : "Partial Match",
             tone: ana.data_coverage_score >= 80 ? "positive" : "neutral",
             tag: "Verified",
+            bars: [
+              ana.coverage_breakdown?.competitors?.points || 0,
+              ana.coverage_breakdown?.local_density?.points || 0,
+              ana.coverage_breakdown?.customer_behavior?.points || 0,
+              ana.coverage_breakdown?.macro_asi?.points || 0,
+              ana.coverage_breakdown?.trends?.points || 0,
+            ],
+            barLabels: ["Competitors", "Delhi Hubs", "Customers", "Macro ASI", "Trends"],
+            describeBar: (val, lbl) => `${lbl} dataset contributed ${val} points toward your ${ana.data_coverage_score}/100 verified coverage score.`,
+            helpText: "Shows how much of this launch plan is backed by verified datasets vs. model estimates.",
           },
           {
             label: "Net Price (ex-GST)",
@@ -313,15 +289,20 @@ export function App() {
             delta: `${fin.gross_margin_pct}% gross`,
             tone: "positive",
             tag: fin.inputs_resolved?.price_source_tag === "external_benchmark" ? "Benchmark" : "Est.",
-            bars: fin.scenarios?.base?.months?.map((m: any) => m.units_sold),
+            bars: baseMonths.map((m: any) => m.units_sold),
+            barLabels: baseLabels,
+            describeBar: (val, lbl) => `In ${lbl}, estimated volume is ${val.toLocaleString("en-IN")} ${unitLbl} at ₹${fin.net_selling_price_inr} net each.`,
+            helpText: "Revenue your business keeps per sale after removing Output GST.",
           },
           {
-            label: "Break-Even Orders",
+            label: "Break-Even Volume",
             value: fin.break_even_units_incl_acquisition !== null ? `${fin.break_even_units_incl_acquisition}/mo` : "N/A",
             delta: `Contrib ₹${fin.contribution_after_acquisition_inr}`,
             tone: fin.contribution_after_acquisition_inr > 0 ? "neutral" : "negative",
-            tag: "Python Math",
-            bars: fin.scenarios?.base?.months?.map((m: any) => m.revenue_ex_gst_inr),
+            bars: baseMonths.map((m: any) => m.revenue_ex_gst_inr),
+            barLabels: baseLabels,
+            describeBar: (val, lbl) => `In ${lbl}, projected revenue (ex-GST) is ₹${Math.round(val).toLocaleString("en-IN")}.`,
+            helpText: `Monthly ${unitLbl} needed to cover fixed bills after variable costs and ads.`,
           },
           {
             label: "Base Y1 Op. Profit",
@@ -331,13 +312,21 @@ export function App() {
               : "No Y1 Payback",
             tone: (fin.scenarios?.base?.year1_operating_profit_inr || 0) >= 0 ? "positive" : "negative",
             tag: "Pre-Tax",
-            bars: fin.scenarios?.base?.months?.map((m: any) => m.operating_profit_inr),
+            bars: baseMonths.map((m: any) => m.operating_profit_inr),
+            barLabels: baseLabels,
+            describeBar: (val, lbl) =>
+              val >= 0
+                ? `In ${lbl}, projected operating profit is ₹${Math.round(val).toLocaleString("en-IN")}.`
+                : `In ${lbl}, projected operating loss is ₹${Math.abs(Math.round(val)).toLocaleString("en-IN")} during early ramp-up.`,
+            helpText: "12-month operating profit before income tax & depreciation.",
           },
         ]
       : [];
 
   return (
     <div className="min-h-screen bg-[#FAFAFA] text-neutral-900">
+      {detail && report && <PrintableReport detail={detail} />}
+      <div className="screen-only">
       <Sidebar
         activeNav={activeNav}
         onSelectNav={(nav) => {
@@ -369,30 +358,19 @@ export function App() {
             <h1 className="text-base sm:text-lg font-medium tracking-tight text-neutral-900 truncate">
               {showComposer || !detail ? "New Business Launch Plan" : detail.project.title}
             </h1>
-            {!showComposer && report && (
-              <span className="hidden sm:inline-flex items-center rounded-full border border-neutral-200 bg-neutral-50 px-2.5 py-0.5 text-[11px] font-medium text-neutral-600">
-                {report.provider_used}
-              </span>
-            )}
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
             {!showComposer && report && (
               <button
-                onClick={handleExportMarkdown}
+                onClick={handlePrintPdf}
                 className="inline-flex items-center gap-1.5 rounded-xl border border-neutral-200 bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 hover:bg-neutral-50 transition cursor-pointer"
+                title="Save or print report as PDF"
               >
-                <Download className="w-3.5 h-3.5" />
-                Export
+                <Printer className="w-3.5 h-3.5" />
+                Save PDF
               </button>
             )}
-            <button
-              onClick={() => setShowComposer(true)}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-neutral-900 px-3 py-1.5 text-xs font-medium text-white hover:bg-neutral-800 transition cursor-pointer"
-            >
-              <Plus className="w-3.5 h-3.5" />
-              New Plan
-            </button>
           </div>
         </header>
 
@@ -591,7 +569,7 @@ export function App() {
             /* ---------------- TWO-PANE WORKSPACE ---------------- */
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
               {/* Left Pane: Claude-like Advisor Thread + What-If Chat */}
-              <div className="lg:col-span-4 lg:sticky lg:top-20 lg:h-[calc(100vh-6.5rem)]">
+              <div className="lg:col-span-4 lg:sticky lg:top-20 lg:h-[calc(100vh-6.5rem)] no-print">
                 <ChatPane
                   title={detail.project.title}
                   messages={detail.chat_messages}
@@ -605,7 +583,7 @@ export function App() {
               </div>
 
               {/* Right Pane: Interactive Dashboard & Artifact */}
-              <div className="lg:col-span-8 space-y-5">
+              <div className="lg:col-span-8 print-full space-y-5">
                 {/* Inline Tab Bar */}
                 <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-print">
                   {(
@@ -703,6 +681,7 @@ export function App() {
             </div>
           )}
         </main>
+      </div>
       </div>
     </div>
   );

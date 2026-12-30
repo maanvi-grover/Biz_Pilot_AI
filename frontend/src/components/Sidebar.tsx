@@ -115,7 +115,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </nav>
 
       {/* Saved Launch Plans */}
-      <div className="mt-5 flex-1 overflow-y-auto px-2.5">
+      <div className="mt-5 flex-1 overflow-y-auto px-2.5 pb-4">
         <div className="px-2 pb-1.5 flex items-center justify-between">
           <span className="text-[10px] font-medium uppercase tracking-wider text-neutral-400">
             Saved Plans
@@ -165,30 +165,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
             })}
           </div>
         )}
-      </div>
-
-      {/* Bottom User / Engine Chip */}
-      <div className="p-3 border-t border-neutral-200">
-        <div className="flex items-center justify-between rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-2">
-          <div className="flex items-center gap-2 min-w-0">
-            <div className="h-7 w-7 rounded-full bg-neutral-900 text-white flex items-center justify-center text-[11px] font-medium shrink-0">
-              IN
-            </div>
-            <div className="min-w-0">
-              <div className="text-xs font-medium text-neutral-900 truncate">Founder Studio</div>
-              <div className="flex items-center gap-1.5 text-[10px] text-neutral-500">
-                <span
-                  className={`h-1.5 w-1.5 rounded-full ${
-                    health?.llm.gemini_configured || health?.llm.ollama_reachable
-                      ? "bg-emerald-500"
-                      : "bg-amber-500"
-                  }`}
-                />
-                <span className="truncate">{llmLabel}</span>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   );

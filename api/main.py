@@ -12,10 +12,14 @@ Exposes REST and Server-Sent Events (SSE) endpoints connecting:
 from __future__ import annotations
 
 import json
+import os
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Iterator
 
 import httpx
+import joblib
+import numpy as np
 import pandas as pd
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -25,6 +29,7 @@ from api.schemas import (
     ChatRequest,
     FinanceSimulateRequest,
     LaunchRequest,
+    PricePredictRequest,
     ProjectRenameRequest,
     RoadmapToggleRequest,
 )
@@ -51,15 +56,17 @@ app = FastAPI(
     description="Data-backed AI Business Launch Assistant API",
 )
 
+_raw_origins = os.getenv("ALLOWED_ORIGINS", "*").strip()
+_allow_origins = (
+    ["*"]
+    if _raw_origins == "*"
+    else [o.strip() for o in _raw_origins.split(",") if o.strip()]
+)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-    ],
-    allow_credentials=True,
+    allow_origins=_allow_origins,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -169,6 +176,48 @@ def get_model_metrics() -> dict[str, Any]:
         "metrics": metrics,
         "forecasts": forecasts,
         "pincode_clusters": pincode_clusters,
+    }
+
+
+@lru_cache(maxsize=1)
+def _load_price_model() -> dict[str, Any]:
+    return joblib.load(MODELS_DIR / "cosmetics_price_model.joblib")
+
+
+@app.post("/api/models/predict-price")
+def predict_cosmetic_price(req: PricePredictRequest) -> dict[str, Any]:
+    model_path = MODELS_DIR / "cosmetics_price_model.joblib"
+    if not model_path.exists():
+        raise HTTPException(status_code=404, detail="Price prediction model not found.")
+
+    bundle = _load_price_model()
+    top_forms = set(bundle.get("top_forms", []))
+    top_types = set(bundle.get("top_types", []))
+
+    form_clean = req.form if req.form in top_forms else "Other"
+    type_clean = req.product_type if req.product_type in top_types else "Other"
+
+    row = pd.DataFrame([{
+        "category": req.category.strip().lower(),
+        "subcategory": req.subcategory.strip().lower(),
+        "website": req.website.strip(),
+        "form_clean": form_clean,
+        "type_clean": type_clean,
+        "rating": float(req.rating),
+        "log_reviews": float(np.log1p(req.review_count)),
+        "has_ingredients_num": 1 if req.has_ingredients else 0,
+    }])
+    pred_log = float(bundle["model"].predict(row)[0])
+    pred_inr = round(float(np.expm1(np.clip(pred_log, 0, 12))), 2)
+    low_inr = round(pred_inr * 0.67, 2)
+    high_inr = round(pred_inr * 1.33, 2)
+
+    return {
+        "predicted_price_inr": pred_inr,
+        "typical_band_inr": [low_inr, high_inr],
+        "model_winner": bundle.get("winner", "RandomForest"),
+        "data_scope": "india_verified",
+        "note": "Trained on 6,841 India beauty listings (Test R² log=0.6742, Median APE=33.4%).",
     }
 
 

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { RotateCcw, SlidersHorizontal } from "lucide-react";
+import { HelpCircle, RotateCcw, SlidersHorizontal, Sparkles } from "lucide-react";
 import { simulateFinance } from "../api/client";
 import type { ScenarioKey } from "../types";
 import { KpiRow, type KpiCardItem } from "./KpiRow";
@@ -93,6 +93,8 @@ export const FinancialSimulator: React.FC<FinancialSimulatorProps> = ({
   const unitLabel: string = fin.inputs_resolved?.unit_label || "orders";
   const isZeroInv = fin.inputs_resolved?.business_archetype === "service_agency" || fin.working_capital?.inventory_days === 0;
 
+  const monthLabels = months.map((m) => m.label);
+
   const kpis: KpiCardItem[] = [
     {
       label: isZeroInv ? `Fee / Retainer (ex-GST)` : "Net Price (ex-GST)",
@@ -101,14 +103,30 @@ export const FinancialSimulator: React.FC<FinancialSimulatorProps> = ({
       tone: "neutral",
       tag: fin.inputs_resolved?.price_source_tag === "external_benchmark" ? "Dataset" : "Input/Est.",
       bars: months.map((m) => m.units_sold),
+      barLabels: monthLabels,
+      describeBar: (val, lbl) => `In ${lbl}, projected sales volume is ${val.toLocaleString("en-IN")} ${unitLabel} at ₹${fin.net_selling_price_inr} net each.`,
+      helpText: "Money your business actually keeps before GST tax. Output GST goes to the government, not your revenue.",
+      formula: gstRegistered
+        ? `₹${fin.customer_price_inr} customer price = ₹${fin.net_selling_price_inr} net + ₹${fin.output_gst_per_unit_inr} GST (${gstRate}%)`
+        : `Unregistered GST: ₹${fin.customer_price_inr} = ₹${fin.net_selling_price_inr} net`,
     },
     {
       label: "Contrib. After Acq.",
       value: `₹${fin.contribution_after_acquisition_inr?.toLocaleString("en-IN")}`,
-      delta: `${fin.unit_economics?.contribution_after_acquisition_margin_pct}% margin`,
+      delta: `${fin.unit_economics?.contribution_after_acquisition_margin_pct}% · ${
+        fin.contribution_after_acquisition_inr <= 0
+          ? "Loss"
+          : (fin.unit_economics?.contribution_after_acquisition_margin_pct || 0) >= 25
+            ? "Healthy"
+            : "Tight"
+      }`,
       tone: fin.contribution_after_acquisition_inr > 0 ? "positive" : "negative",
       tag: isZeroInv ? `Per ${unitLabel.replace(/s$/, "")}` : "Per Order",
       bars: months.map((m) => m.contribution_inr),
+      barLabels: monthLabels,
+      describeBar: (val, lbl) => `In ${lbl}, total monthly contribution (revenue minus variable costs) is ₹${Math.round(val).toLocaleString("en-IN")}.`,
+      helpText: "Profit left from 1 sale after COGS, packaging, shipping, platform fees, and blended ad cost (CAC). Aim for > 20%.",
+      formula: `₹${fin.net_selling_price_inr} net − ₹${fin.variable_cost_per_unit_inr} var. cost − ₹${fin.expected_cac_per_order_inr} blended CAC = ₹${fin.contribution_after_acquisition_inr}`,
     },
     {
       label: `Break-Even (${unitLabel})`,
@@ -117,16 +135,34 @@ export const FinancialSimulator: React.FC<FinancialSimulatorProps> = ({
       tone: fin.break_even_units_incl_acquisition !== null ? "neutral" : "negative",
       tag: isZeroInv ? "0 Inventory" : "Ex-GST Rev",
       bars: months.map((m) => m.revenue_ex_gst_inr),
+      barLabels: monthLabels,
+      describeBar: (val, lbl) => `In ${lbl}, projected revenue (excluding GST) is ₹${Math.round(val).toLocaleString("en-IN")}.`,
+      helpText: `Minimum ${unitLabel} per month needed just to cover your fixed monthly bills (rent, tools, salaries).`,
+      formula: fin.break_even_units_incl_acquisition !== null
+        ? `ceil(₹${fin.operating_expenses?.monthly_fixed_cost_inr} fixed ÷ ₹${fin.contribution_after_acquisition_inr} contrib) = ${fin.break_even_units_incl_acquisition}/mo`
+        : "Cannot break even while contribution per unit is <= ₹0",
     },
     {
       label: `Y1 Op. Profit (${scenario})`,
       value: `₹${Math.round(sc?.year1_operating_profit_inr || 0).toLocaleString("en-IN")}`,
-      delta: sc?.cash_investment_payback_month ? `Cash Payback M${sc.cash_investment_payback_month}` : "No Y1 Payback",
+      delta: sc?.cash_investment_payback_month ? `Payback M${sc.cash_investment_payback_month}` : "No Y1 Payback",
       tone: (sc?.year1_operating_profit_inr || 0) >= 0 ? "positive" : "negative",
       tag: "Pre-Tax",
       bars: months.map((m) => m.operating_profit_inr),
+      barLabels: monthLabels,
+      describeBar: (val, lbl) =>
+        val >= 0
+          ? `In ${lbl}, the business makes an estimated operating profit of ₹${Math.round(val).toLocaleString("en-IN")}.`
+          : `In ${lbl}, the business has an operating loss of ₹${Math.abs(Math.round(val)).toLocaleString("en-IN")} while ramping up.`,
+      helpText: "Total 12-month operating profit before income tax & depreciation. Payback month is when bank cash recovers your launch spend.",
+      formula: `₹${Math.round(sc?.year1_revenue_ex_gst_inr || 0).toLocaleString("en-IN")} Y1 rev − total costs = ₹${Math.round(sc?.year1_operating_profit_inr || 0).toLocaleString("en-IN")}`,
     },
   ];
+
+  // Plain-English Health Verdict
+  const isNegativeMargin = Boolean(fin.unit_economics?.unit_economics_negative);
+  const grossHealth = (fin.gross_margin_pct || 0) >= 55 ? "Healthy" : (fin.gross_margin_pct || 0) >= 35 ? "Moderate" : "Low";
+  const ltvHealth = fin.ltv_cac_ratio === null ? "N/A" : fin.ltv_cac_ratio >= 3 ? "Strong (>=3×)" : "Tight (<3×)";
 
   // Build StackedBarCard ranges (First 6 months vs Full 12 months)
   const makeBarPoints = (arr: any[]) =>
@@ -227,6 +263,47 @@ export const FinancialSimulator: React.FC<FinancialSimulatorProps> = ({
         <div className="rounded-2xl border border-red-200 bg-red-50 p-3 text-xs text-red-700">{simError}</div>
       )}
 
+      {/* Plain-English Launch Health Verdict */}
+      <div
+        className={`rounded-2xl border p-4 text-xs space-y-1.5 ${
+          isNegativeMargin
+            ? "border-red-200 bg-red-50/70 text-red-900"
+            : "border-neutral-200 bg-white text-neutral-800"
+        }`}
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="font-semibold text-neutral-900 flex items-center gap-1.5">
+            <Sparkles className="w-3.5 h-3.5" />
+            Plain-English Financial Summary
+          </span>
+          <div className="flex items-center gap-1.5 text-[10px]">
+            <span className="rounded-full border border-neutral-200 bg-neutral-50 px-2 py-0.5 font-medium text-neutral-700">
+              Gross Margin: {fin.gross_margin_pct}% ({grossHealth})
+            </span>
+            <span className="rounded-full border border-neutral-200 bg-neutral-50 px-2 py-0.5 font-medium text-neutral-700">
+              LTV:CAC: {ltvHealth}
+            </span>
+          </div>
+        </div>
+        {isNegativeMargin ? (
+          <p className="leading-relaxed">
+            Right now, each sale loses <strong>₹{Math.abs(fin.contribution_after_acquisition_inr)}</strong> after product/delivery costs and ads.
+            Drag <strong>Selling Price</strong> up or lower <strong>COGS / CAC</strong> below until Contribution turns positive.
+          </p>
+        ) : (
+          <p className="leading-relaxed text-neutral-600">
+            At <strong className="text-neutral-900">₹{fin.customer_price_inr?.toLocaleString("en-IN")}</strong>{" "}
+            ({gstRegistered ? `₹${fin.net_selling_price_inr} net + ₹${fin.output_gst_per_unit_inr} GST` : "no GST"}),
+            you keep <strong className="text-neutral-900">₹{fin.contribution_after_acquisition_inr}</strong> per sale after costs & ads.
+            You need <strong className="text-neutral-900">{fin.break_even_units_incl_acquisition} {unitLabel}/month</strong> to cover fixed bills,
+            {sc?.cash_investment_payback_month
+              ? <> and your <strong className="text-neutral-900">₹{fin.initial_launch_expenditure_inr?.toLocaleString("en-IN")}</strong> launch spend pays back in <strong className="text-neutral-900">Month {sc.cash_investment_payback_month}</strong>.</>
+              : <> though your <strong className="text-neutral-900">₹{fin.initial_launch_expenditure_inr?.toLocaleString("en-IN")}</strong> launch spend does not fully pay back within Year 1.</>}
+            <span className="ml-1 text-neutral-400">Click any <HelpCircle className="inline w-3 h-3" /> icon above to see exact math.</span>
+          </p>
+        )}
+      </div>
+
       {/* 4 KPI Cards */}
       <KpiRow cards={kpis} />
 
@@ -237,36 +314,71 @@ export const FinancialSimulator: React.FC<FinancialSimulatorProps> = ({
             <SlidersHorizontal className="w-4 h-4 text-neutral-700" />
             <h3 className="text-sm font-semibold text-neutral-900">Live Unit Economics & Budget Controls</h3>
           </div>
-          <div className="flex items-center gap-3 text-xs">
-            <label className="inline-flex items-center gap-1.5 cursor-pointer text-neutral-700">
-              <input
-                type="checkbox"
-                checked={gstRegistered}
-                onChange={(e) => {
-                  const next = e.target.checked;
-                  setGstRegistered(next);
-                  runSimulation({ gstRegistered: next });
-                }}
-                className="accent-neutral-900"
-              />
-              GST Registered
-            </label>
-            <label className="inline-flex items-center gap-1.5 cursor-pointer text-neutral-700">
-              <input
-                type="checkbox"
-                checked={priceInclGst}
-                disabled={!gstRegistered}
-                onChange={(e) => {
-                  const next = e.target.checked;
-                  setPriceInclGst(next);
-                  runSimulation({ priceInclGst: next });
-                }}
-                className="accent-neutral-900"
-              />
-              Price incl. GST
-            </label>
-            {simLoading && <span className="text-[11px] text-neutral-400">Recalculating…</span>}
+          <div className="flex flex-wrap items-center gap-2 text-[11px]">
+            <button
+              type="button"
+              onClick={() => {
+                setAdSpend(0);
+                runSimulation({ adSpend: 0 });
+              }}
+              className="rounded-lg border border-neutral-200 bg-neutral-50 px-2 py-1 font-medium text-neutral-700 hover:bg-neutral-900 hover:text-white transition cursor-pointer"
+            >
+              Zero-Ad Organic
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                const balancedAd = Math.round((initialFinance.startup_allocation?.allocated_marketing_budget_inr || 48000) / 12);
+                setAdSpend(balancedAd);
+                runSimulation({ adSpend: balancedAd });
+              }}
+              className="rounded-lg border border-neutral-200 bg-neutral-50 px-2 py-1 font-medium text-neutral-700 hover:bg-neutral-900 hover:text-white transition cursor-pointer"
+            >
+              Balanced Launch
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                const fastAd = Math.round((initialFinance.startup_allocation?.allocated_marketing_budget_inr || 48000) / 6);
+                setAdSpend(fastAd);
+                runSimulation({ adSpend: fastAd });
+              }}
+              className="rounded-lg border border-neutral-200 bg-neutral-50 px-2 py-1 font-medium text-neutral-700 hover:bg-neutral-900 hover:text-white transition cursor-pointer"
+            >
+              Fast Growth Ads
+            </button>
           </div>
+        </div>
+
+        <div className="mt-3 flex flex-wrap items-center gap-4 text-xs text-neutral-700">
+          <label className="inline-flex items-center gap-1.5 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={gstRegistered}
+              onChange={(e) => {
+                const next = e.target.checked;
+                setGstRegistered(next);
+                runSimulation({ gstRegistered: next });
+              }}
+              className="accent-neutral-900"
+            />
+            GST Registered
+          </label>
+          <label className="inline-flex items-center gap-1.5 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={priceInclGst}
+              disabled={!gstRegistered}
+              onChange={(e) => {
+                const next = e.target.checked;
+                setPriceInclGst(next);
+                runSimulation({ priceInclGst: next });
+              }}
+              className="accent-neutral-900"
+            />
+            Price incl. GST
+          </label>
+          {simLoading && <span className="text-[11px] text-neutral-400">Recalculating…</span>}
         </div>
 
         <div className="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">

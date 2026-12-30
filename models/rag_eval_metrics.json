@@ -1,0 +1,106 @@
+{
+  "total_queries": 12,
+  "top_k": 5,
+  "hit_at_5_pct": 100.0,
+  "mrr_at_5": 1.0,
+  "non_beauty_queries": 8,
+  "cross_category_leakage_pct": 0.0,
+  "details": [
+    {
+      "question": "What is the median price of skincare serums in India?",
+      "category": "Skincare",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "cosmetics_clean.csv",
+      "top_similarity": 0.7788
+    },
+    {
+      "question": "Which Central Delhi pincodes have high business density?",
+      "category": "Skincare",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "delhi_pincode_clusters.csv",
+      "top_similarity": 0.8064
+    },
+    {
+      "question": "Do I need a cosmetic manufacturing license if I use a third-party OEM?",
+      "category": "Skincare",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "01_india_compliance_and_licensing.md",
+      "top_similarity": 0.6474
+    },
+    {
+      "question": "How do I reduce COD return-to-origin (RTO) on Instagram D2C orders?",
+      "category": "Skincare",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "02_instagram_d2c_launch_playbook.md",
+      "top_similarity": 0.6106
+    },
+    {
+      "question": "What FSSAI license do I need for a cloud kitchen?",
+      "category": "Cloud Kitchen",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "01_india_compliance_and_licensing.md",
+      "top_similarity": 0.7034
+    },
+    {
+      "question": "What is the macro industrial NCF trend in Maharashtra?",
+      "category": "Cloud Kitchen",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "macro_asi_clean.csv",
+      "top_similarity": 0.719
+    },
+    {
+      "question": "How should an influencer ad agency price monthly retainers and handle TDS?",
+      "category": "Influencer Ad Agency",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "04_service_agency_and_b2b_playbook.md",
+      "top_similarity": 0.5428
+    },
+    {
+      "question": "How do I contact micro-influencers and pitch brands for my agency?",
+      "category": "Influencer Ad Agency",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "04_service_agency_and_b2b_playbook.md",
+      "top_similarity": 0.5808
+    },
+    {
+      "question": "When are the peak demand months for fashion in the forecast?",
+      "category": "Fashion",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "fashion_forecast.json",
+      "top_similarity": 0.6527
+    },
+    {
+      "question": "What are the customer personas for age 18-25 shoppers?",
+      "category": "Fashion",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "customer_behavior_clean.csv",
+      "top_similarity": 0.5669
+    },
+    {
+      "question": "When is GST Input Tax Credit eligible for my business?",
+      "category": "General",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "01_india_compliance_and_licensing.md",
+      "top_similarity": 0.7033
+    },
+    {
+      "question": "How do Amazon and Flipkart fees compare to D2C website fees?",
+      "category": "Fashion",
+      "hit": true,
+      "first_relevant_rank": 1,
+      "top_source": "02_instagram_d2c_launch_playbook.md",
+      "top_similarity": 0.6645
+    }
+  ]
+}

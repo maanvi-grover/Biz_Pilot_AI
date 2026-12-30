@@ -71,3 +71,14 @@ class ProjectRenameRequest(BaseModel):
 
 class RoadmapToggleRequest(BaseModel):
     completed: bool
+
+
+class PricePredictRequest(BaseModel):
+    category: str = "skincare"
+    subcategory: str = "serum"
+    website: str = "Amazon"
+    form: str = "liquid"
+    product_type: str = "Unknown"
+    rating: float = Field(default=4.3, ge=1.0, le=5.0)
+    review_count: int = Field(default=50, ge=0)
+    has_ingredients: bool = True

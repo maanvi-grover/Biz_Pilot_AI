@@ -1,41 +1,50 @@
-# BizPilot AI — Data-Backed Business Launch Assistant
+# BizPilot AI — Data-Backed Business Launch Intelligence
 
-**BizPilot AI** helps aspiring Indian entrepreneurs and first-time founders turn a raw business idea into a **data-backed, actionable 90-day launch strategy** — combining real Indian datasets, tuned classical ML models, deterministic Python financial math (`Decimal` precision), ChromaDB RAG citations, and a minimalist Claude-inspired React dashboard.
-
----
-
-## Key Differentiators (vs. a Generic ChatGPT Wrapper)
-- **Real Dataset Intelligence:** Analyzes 74,501 Central Delhi enterprise registrations, 12,555 cosmetic e-commerce listings (8,868 India verified), 3,900 customer behavior records, ASI macro indicators (`2000–2024`), and 61 months of fashion demand trends.
-- **Tuned Classical ML (`models/`):**
-  - Customer Segmentation (`K-Means, k=3`, Silhouette `0.1948`)
-  - Central Delhi Pincode Opportunity Clustering (`K-Means, k=4`, Silhouette `0.3824`)
-  - India Cosmetics Price Positioning (`RandomForest`, Test `R²(log)=0.6742`, MAE `₹871.50`)
-  - 12-Month Fashion Demand Forecasts (`Holt-Winters` backtested over 12-month holdout, `8.8%` MAPE on series 1)
-- **100% Deterministic Financial Engine (`src/finance.py`):** Ex-GST revenue separation, GST Input Tax Credit estimation, blended new/repeat CAC, startup budget classification (`actual_capex` vs. `initial_launch_expenditure`), working capital & cash conversion cycle, profit-vs-cashflow separation, and live interactive sliders.
-- **Direct RAG Pipeline (`src/rag_build.py` + `src/rag_query.py`):** `sentence-transformers` (`all-MiniLM-L6-v2`) + `ChromaDB` (`140` metadata-tagged chunks) with strict domain filtering and clickable `[S1]`, `[S2]` citations.
-- **What-If Scenario Re-Runner (`src/what_if.py`):** Follow-up chat questions like *"What if I increase my budget to ₹5 lakh?"* or *"What if I change from skincare to makeup?"* deterministically re-run Python analytics & finance before the LLM responds.
+**BizPilot AI** turns a raw Indian startup idea into a **data-backed, actionable 90-day launch strategy** — combining real Indian datasets, tuned classical ML models, deterministic `Decimal` financial math, local ChromaDB RAG citations, What-If scenario re-simulation, and a minimalist Claude-inspired React dashboard.
 
 ---
 
-## Project Structure
-```text
-BizPilot - AI/
-├── api/                 # FastAPI server + SSE streaming endpoints
-├── data/
-│   ├── raw/             # Original datasets (untouched)
-│   ├── processed/       # Cleaned CSVs, executed preprocessing notebooks & rag_documents.jsonl
-│   └── playbooks/       # Curated India compliance, D2C & unit economics guides
-├── docs/                # Stage 3, 4 & 5 technical reports (.docx & .md)
-├── frontend/            # React + Vite + TypeScript + Tailwind minimalist dashboard
-├── models/              # Saved scikit-learn .joblib models, forecasts & metrics
-├── notebooks/           # Live ML training/tuning & evaluation notebooks
-├── src/                 # Core Python analytics, ML, finance, RAG, SQLite & LLM modules
-└── tests/               # Automated unit & API integration tests (22 passing)
+## System Architecture
+
+```mermaid
+flowchart LR
+    UI["React + Vite + Tailwind UI<br/>(Split Chat + Artifact Dashboard)"] <-->|"REST + SSE Streaming"| API["FastAPI Server<br/>(api/main.py)"]
+
+    API --> ANA["Pandas Analytics<br/>(src/analytics.py)"]
+    API --> ML["Tuned ML Models<br/>(models/*.joblib & .json)"]
+    API --> FIN["Deterministic Finance<br/>(src/finance.py · Decimal)"]
+    API --> WIF["What-If Re-Runner<br/>(src/what_if.py)"]
+    API --> RAG["ChromaDB + all-MiniLM-L6-v2<br/>(144 metadata-tagged chunks)"]
+    API --> DB["SQLite Persistence<br/>(data/bizpilot.db)"]
+
+    ANA & FIN & RAG --> LLM["Grounded AI Agent<br/>(Gemini 2.5 Flash → Ollama fallback)"]
+    LLM --> UI
 ```
 
 ---
 
-## Quick Start
+## Verified ML & RAG Benchmarks
+
+| Component | Model / Method | Dataset & Split | Verified Result |
+|---|---|---|---|
+| **India Cosmetics Price Positioning** | `RandomForestRegressor` (5-fold CV) | `8,552` India rows (`6,841` train / `1,711` test) | **Test `R²(log) = 0.6742`**, MAE `₹871.50`, Median APE `33.4%` |
+| **Delhi Pincode Opportunity Hubs** | `K-Means` (`k=4`, `k-means++`) | `86` active Central Delhi pincodes (`74,501` rows) | **Silhouette `0.3824`**, Davies-Bouldin `0.8168` |
+| **Demand Seasonality Forecast** | `Holt-Winters` (12-mo backtest) | `61` monthly rows (`49` train / `12` test) | **MAE `4.13`, MAPE `8.8%`** (`trend_series_1`) |
+| **Customer Behavior Personas** | `K-Means` (`k=3`, `k-means++`) | `3,900` shopper rows (Global/US proxy) | Silhouette `0.1948` *(modest spread noted honestly)* |
+| **RAG Retrieval Quality** | `ChromaDB` + `all-MiniLM-L6-v2` | `144` chunks across 6 domains, `12`-query eval | **`Hit@5 = 100.0%`**, **`MRR@5 = 1.0`**, **`Leakage = 0.0%`** |
+| **Automated Test Suite** | `unittest` (Finance, DB, Agent, API, What-If, RAG) | `tests/` | **`24 / 24` tests passing** |
+
+---
+
+## Key Differentiators (vs. a Generic ChatGPT Wrapper)
+- **Deterministic Python Financials (`src/finance.py`):** Ex-GST revenue separation, GST Input Tax Credit tracking, blended new/repeat CAC, CapEx vs. initial launch expenditure, working capital & cash conversion cycle, profit-vs-cashflow separation, and live sliders.
+- **Universal Business Model Archetypes:** Automatically routes any niche (`physical_d2c`, `service_agency`, `food_hospitality`, `saas_digital`, `local_service`) — e.g., an *Influencer Ad Agency* runs with `₹0` inventory/shipping and client-retainer economics.
+- **What-If Chat Re-Runner (`src/what_if.py`):** Asking *"What if I increase my budget to ₹5 lakh?"* or *"What if I switch from skincare to makeup?"* deterministically recomputes Python metrics before the LLM responds.
+- **Strict Scope Transparency:** Clearly tags `India Verified`, `Central Delhi Only`, `Global Proxy (US USD)`, `Curated India Playbook`, and `Requires Professional Verification`.
+
+---
+
+## Quick Start (Local Windows)
 
 ### 1. Configure `.env`
 Copy `.env.example` to `.env` and add your free Google Gemini key (and/or install local [Ollama](https://ollama.com) with `ollama pull qwen2.5:7b`):
@@ -47,22 +56,32 @@ OLLAMA_MODEL=qwen2.5:7b
 EMBEDDING_MODEL=all-MiniLM-L6-v2
 ```
 
-### 2. Start the FastAPI Backend (`http://localhost:8000`)
+### 2. Launch Everything in One Command
 ```powershell
-.\venv\Scripts\python.exe -m uvicorn api.main:app --reload --port 8000
+.\start_dev.ps1
 ```
+*(Starts FastAPI on `http://localhost:8000`, Vite React on `http://localhost:5173`, and opens your browser.)*
 
-### 3. Start the React Frontend (`http://localhost:5173`)
-In a second terminal:
+### 3. Run All Tests
 ```powershell
-cd frontend
-npm run dev
+.\venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
-Open **http://localhost:5173** in your browser.
 
 ---
 
-## Running Tests
-```powershell
-.\venv\Scripts\python.exe -m unittest discover -s tests -v
+## Project Structure
+```text
+BizPilot - AI/
+├── api/                 # FastAPI server + SSE streaming endpoints
+├── data/
+│   ├── raw/             # Original datasets (untouched)
+│   ├── processed/       # Cleaned CSVs, executed notebooks & rag_documents.jsonl
+│   └── playbooks/       # Curated India compliance, D2C, agency & finance guides
+├── docs/                # Stage 3, 4 & 5 technical reports (.docx & .md)
+├── frontend/            # React + Vite + TypeScript + Tailwind minimalist dashboard
+├── models/              # Saved .joblib models, forecasts, ML & RAG eval metrics
+├── notebooks/           # Live ML training/tuning & evaluation notebooks
+├── src/                 # Analytics, ML, Finance, RAG, What-If, SQLite & LLM modules
+├── tests/               # Automated unit & integration tests (24 tests)
+└── start_dev.ps1        # One-command local launcher
 ```

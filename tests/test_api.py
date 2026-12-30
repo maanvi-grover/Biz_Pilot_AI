@@ -57,6 +57,13 @@ class TestFastAPIBackend(unittest.TestCase):
         self.assertEqual(dq.status_code, 200)
         self.assertIn("delhi_enterprises", dq.json())
 
+        pred = self.client.post(
+            "/api/models/predict-price",
+            json={"category": "skincare", "subcategory": "serum", "website": "Amazon", "form": "Liquid", "rating": 4.3},
+        )
+        self.assertEqual(pred.status_code, 200)
+        self.assertGreater(pred.json()["predicted_price_inr"], 0)
+
     def test_finance_simulate_valid_and_invalid(self):
         ok = self.client.post(
             "/api/finance/simulate",

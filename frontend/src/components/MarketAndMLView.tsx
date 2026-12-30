@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { AlertCircle } from "lucide-react";
+import { AlertCircle, Sparkles } from "lucide-react";
+import { predictCosmeticPrice } from "../api/client";
 import { SortableTableCard, StatusPill } from "./SortableTableCard";
 import { StackedBarCard } from "./StackedBarCard";
 import { SvgAreaChart } from "./SvgAreaChart";
@@ -11,6 +12,39 @@ interface MarketAndMLViewProps {
 
 export const MarketAndMLView: React.FC<MarketAndMLViewProps> = ({ analytics, modelData }) => {
   const [hoverPoint, setHoverPoint] = useState<any | null>(null);
+
+  // Live ML Price Predictor state
+  const [predCat, setPredCat] = useState("skincare");
+  const [predSub, setPredSub] = useState("serum");
+  const [predSite, setPredSite] = useState("Amazon");
+  const [predForm, setPredForm] = useState("Liquid");
+  const [predRating, setPredRating] = useState(4.3);
+  const [predResult, setPredResult] = useState<{
+    predicted_price_inr: number;
+    typical_band_inr: [number, number];
+    model_winner: string;
+    note: string;
+  } | null>(null);
+  const [predLoading, setPredLoading] = useState(false);
+
+  const handlePredict = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setPredLoading(true);
+    try {
+      const res = await predictCosmeticPrice({
+        category: predCat,
+        subcategory: predSub,
+        website: predSite,
+        form: predForm,
+        rating: predRating,
+        review_count: 50,
+        has_ingredients: true,
+      });
+      setPredResult(res);
+    } finally {
+      setPredLoading(false);
+    }
+  };
 
   const dm = analytics?.modules?.delhi_market;
   const comp = analytics?.modules?.competitors;
@@ -184,6 +218,111 @@ export const MarketAndMLView: React.FC<MarketAndMLViewProps> = ({ analytics, mod
           </div>
         </div>
       )}
+
+      {/* Live Random Forest Price Predictor (India Beauty Model) */}
+      <div className="rounded-2xl border border-neutral-200 bg-white p-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 className="text-sm font-semibold text-neutral-900 flex items-center gap-1.5">
+              <Sparkles className="w-4 h-4 text-neutral-700" />
+              Live ML Fair Market Price Predictor (India Beauty)
+            </h3>
+            <p className="text-xs text-neutral-500">
+              Runs your trained <code className="text-[11px]">cosmetics_price_model.joblib</code> (Random Forest, R²=0.6742) live via FastAPI.
+            </p>
+          </div>
+          <StatusPill label="India Verified Model" tone="green" />
+        </div>
+
+        <form onSubmit={handlePredict} className="grid grid-cols-2 sm:grid-cols-6 gap-2.5 items-end text-xs">
+          <div>
+            <label className="block text-[11px] font-medium text-neutral-500 mb-1">Category</label>
+            <select
+              value={predCat}
+              onChange={(e) => setPredCat(e.target.value)}
+              className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-1.5 text-neutral-900"
+            >
+              <option value="skincare">skincare</option>
+              <option value="face">face</option>
+              <option value="lips">lips</option>
+              <option value="eyes">eyes</option>
+              <option value="body">body</option>
+              <option value="hair">hair</option>
+            </select>
+          </div>
+          <div>
+            <label className="block text-[11px] font-medium text-neutral-500 mb-1">Subcategory</label>
+            <input
+              type="text"
+              value={predSub}
+              onChange={(e) => setPredSub(e.target.value)}
+              placeholder="serum, cleanser..."
+              className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-1.5 text-neutral-900"
+            />
+          </div>
+          <div>
+            <label className="block text-[11px] font-medium text-neutral-500 mb-1">Platform</label>
+            <select
+              value={predSite}
+              onChange={(e) => setPredSite(e.target.value)}
+              className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-1.5 text-neutral-900"
+            >
+              <option value="Amazon">Amazon</option>
+              <option value="Flipkart">Flipkart</option>
+              <option value="Sephora">Sephora</option>
+            </select>
+          </div>
+          <div>
+            <label className="block text-[11px] font-medium text-neutral-500 mb-1">Form</label>
+            <select
+              value={predForm}
+              onChange={(e) => setPredForm(e.target.value)}
+              className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-1.5 text-neutral-900"
+            >
+              <option value="Liquid">Liquid</option>
+              <option value="Cream">Cream</option>
+              <option value="Gel">Gel</option>
+              <option value="Serum">Serum</option>
+              <option value="Powder">Powder</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div>
+            <label className="block text-[11px] font-medium text-neutral-500 mb-1">Target Rating</label>
+            <input
+              type="number"
+              min={1}
+              max={5}
+              step={0.1}
+              value={predRating}
+              onChange={(e) => setPredRating(Number(e.target.value))}
+              className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-2.5 py-1.5 text-neutral-900 tabular-nums"
+            />
+          </div>
+          <button
+            type="submit"
+            disabled={predLoading}
+            className="rounded-xl bg-neutral-900 px-3 py-2 text-xs font-medium text-white hover:bg-neutral-800 disabled:opacity-50 transition cursor-pointer"
+          >
+            {predLoading ? "Predicting..." : "Predict Price"}
+          </button>
+        </form>
+
+        {predResult && (
+          <div className="rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs">
+            <div>
+              <span className="text-neutral-500">Predicted Fair Market Price: </span>
+              <strong className="text-base text-neutral-900 tabular-nums">
+                ₹{predResult.predicted_price_inr.toLocaleString("en-IN")}
+              </strong>
+              <span className="ml-2 text-neutral-500 tabular-nums">
+                (Typical band: ₹{predResult.typical_band_inr[0].toLocaleString("en-IN")} – ₹{predResult.typical_band_inr[1].toLocaleString("en-IN")})
+              </span>
+            </div>
+            <span className="text-[11px] text-neutral-500">{predResult.note}</span>
+          </div>
+        )}
+      </div>
 
       {/* Pincode Clusters Table + Fashion Forecast */}
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-4">

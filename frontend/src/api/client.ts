@@ -1,6 +1,7 @@
 import type { HealthStatus, ProjectDetail, ProjectSummary, WhatIfResult, Citation } from "../types";
 
-const BASE = "/api";
+const _envUrl = (import.meta.env.VITE_API_URL || "").trim().replace(/\/+$/, "");
+const BASE = _envUrl ? (_envUrl.endsWith("/api") ? _envUrl : `${_envUrl}/api`) : "/api";
 
 async function jsonFetch<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE}${url}`, {
@@ -53,6 +54,27 @@ export async function simulateFinance(payload: Record<string, any>) {
 
 export async function getModelMetrics() {
   return jsonFetch<{ metrics: any; forecasts: any; pincode_clusters: any[] }>("/models/metrics");
+}
+
+export async function predictCosmeticPrice(payload: {
+  category: string;
+  subcategory: string;
+  website: string;
+  form: string;
+  rating: number;
+  review_count: number;
+  has_ingredients: boolean;
+}) {
+  return jsonFetch<{
+    predicted_price_inr: number;
+    typical_band_inr: [number, number];
+    model_winner: string;
+    data_scope: string;
+    note: string;
+  }>("/models/predict-price", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
 }
 
 export async function getDataQuality() {

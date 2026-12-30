@@ -33,7 +33,13 @@
 }
 
 @media print {
-  aside, .no-print {
+  .screen-only, aside, header, .no-print {
     display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
   }
 }
