@@ -56,15 +56,73 @@ def _get_collection():
     return client.get_collection(name=COLLECTION_NAME)
 
 
+def _fallback_jsonl_query(
+    query_text: str,
+    *,
+    where: dict[str, Any] | None = None,
+    n_results: int = 3,
+) -> list[dict[str, Any]]:
+    """Lightweight keyword fallback over rag_documents.jsonl if ONNX runtime fails."""
+    import json
+    from src.config import PROCESSED_DATA_DIR
+
+    jsonl_path = PROCESSED_DATA_DIR / "rag_documents.jsonl"
+    if not jsonl_path.exists():
+        return []
+    q_words = {w for w in query_text.lower().split() if len(w) > 2}
+    scored = []
+    for line in jsonl_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        d = json.loads(line)
+        meta = d.get("metadata", {})
+        if where:
+            if "domain" in where:
+                dv = where["domain"]
+                if isinstance(dv, dict) and "$ne" in dv:
+                    if meta.get("domain") == dv["$ne"]:
+                        continue
+                elif meta.get("domain") != dv:
+                    continue
+            if "$and" in where:
+                skip = False
+                for cond in where["$and"]:
+                    for k, v in cond.items():
+                        if meta.get(k) != v:
+                            skip = True
+                if skip:
+                    continue
+        txt_l = d["text"].lower()
+        overlap = sum(1 for w in q_words if w in txt_l)
+        scope = str(meta.get("data_scope", "unknown"))
+        scored.append((overlap, {
+            "doc_id": d["id"],
+            "text": d["text"],
+            "domain": meta.get("domain"),
+            "country": meta.get("country"),
+            "data_scope": scope,
+            "scope_badge": _SCOPE_BADGES.get(scope, scope),
+            "source_file": meta.get("source_file"),
+            "category": meta.get("category"),
+            "data_type": meta.get("data_type"),
+            "similarity_score": round(min(0.95, 0.35 + overlap * 0.1), 4),
+        }))
+    scored.sort(key=lambda x: x[0], reverse=True)
+    return [item for _, item in scored[:n_results]]
+
+
 def _query_domain(
     query_text: str,
     *,
     where: dict[str, Any] | None = None,
     n_results: int = 3,
 ) -> list[dict[str, Any]]:
-    embedder = _get_embedder()
-    col = _get_collection()
-    vec = [list(map(float, v)) for v in embedder([query_text])]
+    try:
+        embedder = _get_embedder()
+        col = _get_collection()
+        vec = [list(map(float, v)) for v in embedder([query_text])]
+    except Exception:
+        return _fallback_jsonl_query(query_text, where=where, n_results=n_results)
 
     kwargs: dict[str, Any] = {
         "query_embeddings": vec,

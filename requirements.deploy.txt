@@ -1,5 +1,5 @@
 # Lightweight production dependencies for Render 512 MiB Free Tier
-# (Excludes PyTorch & sentence-transformers; uses ChromaDB's built-in ONNX MiniLM)
+# (Pinned chromadb + tokenizers to match verified local ONNXMiniLM_L6_V2)
 pandas
 numpy
 scikit-learn
@@ -10,4 +10,6 @@ pydantic
 python-dotenv
 httpx
 google-genai
-chromadb
+chromadb==1.5.9
+tokenizers==0.23.3
+onnxruntime
